@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Analytify - Contact form 7 Gooogle Analytics Tracking\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-11-29 13:05+0000\n"
+"PO-Revision-Date: 2023-11-29 13:06+0000\n"
+"Last-Translator: \n"
+"Language-Team: Italiano\n"
+"Language: it_IT\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.6; wp-6.1.1\n"
+"X-Domain: analytify-google-analytics-contact-form-7-tracking"
+
+#. Author of the plugin
+msgid "Analytify"
+msgstr "Analytify"
+
+#. Name of the plugin
+msgid "Analytify - Contact form 7 Gooogle Analytics Tracking"
+msgstr ""
+"Analytify - modulo di Contatto 7 Gooogle di Monitoraggio di google Analytics"
+
+#. Author URI of the plugin
+msgid "https://analytify.io/"
+msgstr "https://analytify.io/"
+
+#. URI of the plugin
+msgid "https://analytify.io/addons/"
+msgstr "https://analytify.io/addons/"
+
+#. Description of the plugin
+msgid ""
+"It is a Free Add-on by Analytify for Contact form 7 to Track Form "
+"Submissions with Google Analytics."
+msgstr ""
+"Si tratta di un Add-on Gratuito da Analytify per il modulo di Contatto 7 per "
+"monitorare l'invio di Form con Google Analytics."
+
+#: analytify-google-analytics-contact-form-7-tracking.php:59
+msgid ""
+"Please Install Analytify Free to use \"Analytify Forms Tracking\" add-on."
+msgstr ""
+"Si prega di Installare Analytify Libero di usare \"Analytify Forme di "
+"Monitoraggio\" add-on."
+
+#: analytify-google-analytics-contact-form-7-tracking.php:71
+msgid ""
+"Required: Activate Analytify Free to use \"Analytify CF7 Forms Tracking\" "
+"add-on."
+msgstr ""
+"Richiesti: Attivare Analytify Libero di usare \"Analytify CF7 Forme di "
+"Monitoraggio\" add-on."
+
+#: analytify-google-analytics-contact-form-7-tracking.php:95
+msgid ""
+"Required: Activate Contact Form 7 to use \"Analytify CF7 Forms Tracking\" "
+"add-on."
+msgstr ""
+"Richiesti: Attivare il Modulo di Contatto 7 per l'uso \"Analytify CF7 Forme "
+"di Monitoraggio\" add-on."
+
+#: analytify-google-analytics-contact-form-7-tracking.php:83
+msgid ""
+"Required: Install Contact Form 7 to use \"Analytify CF7 Forms Tracking\" add-"
+"on."
+msgstr ""
+"Richiesti: Installare il Modulo di Contatto 7 per l'uso \"Analytify CF7 "
+"Forme di Monitoraggio\" add-on."

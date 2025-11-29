@@ -1,0 +1,189 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Google Analytics Goals by Analytify\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-01-05 09:25+0000\n"
+"PO-Revision-Date: 2023-11-29 12:18+0000\n"
+"Last-Translator: \n"
+"Language-Team: Italiano\n"
+"Language: it_IT\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.6; wp-6.1.1"
+
+#: class-wp-analytify-goals.php:122
+msgid "Activate License"
+msgstr "Attivare La Licenza"
+
+#. Author of the plugin
+msgid "Analytify"
+msgstr "Analytify"
+
+#: class-wp-analytify-goals.php:106
+msgid "Analytify for Goals (License Key):"
+msgstr "Analytify per Obiettivi (Chiave di Licenza):"
+
+#: includes/analytify-goals-view.php:158
+msgid "Custom Range"
+msgstr "Intervallo Personalizzato"
+
+#: includes/analytify-goals-detail-view.php:53
+msgid "Details of Source / Medium"
+msgstr "Dettagli di Sorgente / Mezzo"
+
+#: includes/analytify-goals-view.php:129
+msgid "From:"
+msgstr "Da:"
+
+#: includes/analytify-goals-view.php:239
+msgid "Goal Completions"
+msgstr "Completamenti Obiettivo"
+
+#: includes/analytify-goals-view.php:251
+msgid "Goal Conversion Rate"
+msgstr "Tasso Di Conversione All'Obiettivo"
+
+#: includes/analytify-goals-view.php:245
+msgid "Goal Value"
+msgstr "Valore Obiettivo"
+
+#: class-wp-analytify-goals.php:74
+msgid "Goals"
+msgstr "Obiettivi"
+
+#: includes/analytify-goals-view.php:111
+msgid "Goals Dashboard"
+msgstr "Obiettivi Dashboard"
+
+#: includes/analytify-goals-detail-view.php:44
+msgid "Goals Detail Dashboard"
+msgstr "Gli Obiettivi Di Dettaglio Del Cruscotto"
+
+#: includes/analytify-goals-view.php:112
+#: includes/analytify-goals-detail-view.php:45
+msgid "Goals Statistics of the Site"
+msgstr "Obiettivi Statistiche del Sito"
+
+#. Name of the plugin
+msgid "Google Analytics Goals by Analytify"
+msgstr "Gli Obiettivi di Google Analytics da Analytify"
+
+#. Author URI of the plugin
+msgid "https://analytify.io"
+msgstr "https://analytify.io"
+
+#. URI of the plugin
+msgid "https://analytify.io/add-ons/google-analytics-goals-wordpress/"
+msgstr "https://analytify.io/add-ons/google-analytics-goals-wordpress/"
+
+#: includes/analytify-goals-view.php:141
+msgid "Last 14 days"
+msgstr "Ultimi 14 giorni"
+
+#: includes/analytify-goals-view.php:150
+msgid "Last 3 months"
+msgstr "Ultimi 3 mesi"
+
+#: includes/analytify-goals-view.php:143
+msgid "Last 30 days"
+msgstr "Ultimi 30 giorni"
+
+#: includes/analytify-goals-view.php:152
+msgid "Last 6 months"
+msgstr "Negli ultimi 6 mesi"
+
+#: includes/analytify-goals-view.php:139
+msgid "Last 7 days"
+msgstr "Ultimi 7 giorni"
+
+#: includes/analytify-goals-view.php:147
+msgid "Last month"
+msgstr "Il mese scorso"
+
+#: includes/analytify-goals-view.php:155
+msgid "Last year"
+msgstr "L'anno scorso"
+
+#: includes/analytify-goals-view.php:259
+msgid "Number of Total Abandonment Rate"
+msgstr "Numero Totale Tasso di Abbandono"
+
+#: wp-analytify-goals.php:24
+msgid "oops! Please activate Analytify Pro to use \"Analytify Goals\" add-on."
+msgstr ""
+"oops! Si prega di attivare Analytify Pro per l'uso \"Analytify Obiettivi "
+"aggiuntivi\"."
+
+#: wp-analytify-goals.php:17
+msgid "oops! Please Install Analytify Pro to use \"Analytify Goals\" add-on."
+msgstr ""
+"oops! Si prega di Installare Analytify Pro per l'uso \"Analytify Obiettivi "
+"aggiuntivi\"."
+
+#: includes/analytify-goals-view.php:158
+msgid "Select a custom date"
+msgstr "Selezionare una data personalizzata"
+
+#. Description of the plugin
+msgid ""
+"This is a premium add-on to show you Goals results from Google Analytics."
+msgstr ""
+"Questo è un premium add-on per mostrare Obiettivi risultati da Google "
+"Analytics."
+
+#: includes/analytify-goals-view.php:145
+msgid "This month"
+msgstr "Questo mese"
+
+#: includes/analytify-goals-view.php:131
+msgid "To:"
+msgstr "A:"
+
+#: includes/analytify-goals-view.php:257
+msgid "Total Abandonment Rate"
+msgstr "Totale Tasso Di Abbandono"
+
+#: includes/analytify-goals-view.php:278
+msgid "Total Completions of Goal"
+msgstr "Totale Completamenti di Obiettivo"
+
+#: includes/analytify-goals-view.php:241
+msgid "Total number of Goal Completions"
+msgstr "Numero totale di Completamenti Obiettivo"
+
+#: includes/analytify-goals-view.php:253
+msgid "Total number of Goal Conversion Rate"
+msgstr "Numero totale di Tasso di Conversione all'Obiettivo"
+
+#: includes/analytify-goals-view.php:247
+msgid "Total number of Goal Value"
+msgstr "Totale numero Valore Obiettivo"
+
+#: includes/analytify-goals-view.php:136
+msgid "View Stats"
+msgstr "Visualizzare Le Statistiche"
+
+#: includes/analytify-goals-view.php:301
+#: includes/analytify-goals-detail-view.php:101
+msgid "You don't have access to Analytify Dashboard."
+msgstr "Non hai accesso a Analytify Cruscotto."
+
+#: includes/analytify-goals-view.php:297
+#: includes/analytify-goals-detail-view.php:97
+msgid "You must be authenticated to see the Analytics Dashboard."
+msgstr "Devi essere autenticato per vedere la Dashboard."
+
+#: includes/analytify-goals-view.php:279
+msgid "View More Details"
+msgstr "Visualizzare Ulteriori Dettagli"
+
+#: includes/analytify-goals-detail-view.php:61
+msgid "Source / Medium"
+msgstr "Sorgente / Mezzo"
+
+#: includes/analytify-goals-detail-view.php:62
+msgid "Total"
+msgstr "Totale"

@@ -1,0 +1,1327 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Analytify Pro\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2018-12-07 12:36+0500\n"
+"PO-Revision-Date: 2023-11-27 11:57+0000\n"
+"Last-Translator: \n"
+"Language-Team: Italiano\n"
+"Language: it-IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-WPHeader: wp-analytify-pro.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Loco-Version: 2.6.6; wp-6.2.2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+
+#: classes/analytifypro_base.php:34 classes/analytifypro_base.php:41 
+#: classes/analytifypro_base.php:48 classes/analytifypro_base.php:55 
+#: classes/analytifypro_base.php:63 classes/analytifypro_base.php:79
+msgctxt "Delete license"
+msgid "Remove"
+msgstr "Rimuovi"
+
+#: classes/analytifypro_base.php:273 classes/analytifypro_base.php:347 
+#: classes/analytifypro_base.php:421 classes/analytifypro_base.php:494 
+#: classes/analytifypro_base.php:567 classes/analytifypro_base.php:641
+#, php-format
+msgid ""
+"<strong>Activate Your License</strong> &mdash; Please <a href=\"%s\" "
+"class=\"\">enter your license key</a> to enable priority support and plugin "
+"updates."
+msgstr ""
+"<strong>Attiva la tua Licenza</strong> &mdash; Perfavore <a href=“%s” "
+"class=“”>inserisci la tua licenza</a> per abilitare il supporto prioritario "
+"e gli aggiornamenti dei plugin."
+
+#: classes/analytifypro_base.php:294 classes/analytifypro_base.php:368 
+#: classes/analytifypro_base.php:442 classes/analytifypro_base.php:515 
+#: classes/analytifypro_base.php:588 classes/analytifypro_base.php:662
+msgid "Your License Has Expired"
+msgstr "La tua licenza è scaduta"
+
+#: classes/analytifypro_base.php:295 classes/analytifypro_base.php:369 
+#: classes/analytifypro_base.php:443 classes/analytifypro_base.php:516 
+#: classes/analytifypro_base.php:589 classes/analytifypro_base.php:663
+#, php-format
+msgid "Login to <a href=\"%s\">My Account</a> to renew. "
+msgstr "Accedi a <a href=“%s”>Il mio account</a> per rinnovare."
+
+#: classes/analytifypro_base.php:299 classes/analytifypro_base.php:373 
+#: classes/analytifypro_base.php:447 classes/analytifypro_base.php:520 
+#: classes/analytifypro_base.php:593 classes/analytifypro_base.php:667
+msgid "Updates are only available to those with an active license. "
+msgstr "Gli aggiornamenti sono disponibili solo per chi ha una licenza attiva."
+
+#: classes/analytifypro_base.php:300 classes/analytifypro_base.php:374 
+#: classes/analytifypro_base.php:448 classes/analytifypro_base.php:521 
+#: classes/analytifypro_base.php:594 classes/analytifypro_base.php:668
+msgid "Only active licenses can submit support requests. "
+msgstr "Solo le licenze attive possono inviare richieste di supporto. "
+
+#: classes/analytifypro_base.php:301 classes/analytifypro_base.php:375 
+#: classes/analytifypro_base.php:449 classes/analytifypro_base.php:522 
+#: classes/analytifypro_base.php:595 classes/analytifypro_base.php:669
+msgid ""
+"All features will continue to work, but you won't be able to receive updates "
+"or email support. "
+msgstr ""
+"Tutte le funzionalità continueranno a funzionare, ma non sarai in grado di "
+"ricevere aggiornamenti o supporto via e-mail. "
+
+#: classes/analytifypro_base.php:313 classes/analytifypro_base.php:387 
+#: classes/analytifypro_base.php:461 classes/analytifypro_base.php:534 
+#: classes/analytifypro_base.php:607 classes/analytifypro_base.php:681
+#, php-format
+msgid ""
+"<strong>No Activations Left</strong> &mdash; Please visit <a href=\"%s\" "
+"target=\"_blank\">My Account</a> to upgrade your license or deactivate a "
+"previous activation."
+msgstr ""
+"<strong>Nessuna attivazione rimasta</strong> : visita <a href=\"%s\" "
+"target=\"_blank\">Il mio account</a> per aggiornare la tua licenza o "
+"disattivare un'attivazione precedente."
+
+#: classes/analytifypro_base.php:316 classes/analytifypro_base.php:390 
+#: classes/analytifypro_base.php:464 classes/analytifypro_base.php:537 
+#: classes/analytifypro_base.php:610 classes/analytifypro_base.php:684
+#, php-format
+msgid ""
+"<strong>Your License Was Not Found</strong> &mdash; Please visit <a "
+"href=\"%s\" target=\"_blank\">My Account</a> to double check your license "
+"key."
+msgstr ""
+"La tua licenza <strong>non è stata trovata</strong>: visita <a href=\"%s\" "
+"target=\"_blank\">Il mio account</a> per ricontrollare la tua chiave di "
+"licenza."
+
+#: classes/analytifypro_base.php:319 classes/analytifypro_base.php:393 
+#: classes/analytifypro_base.php:467 classes/analytifypro_base.php:540 
+#: classes/analytifypro_base.php:613 classes/analytifypro_base.php:687
+msgid "<strong>Your License Was Not Found</strong> &mdash; "
+msgstr "<strong>La licenza non è stata trovata</strong> &mdash;"
+
+#: classes/analytifypro_base.php:324 classes/analytifypro_base.php:398 
+#: classes/analytifypro_base.php:472 classes/analytifypro_base.php:545 
+#: classes/analytifypro_base.php:618 classes/analytifypro_base.php:692
+#, php-format
+msgid ""
+"<strong>An Unexpected Error Occurred</strong> &mdash; Please contact us at "
+"<a href=\"%1$s\">%2$s</a> and quote the following:"
+msgstr ""
+"<strong>Si è verificato un errore imprevisto</strong> - Contattaci "
+"all'indirizzo <a href=\"%1$s\">%2$s</a> "
+
+#: classes/analytifypro_base.php:849 classes/class-wp-analytify-pro.php:2305
+#, php-format
+msgid ""
+"%1$s %2$s %3$s Update Available %4$s &mdash; %9$s %10$s is now available. "
+"You currently have %11$s installed.  %5$s Changelog %6$s  %7$s %8$s"
+msgstr ""
+"%1$s %2$s %3$s Aggiornamento disponibile %4$s &mdash; %9$s %10$s è ora "
+"disponibile. Attualmente hai %11$s installato. %5$s Registro modifiche %6$s "
+"%7$s %8$s"
+
+#: classes/class-wp-analytify-pro.php:226
+#, php-format
+msgid ""
+"%1$s %2$s %3$s Activate Your License %4$s &mdash; Please %5$senter your "
+"license key%6$s to enable support and plugin updates. %7$s %8$s"
+msgstr ""
+"%1$s %2$s %3$s Attiva la tua licenza %4$s &mdash; Per favore %5$sinserisci "
+"la tua chiave di licenza%6$s per abilitare il supporto e gli aggiornamenti "
+"dei plugin. %7$s %8$s"
+
+#: classes/class-wp-analytify-pro.php:229
+#, php-format
+msgid ""
+"%1$s %2$s %3$s Activate Your License %4$s &mdash; Please click on %5$s "
+"Activate License button %6$s to validate your license. %7$s %8$s"
+msgstr ""
+"%1$s %2$s %3$s Attiva la tua licenza %4$s &mdash; Fai clic sul pulsante %5$s "
+"Attiva licenza %6$s per convalidare la tua licenza. %7$s %8$s"
+
+#: classes/class-wp-analytify-pro.php:232
+#, php-format
+msgid ""
+"%1$s %2$s %3$s License Expired %4$s &mdash; Upgrade your license to enable "
+"support and plugin updates. Would you please checkout %5$s what we have "
+"improved %6$s so far ? %7$s %8$s"
+msgstr ""
+"%1$s %2$s %3$s Licenza scaduta %4$s &mdash; Aggiorna la tua licenza per "
+"abilitare il supporto e gli aggiornamenti dei plug-in. Potresti verificare "
+"%5$s cosa abbiamo migliorato %6$s finora? %7$s %8$s"
+
+#: classes/class-wp-analytify-pro.php:235
+#, php-format
+msgid ""
+"%1$s %2$s %3$s Invalid License %4$s &mdash; Please %5$senter a valid license "
+"key%6$s to enable support and plugin updates. %7$s %8$s"
+msgstr ""
+"%1$s %2$s %3$s Licenza non valida %4$s &mdash; Per favore %5$sinserisci una "
+"chiave di licenza valida%6$s per abilitare il supporto e gli aggiornamenti "
+"dei plugin. %7$s %8$s"
+
+#: classes/class-wp-analytify-pro.php:246
+msgid "Dashboards"
+msgstr "Bacheche"
+
+#: classes/class-wp-analytify-pro.php:249
+msgid "REAL TIME"
+msgstr "TEMPO REALE"
+
+#: classes/class-wp-analytify-pro.php:250 
+#: classes/class-wp-analytify-pro.php:2569
+msgid "Demographics"
+msgstr "Dati demografici"
+
+#: classes/class-wp-analytify-pro.php:252
+msgid "Search Terms"
+msgstr "Termini di ricerca"
+
+#: classes/class-wp-analytify-pro.php:348
+msgid "Top Ajax Errors"
+msgstr "Errori principali Ajax"
+
+#: classes/class-wp-analytify-pro.php:372
+msgid "Ajax errors"
+msgstr "Errori Ajax"
+
+#: classes/class-wp-analytify-pro.php:387
+msgid "Top 404 Pages Errors"
+msgstr "Errori pagina 404"
+
+#: classes/class-wp-analytify-pro.php:411
+msgid "404 errors"
+msgstr "Errori 404"
+
+#: classes/class-wp-analytify-pro.php:426
+msgid "Top Javascript Errors"
+msgstr "Principali errori Javascript"
+
+#: classes/class-wp-analytify-pro.php:450
+msgid "JavaScript errors"
+msgstr "Errori JavaScript"
+
+#: classes/class-wp-analytify-pro.php:547
+msgid "Thank you!"
+msgstr "Grazie!"
+
+#: classes/class-wp-analytify-pro.php:550
+msgid ""
+"We appreciate you to upgrade to Pro version and supporting the development "
+"of this product."
+msgstr ""
+"Ti ringraziamo per l'aggiornamento alla versione Pro e per il supporto allo "
+"sviluppo di questo prodotto."
+
+#: classes/class-wp-analytify-pro.php:555
+msgid "made with ♥ by"
+msgstr "realizzato con ♥ da"
+
+#: classes/class-wp-analytify-pro.php:668 
+#: classes/class-wp-analytify-pro.php:2316
+msgid "Front"
+msgstr "Davanti"
+
+#: classes/class-wp-analytify-pro.php:672 
+#: classes/class-wp-analytify-pro.php:2329
+msgid "License"
+msgstr "Licenza"
+
+#: classes/class-wp-analytify-pro.php:834
+msgid ""
+"Enter your license key(s). It is important to have a valid license key for "
+"automatic plugin updates and support. After adding a license key, press the "
+"'Activate License' button."
+msgstr ""
+"Inserisci le tue chiavi di licenza. È importante disporre di una chiave di "
+"licenza valida per gli aggiornamenti e il supporto automatici dei plug-in. "
+"Dopo aver aggiunto una chiave di licenza, premere il pulsante “Attiva "
+"licenza”."
+
+#: classes/class-wp-analytify-pro.php:840
+msgid "Analytify PRO (License Key):"
+msgstr "Analytify PRO (chiave di licenza):"
+
+#: classes/class-wp-analytify-pro.php:856
+msgid "Activate License"
+msgstr "Attiva Licenza"
+
+#: classes/class-wp-analytify-pro.php:1122
+#, php-format
+msgid "%1$s Fetching Analytics from %2$s to %3$s %4$s"
+msgstr "%1$s Recupero analisi da %2$s a %3$s %4$s"
+
+#: classes/class-wp-analytify-pro.php:1227
+#, php-format
+msgid "%1$s Settings %2$s | %3$s Dashboard %4$s | %5$s Help %6$s"
+msgstr ""
+"%1$s Impostazioni %2$s | %3$s Pannello di controllo %4$s | %5$s Aiuto %6$s"
+
+#: classes/class-wp-analytify-pro.php:1249
+#, php-format
+msgid "%1$s Getting Started %2$s"
+msgstr "%1$s Guida introduttiva %2$s"
+
+#: classes/class-wp-analytify-pro.php:1250
+#, php-format
+msgid "%1$s Add Ons %2$s"
+msgstr "%1$s Componenti aggiuntivi %2$s"
+
+#: classes/class-wp-analytify-pro.php:1320
+#, php-format
+msgid ""
+"Analytify is not active. Please %1$sAuthenticate%2$s in order to get started "
+"using this plugin."
+msgstr ""
+"L'analisi non è attiva. Si prega di %1$sAutenticarsi%2$s per iniziare a "
+"utilizzare questo plugin."
+
+#: classes/class-wp-analytify-pro.php:1324
+#, php-format
+msgid "%1$s Google Analytics Profile is not set. Set the %2$s Profile %3$s"
+msgstr ""
+"%1$s profilo Google Analytics non è impostato. Impostare il profilo %2$s %3$s"
+
+#: classes/class-wp-analytify-pro.php:2206
+#, php-format
+msgid "There is a new version of %s available."
+msgstr "È disponibile una nuova versione di %s."
+
+#: classes/class-wp-analytify-pro.php:2208
+#, php-format
+msgid "View version %s details"
+msgstr "Visualizza i dettagli della versione %s"
+
+#: classes/class-wp-analytify-pro.php:2216
+msgctxt "Plugin configuration and preferences"
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: classes/class-wp-analytify-pro.php:2218
+#, php-format
+msgid ""
+"To update, go to %1$s and enter your license key. If you don't have a "
+"license key, you may <a href=\"%2$s\">purchase one</a>."
+msgstr ""
+"Per eseguire l'aggiornamento, vai a e inserisci la tua chiave di %1$s "
+"licenza. Se non si dispone di una chiave di licenza, è possibile <a "
+"href=\"%2$s\">acquistarne una</a>."
+
+#: classes/class-wp-analytify-pro.php:2220
+#, php-format
+msgid ""
+"To finish activating %1$s, please go to %2$s and enter your license key. If "
+"you don't have a license key, you may <a href=\"%3$s\">purchase one</a>."
+msgstr ""
+"Per completare l’attivazione di %1$s, vai su %2$s e inserisci la chiave di "
+"licenza. Se non disponi di una chiave di licenza, puoi <a href=“%3$s”>"
+"acquistarne una</a>."
+
+#: classes/class-wp-analytify-pro.php:2223
+msgid "Check my license again"
+msgstr "Controlla di nuovo la mia licenza"
+
+#: classes/class-wp-analytify-pro.php:2317
+msgid ""
+"Following are the settings for front-end side. Google Analytics will appear "
+"under the posts, custom post types or pages at front-end."
+msgstr ""
+"Di seguito sono riportate le impostazioni per il lato front-end. Google "
+"Analytics verrà visualizzato sotto i post, i tipi di post personalizzati o "
+"le pagine nel front-end."
+
+#: classes/class-wp-analytify-pro.php:2322 
+#: views/default/admin/detail-demographic-stats.php:48 
+#: views/default/admin/detail-realtime-stats.php:21 
+#: views/default/admin/detail-search-terms-stats.php:49
+msgid "Dashboard"
+msgstr "Bacheca"
+
+#: classes/class-wp-analytify-pro.php:2344
+msgid "Disable front-end"
+msgstr "Disabilita front-end"
+
+#: classes/class-wp-analytify-pro.php:2345
+msgid ""
+"Enable this if you don't want Analytics to load at all. You can still use "
+"shortcodes."
+msgstr ""
+"Abilita questa opzione se non vuoi che Analytics venga caricato affatto. "
+"Puoi comunque utilizzare gli shortcode."
+
+#: classes/class-wp-analytify-pro.php:2359
+msgid "Enable analytics on post types"
+msgstr "Abilita l'analisi sui tipi di post"
+
+#: classes/class-wp-analytify-pro.php:2360
+msgid "Show analytics below these post types only."
+msgstr "Mostra analisi solo sotto questi tipi di post."
+
+#: classes/class-wp-analytify-pro.php:2368
+msgid "Front-end analytics panels"
+msgstr "Pannelli di analisi front-end"
+
+#: classes/class-wp-analytify-pro.php:2369
+msgid "Select which statistic panels you want to display on the front-end."
+msgstr ""
+"Seleziona quali pannelli statistici desideri visualizzare sul front-end."
+
+#: classes/class-wp-analytify-pro.php:2374
+msgid "Country Stats"
+msgstr "Statistiche Paese"
+
+#: classes/class-wp-analytify-pro.php:2377
+msgid "Browser Stats"
+msgstr "Statistiche del browser"
+
+#: classes/class-wp-analytify-pro.php:2379
+msgid "Mobile devices Stats"
+msgstr "Statistiche sui dispositivi mobili"
+
+#: classes/class-wp-analytify-pro.php:2380
+msgid "Operating System Stats"
+msgstr "Statistiche del sistema operativo"
+
+#: classes/class-wp-analytify-pro.php:2381
+msgid "City Stats"
+msgstr "Statistiche della città"
+
+#: classes/class-wp-analytify-pro.php:2387
+msgid ""
+"Enter a comma separated list of the post/page ID's you do not want to show "
+"analytics for. Example: 21,44,66"
+msgstr ""
+"Inserisci un elenco separato da virgole degli ID post/pagina per i quali non "
+"desideri mostrare le analisi. Esempio: 21,44,66"
+
+#: classes/class-wp-analytify-pro.php:2397
+msgid "Delete cache"
+msgstr "Eliminare la cache"
+
+#: classes/class-wp-analytify-pro.php:2398
+msgid ""
+"The Analytify dashboard (except real-time statistics) saves results for 24 "
+"hours. Enable this if you want to retrieve the current statistics."
+msgstr ""
+"Il dashboard di Analytify (ad eccezione delle statistiche in tempo reale) "
+"salva i risultati per 24 ore. Abilitare questa opzione se si desidera "
+"recuperare le statistiche correnti."
+
+#: classes/class-wp-analytify-pro.php:2404
+msgid "Show the Analytify dashboard to the above-selected user roles only."
+msgstr ""
+"Mostra il dashboard di Analytify solo ai ruoli utente selezionati in "
+"precedenza."
+
+#: classes/class-wp-analytify-pro.php:2412
+msgid "Dashboard analytics panels"
+msgstr "Pannelli di analisi del dashboard"
+
+#: classes/class-wp-analytify-pro.php:2413
+msgid "Choose the panels to display in Analytify dashboard."
+msgstr "Scegliere i pannelli da visualizzare nel dashboard di Analytify."
+
+#: classes/class-wp-analytify-pro.php:2417 
+#: views/default/admin/detail-realtime-stats.php:34
+msgid "RealTime Stats"
+msgstr "Statistiche in tempo reale"
+
+#: classes/class-wp-analytify-pro.php:2418
+msgid "Comparison Stats"
+msgstr "Statistiche di confronto"
+
+#: classes/class-wp-analytify-pro.php:2420
+msgid "Top Pages Stats"
+msgstr "Statistiche delle pagine principali"
+
+#: classes/class-wp-analytify-pro.php:2426
+msgid "Page entrance and exit stats"
+msgstr "Statistiche di ingresso e uscita dalla pagina"
+
+#: classes/class-wp-analytify-pro.php:2568
+msgid "Real Time"
+msgstr "Tempo Reale"
+
+#: classes/class-wp-analytify-pro.php:2581
+msgid "Export Top Pages"
+msgstr "Esporta le pagine principali"
+
+#: classes/class-wp-analytify-pro.php:2595
+msgid "Export Top Keywords"
+msgstr "Esporta le parole chiave principali"
+
+#: classes/class-wp-analytify-pro.php:2609
+msgid "Export Top Social Media"
+msgstr "Esporta i migliori social media"
+
+#: classes/class-wp-analytify-pro.php:2623
+msgid "Export Top Reffers"
+msgstr "Esporta i migliori Reffers"
+
+#: classes/class-wp-analytify-pro.php:2636
+msgid "Export Stats"
+msgstr "Statistiche di esportazione"
+
+#: classes/class-wp-analytify-pro.php:2650
+msgid "Export Top Mobile Device"
+msgstr "Esporta il miglior dispositivo mobile"
+
+#: classes/class-wp-analytify-pro.php:2666
+msgid "Export Top Operating System"
+msgstr "Esporta il sistema operativo principale"
+
+#: classes/class-wp-analytify-pro.php:2682
+msgid "Export Top Browsers"
+msgstr "Esporta i migliori browser"
+
+#: classes/class-wp-analytify-pro.php:2698
+msgid "Export Top Cities"
+msgstr "Esporta le migliori città"
+
+#: classes/class-wp-analytify-pro.php:2714
+msgid "Export Top Countries"
+msgstr "Esporta i migliori paesi"
+
+#: inc/analytify-widgets.php:9
+msgid "Analytify Live Stats"
+msgstr "Analizza le statistiche in tempo reale"
+
+#: inc/analytify-widgets.php:10
+msgid "It shows Live Stats of your site."
+msgstr "Mostra le statistiche in tempo reale del tuo sito."
+
+#: inc/analytify-widgets.php:28
+msgid "Title"
+msgstr "Titolo"
+
+#: inc/analytify-widgets.php:33
+msgid "Description:"
+msgstr "Descrizione:"
+
+#: inc/front-menus.php:20
+msgid "Top Countries"
+msgstr "Migliori Paesi"
+
+#: inc/front-menus.php:29 views/old/front/city-stats.php:7
+msgid "Top Cities"
+msgstr "Le migliori città"
+
+#: inc/front-menus.php:38
+msgid "Top Operating Systems"
+msgstr "Principali sistemi operativi"
+
+#: inc/front-menus.php:56
+msgid "Top Keywords"
+msgstr "Le migliori Parole chiave"
+
+#: inc/front-menus.php:65
+msgid "SOCIAL MEDIA STATISTICS"
+msgstr "Statistiche Social media"
+
+#: inc/front-menus.php:73
+msgid "TOP BROWSERS"
+msgstr "Migliori Browsers"
+
+#: inc/shortcode.php:14
+msgid ""
+"Select metrics and dimensions, sort them with metrics and show stats to your "
+"visitors (roles)."
+msgstr ""
+"Seleziona le metriche e le dimensioni, ordinale in base alle metriche e "
+"mostra le statistiche ai tuoi visitatori (ruoli)."
+
+#: inc/shortcode.php:19
+msgid "Metrics: "
+msgstr "Metriche: "
+
+#: inc/shortcode.php:20
+msgid "Select at least one Metric"
+msgstr "Seleziona almeno una metrica"
+
+#: inc/shortcode.php:21 inc/shortcode.php:51
+msgid "user"
+msgstr "utente"
+
+#: inc/shortcode.php:22
+msgid "Users"
+msgstr "Utenti"
+
+#: inc/shortcode.php:24 inc/shortcode.php:123
+msgid "Percent New Sessions"
+msgstr "Percentuale di nuove sessioni"
+
+#: inc/shortcode.php:26
+msgid "Session"
+msgstr "Sessione"
+
+#: inc/shortcode.php:28 inc/shortcode.php:124
+msgid "Bounces"
+msgstr "Rimbalzi"
+
+#: inc/shortcode.php:30
+msgid "sessionDuration"
+msgstr "Durata sessione"
+
+#: inc/shortcode.php:31
+msgid "Avg SessionDuration"
+msgstr "Durata media sessione"
+
+#: inc/shortcode.php:32 inc/shortcode.php:126 
+#: views/default/admin/404-error.php:14 views/default/admin/ajax-error.php:13 
+#: views/default/admin/javascript-error.php:13
+msgid "Hits"
+msgstr "Visite"
+
+#: inc/shortcode.php:34 inc/shortcode.php:85
+msgid "Page Tracking"
+msgstr "Monitoraggio della pagina"
+
+#: inc/shortcode.php:35 inc/shortcode.php:127
+msgid "Page Value"
+msgstr "Valore della pagina"
+
+#: inc/shortcode.php:36 inc/shortcode.php:128
+msgid "Entrances"
+msgstr "Entrate"
+
+#: inc/shortcode.php:37 inc/shortcode.php:129
+msgid "Pageviews"
+msgstr "Visualizzazioni pagine"
+
+#: inc/shortcode.php:38 inc/shortcode.php:130
+msgid "Unique Pageviews"
+msgstr "Visualizzazioni di pagina uniche"
+
+#: inc/shortcode.php:39 inc/shortcode.php:131
+msgid "Exits"
+msgstr "Uscite"
+
+#: inc/shortcode.php:40
+msgid "Exit Rate"
+msgstr "Tasso d'uscita"
+
+#: inc/shortcode.php:41 inc/shortcode.php:134
+msgid "Entrance Rate"
+msgstr "Tasso d'ingresso"
+
+#: inc/shortcode.php:42 inc/shortcode.php:133
+msgid "Pageviews Per Session"
+msgstr "Visualizzazioni di pagina per sessione"
+
+#: inc/shortcode.php:43 inc/shortcode.php:135
+msgid "Time On Page"
+msgstr "Tempo sulla Pagina"
+
+#: inc/shortcode.php:44
+msgid "Avg Time On Page"
+msgstr "Tempo medio sulla pagina"
+
+#: inc/shortcode.php:49
+msgid "Dimensions: "
+msgstr "Dimensioni: "
+
+#: inc/shortcode.php:50
+msgid "Select at least one Dimension"
+msgstr "Seleziona almeno una dimensione"
+
+#: inc/shortcode.php:52
+msgid "User Type"
+msgstr "Tipologia di utente"
+
+#: inc/shortcode.php:53
+msgid "Session Count"
+msgstr "Conteggio sessioni"
+
+#: inc/shortcode.php:54
+msgid "Days Since Last Session"
+msgstr "Giorni dall'ultima sessione"
+
+#: inc/shortcode.php:55
+msgid "Session Duration Bucket"
+msgstr "Bucket di durata della sessione"
+
+#: inc/shortcode.php:57
+msgid "Traffic Sources"
+msgstr "Fonti Traffico"
+
+#: inc/shortcode.php:58
+msgid "Referral Path"
+msgstr "Percorso di riferimento"
+
+#: inc/shortcode.php:59
+msgid "Full Referrer"
+msgstr "Referente completo"
+
+#: inc/shortcode.php:60
+msgid "Source"
+msgstr "Sorgente"
+
+#: inc/shortcode.php:61
+msgid "Medium"
+msgstr "medio"
+
+#: inc/shortcode.php:62
+msgid "Source Medium"
+msgstr "Mezzo di origine"
+
+#: inc/shortcode.php:63
+msgid "Keyword"
+msgstr "Parola chiave"
+
+#: inc/shortcode.php:64
+msgid "Social Network"
+msgstr "Social Network"
+
+#: inc/shortcode.php:65
+msgid "Country"
+msgstr "Paese"
+
+#: inc/shortcode.php:66
+msgid "Country ISO Code"
+msgstr "Codice ISO del paese"
+
+#: inc/shortcode.php:68
+msgid "Platform or Device"
+msgstr "Piattaforma o dispositivo"
+
+#: inc/shortcode.php:69 views/old/front/browser-stats.php:17
+msgid "Browser"
+msgstr "Browser"
+
+#: inc/shortcode.php:70
+msgid "Browser Version"
+msgstr "Versione del browser"
+
+#: inc/shortcode.php:71
+msgid "Operating System"
+msgstr "Sistema operativo"
+
+#: inc/shortcode.php:72
+msgid "Operating System Version"
+msgstr "Sistema operativo (versione)"
+
+#: inc/shortcode.php:73
+msgid "Mobile Device Branding"
+msgstr "Branding dei dispositivi mobili"
+
+#: inc/shortcode.php:74
+msgid "Mobile Device Model"
+msgstr "Modello di dispositivo mobile"
+
+#: inc/shortcode.php:75
+msgid "Mobile Input Selector"
+msgstr "Selettore di ingresso mobile"
+
+#: inc/shortcode.php:76
+msgid "Mobile Device Info"
+msgstr "Informazioni sul dispositivo mobile"
+
+#: inc/shortcode.php:77
+msgid "Mobile Device MarketingName"
+msgstr "Nome marketing per dispositivi mobili"
+
+#: inc/shortcode.php:78
+msgid "Device Category"
+msgstr "Categoria del dispositivo"
+
+#: inc/shortcode.php:79
+msgid "Flash Version"
+msgstr "Versione Flash"
+
+#: inc/shortcode.php:80
+msgid "Java Enabled"
+msgstr "Java abilitato"
+
+#: inc/shortcode.php:81
+msgid "Language"
+msgstr "Lingua"
+
+#: inc/shortcode.php:82
+msgid "ScreenColors"
+msgstr "Colori dello schermo"
+
+#: inc/shortcode.php:83
+msgid "ScreenResolution"
+msgstr "Risoluzione dello schermo"
+
+#: inc/shortcode.php:86
+msgid "Hostname"
+msgstr "Nome Host"
+
+#: inc/shortcode.php:87
+msgid "Page Path"
+msgstr "Percorso della pagina"
+
+#: inc/shortcode.php:88 views/default/admin/detail-realtime-stats.php:395
+msgid "Page Title"
+msgstr "Titolo di pagina"
+
+#: inc/shortcode.php:89
+msgid "Landing Page Path"
+msgstr "Percorso della pagina di destinazione"
+
+#: inc/shortcode.php:90
+msgid "secondPagePath"
+msgstr "secondo percorso pagina"
+
+#: inc/shortcode.php:91
+msgid "Exit Page Path"
+msgstr "Percorso pagina di uscita"
+
+#: inc/shortcode.php:92
+msgid "Previous Page Path"
+msgstr "Percorso pagina precedente"
+
+#: inc/shortcode.php:93
+msgid "Next Page Path"
+msgstr "Percorso pagina successiva"
+
+#: inc/shortcode.php:94
+msgid "Page Depth"
+msgstr "Profondità della pagina"
+
+#: inc/shortcode.php:99
+msgid "Visible to (roles) : "
+msgstr "Visibile a (ruoli) : "
+
+#: inc/shortcode.php:101
+msgid "Everyone"
+msgstr "Tutti"
+
+#: inc/shortcode.php:118
+msgid "Sort By: "
+msgstr "Ordina per: "
+
+#: inc/shortcode.php:125
+msgid "BounceRate"
+msgstr "Frequenza di rimbalzo"
+
+#: inc/shortcode.php:132
+msgid "EntranceRate"
+msgstr "Tasso d'ingresso"
+
+#: inc/shortcode.php:139
+msgid "Analytics for: "
+msgstr "Analisi per: "
+
+#: inc/shortcode.php:141
+msgid "Current page"
+msgstr "Pagina attuale"
+
+#: inc/shortcode.php:142
+msgid "Full Site"
+msgstr "Sito completo"
+
+#: inc/shortcode.php:143
+msgid "Page ID"
+msgstr "ID Pagina"
+
+#: inc/shortcode.php:148
+msgid "Page ID: "
+msgstr "Page ID: "
+
+#: inc/shortcode.php:152
+msgid "Date range: "
+msgstr "Intervallo di date: "
+
+#: inc/shortcode.php:154
+msgid "Custom"
+msgstr "Personalizzata"
+
+#: inc/shortcode.php:155
+msgid "Today"
+msgstr "Oggi"
+
+#: inc/shortcode.php:156
+msgid "Yesterday"
+msgstr "Ieri"
+
+#: inc/shortcode.php:157
+msgid "Last 15 days"
+msgstr "Ultimi 15 giorni"
+
+#: inc/shortcode.php:158
+msgid "Last 7 Days"
+msgstr "Ultimi 7 Giorni"
+
+#: inc/shortcode.php:159
+msgid "Last 30 Days"
+msgstr "Ultimi 30 Giorni"
+
+#: inc/shortcode.php:160
+msgid "This Year"
+msgstr "Quest'anno"
+
+#: inc/shortcode.php:161
+msgid "Last Year"
+msgstr "Anno scorso"
+
+#: inc/shortcode.php:166
+msgid "Start Date: "
+msgstr "Data Inizio: "
+
+#: inc/shortcode.php:170
+msgid "End Date: "
+msgstr "Data finale: "
+
+#: inc/shortcode.php:175
+msgid "Max records: "
+msgstr "Record massimi:"
+
+#: inc/shortcode.php:180
+msgid "Ok"
+msgstr "Ok"
+
+#: inc/shortcode.php:181
+msgid "Cancel"
+msgstr "cancella"
+
+#: lib/ANALYTIFY_SL_Plugin_Updater.php:210 lib/EDD_SL_Plugin_Updater.php:210
+#, php-format
+msgid ""
+"There is a new version of %1$s available. %2$sView version %3$s details%4$s."
+msgstr ""
+"È disponibile una nuova versione di %1$s. %2$sVisualizza i dettagli della "
+"versione %3$s%4$s."
+
+#: lib/ANALYTIFY_SL_Plugin_Updater.php:218 lib/EDD_SL_Plugin_Updater.php:218
+#, php-format
+msgid ""
+"There is a new version of %1$s available. %2$sView version %3$s details%4$s "
+"or %5$supdate now%6$s."
+msgstr ""
+"È disponibile una nuova versione di %1$s. %2$sVisualizza %3$s i dettagli "
+"della versione%4$s o %5$saggiorna ora%6$s."
+
+#: lib/ANALYTIFY_SL_Plugin_Updater.php:408 lib/EDD_SL_Plugin_Updater.php:408
+msgid "You do not have permission to install plugin updates"
+msgstr "Non hai il permesso di installare gli aggiornamenti dei plugin"
+
+#: lib/ANALYTIFY_SL_Plugin_Updater.php:408 lib/EDD_SL_Plugin_Updater.php:408 
+#: views/default/admin/javascript-error.php:11
+msgid "Error"
+msgstr "Errore"
+
+#: views/default/admin/404-error.php:13 views/default/admin/ajax-error.php:12 
+#: views/default/admin/javascript-error.php:12
+msgid "URL"
+msgstr "URL "
+
+#: views/default/admin/detail-demographic-stats.php:50
+msgid "Demographic Statistics of the Site"
+msgstr "Statistiche demografiche del sito"
+
+#: views/default/admin/detail-demographic-stats.php:67 
+#: views/default/admin/detail-search-terms-stats.php:68 views/help.php:145
+msgid "From:"
+msgstr "Dal:"
+
+#: views/default/admin/detail-demographic-stats.php:70 
+#: views/default/admin/detail-search-terms-stats.php:71
+msgid "To:"
+msgstr "A:"
+
+#: views/default/admin/detail-demographic-stats.php:75 
+#: views/default/admin/detail-search-terms-stats.php:76
+msgid "View Stats"
+msgstr "Visualizza Statistiche"
+
+#: views/default/admin/detail-demographic-stats.php:84 
+#: views/default/admin/detail-demographic-stats.php:126
+msgid "Demographic Stats"
+msgstr "Statistiche demografiche"
+
+#: views/default/admin/detail-demographic-stats.php:93
+msgid "Age"
+msgstr "Età"
+
+#: views/default/admin/detail-demographic-stats.php:94
+msgid "Gender"
+msgstr "Genere"
+
+#: views/default/admin/detail-demographic-stats.php:95 
+#: views/default/admin/detail-search-terms-stats.php:95
+msgid "Total Views"
+msgstr "Visite Totali"
+
+#: views/default/admin/detail-realtime-stats.php:23
+msgid "Real-Time Statistics of the Site"
+msgstr "Statistiche in tempo reale del sito"
+
+#: views/default/admin/detail-realtime-stats.php:49 
+#: views/default/admin/realtime-stats.php:15
+msgid "Visitors online"
+msgstr "Visitatori online"
+
+#: views/default/admin/detail-realtime-stats.php:53 
+#: views/default/admin/realtime-stats.php:19
+msgid "Referral"
+msgstr "Referenze"
+
+#: views/default/admin/detail-realtime-stats.php:57 
+#: views/default/admin/realtime-stats.php:23
+msgid "ORGANIC"
+msgstr "ORGANICO"
+
+#: views/default/admin/detail-realtime-stats.php:61 
+#: views/default/admin/realtime-stats.php:27
+msgid "social"
+msgstr "social"
+
+#: views/default/admin/detail-realtime-stats.php:65 
+#: views/default/admin/realtime-stats.php:31
+msgid "direct"
+msgstr "diretto"
+
+#: views/default/admin/detail-realtime-stats.php:69 
+#: views/default/admin/realtime-stats.php:35
+msgid "new"
+msgstr "nuovo"
+
+#: views/default/admin/detail-realtime-stats.php:73 
+#: views/default/admin/realtime-stats.php:39
+msgid "Returning"
+msgstr "Ritorno"
+
+#: views/default/admin/detail-realtime-stats.php:78
+msgid "Top Active posts and pages"
+msgstr "Top post e pagine attive"
+
+#: views/default/admin/detail-realtime-stats.php:86
+msgid "Top active pages and posts users are currently at"
+msgstr ""
+"Le principali pagine attive e i post che gli utenti sono attualmente su"
+
+#: views/default/admin/detail-realtime-stats.php:272
+msgid "REFERRALS"
+msgstr "Riferimenti"
+
+#: views/default/admin/detail-realtime-stats.php:275
+msgid "KEYWORDS"
+msgstr "PAROLE CHIAVI"
+
+#: views/default/admin/detail-realtime-stats.php:278
+msgid "SOCIAL"
+msgstr "Social Network"
+
+#: views/default/admin/detail-realtime-stats.php:281
+msgid "DIRECT"
+msgstr "DIRETTO"
+
+#: views/default/admin/detail-realtime-stats.php:395 
+#: views/default/admin/main-comparison-stats.php:487
+msgid "Visitors"
+msgstr "Visitatori"
+
+#: views/default/admin/detail-search-terms-stats.php:51
+msgid "Search Terms Statistics of the Site"
+msgstr "Termini di ricerca Statistiche del sito"
+
+#: views/default/admin/detail-search-terms-stats.php:85
+msgid "Search Terms Stats"
+msgstr "Termini di ricerca Statistiche"
+
+#: views/default/admin/detail-search-terms-stats.php:94
+msgid "Search Term"
+msgstr "Cerca termine"
+
+#: views/default/admin/detail-search-terms-stats.php:127
+msgid "List of the Search Terms Stats."
+msgstr "Elenco delle statistiche sui termini di ricerca."
+
+#: views/default/admin/main-comparison-stats.php:163 
+#: views/default/admin/main-comparison-stats.php:245 
+#: views/default/admin/main-comparison-stats.php:337 
+#: views/default/admin/main-comparison-stats.php:418
+msgid "Line"
+msgstr "Linea"
+
+#: views/default/admin/main-comparison-stats.php:164 
+#: views/default/admin/main-comparison-stats.php:246 
+#: views/default/admin/main-comparison-stats.php:338 
+#: views/default/admin/main-comparison-stats.php:419
+msgid "Bar"
+msgstr "Barra"
+
+#: views/default/admin/main-comparison-stats.php:166 
+#: views/default/admin/main-comparison-stats.php:248 
+#: views/default/admin/main-comparison-stats.php:340 
+#: views/default/admin/main-comparison-stats.php:421
+msgid "Restore"
+msgstr "Ripristina"
+
+#: views/default/admin/main-comparison-stats.php:167 
+#: views/default/admin/main-comparison-stats.php:249 
+#: views/default/admin/main-comparison-stats.php:341 
+#: views/default/admin/main-comparison-stats.php:422
+msgid "Save As Image"
+msgstr "Salva come immagine"
+
+#: views/default/admin/main-comparison-stats.php:488
+msgid "Views"
+msgstr "Visualizzazioni"
+
+#: views/default/admin/main-comparison-stats.php:495 
+#: views/default/admin/main-comparison-stats.php:523
+msgid "Months"
+msgstr "Mesi"
+
+#: views/default/admin/main-comparison-stats.php:498 
+#: views/default/admin/main-comparison-stats.php:526
+msgid "Years"
+msgstr "Anni"
+
+#: views/default/admin/main-comparison-stats.php:549
+msgid "Detailed Visitors and Views breakdown in months and years"
+msgstr ""
+"Ripartizione dettagliata dei visitatori e delle visualizzazioni in mesi e "
+"anni"
+
+#: views/default/admin/realtime-stats.php:11
+msgid "Real Time Stats"
+msgstr "Statistiche in tempo reale"
+
+#: views/help.php:3
+msgid "Email Support"
+msgstr "Supporto email"
+
+#: views/help.php:8
+msgid "Fetching license details, please wait..."
+msgstr "Recupero dei dettagli della licenza, attendere..."
+
+#: views/help.php:10
+msgid ""
+"We couldn't find your license information. Please switch to the License tab "
+"and enter your license."
+msgstr ""
+"Non siamo riusciti a trovare le informazioni sulla tua licenza. Passa alla "
+"scheda Licenza e inserisci la tua licenza."
+
+#: views/help.php:11
+msgid "Once completed, you may visit this tab to view your support details."
+msgstr ""
+"Una volta completato, puoi visitare questa scheda per visualizzare i "
+"dettagli del supporto."
+
+#: views/help.php:115
+#, php-format
+msgid ""
+"You have an %1$s active %2$s license. You will get front-of-the-line email "
+"support when submitting a support request below."
+msgstr ""
+"Hai una licenza %1$s attiva %2$s . Riceverai supporto email in prima linea "
+"quando invii una richiesta di supporto di seguito."
+
+#: views/help.php:119 views/help.php:174
+msgid "Success!"
+msgstr "Completato!"
+
+#: views/help.php:119 views/help.php:174
+msgid "Thanks for submitting your support request. We'll be in touch soon."
+msgstr ""
+"Grazie per aver inviato la tua richiesta di supporto. Ci metteremo in "
+"contatto presto."
+
+#: views/help.php:123 views/help.php:127 views/help.php:131 views/help.php:135 
+#: views/help.php:139
+msgid "Error!"
+msgstr "Errore!"
+
+#: views/help.php:127
+msgid "There was a problem submitting your request:"
+msgstr "Si è verificato un problema durante l’invio della richiesta:"
+
+#: views/help.php:131
+msgid "Please select your email address."
+msgstr "Seleziona il tuo indirizzo email."
+
+#: views/help.php:135
+msgid "Please enter a subject"
+msgstr "Inserisci un oggetto"
+
+#: views/help.php:139
+msgid "Please enter a message."
+msgstr "Inserisci un messaggio."
+
+#: views/help.php:147
+msgid "Select your email address"
+msgstr "Seleziona il tuo indirizzo email"
+
+#: views/help.php:151
+#, php-format
+msgid ""
+"Replies will be sent to this email address. Update your name &amp; email in "
+"%1$s Your Account%2$s."
+msgstr ""
+"Le risposte verranno inviate a questo indirizzo email. Aggiorna il tuo nome "
+"e il tuo nome invia un’email a %1$s Il tuo account%2$s."
+
+#: views/help.php:168
+msgid "Include your diagnostic information and error log (shown below)"
+msgstr ""
+"Includere le informazioni diagnostiche e il registro degli errori (mostrati "
+"di seguito)"
+
+#: views/help.php:178
+#, php-format
+msgid ""
+"Having trouble submitting the form? Email your support request to %1$s "
+"support@analytify.io%2$s instead."
+msgstr ""
+"Hai problemi nell’invio del modulo? Invia invece la tua richiesta di "
+"supporto via email a %1$s support@analytify.io%2$s."
+
+#: views/old/front/browser-stats.php:8
+msgid "Top Browsers"
+msgstr "Migliori Browsers"
+
+#: views/old/front/browser-stats.php:18
+msgid "OS"
+msgstr "OS"
+
+#: views/old/front/browser-stats.php:44
+msgid "These are the top browsers of this page."
+msgstr "Questi sono i browser principali di questa pagina."
+
+#: views/old/front/general-stats.php:9
+msgid "General Statistics"
+msgstr "Statistiche generali"
+
+#: views/old/front/general-stats.php:54
+msgid "AVERAGE PAGES"
+msgstr "PAGINE MEDIA"
+
+#: views/old/front/general-stats.php:88
+msgid "USER TYPE"
+msgstr "TIPOLOGIA DI UTENTE"
+
+#: views/old/front/general-stats.php:107
+msgid "These are the general statistics of this page."
+msgstr "Queste sono le statistiche generali di questa pagina."
+
+#: views/old/front/keywords-stats.php:6
+msgid "TOP KEYWORDS"
+msgstr "PAROLE CHIAVE PRINCIPALI"
+
+#: views/old/front/keywords-stats.php:40
+msgid "These are the keywords people are searching for this page."
+msgstr ""
+"Queste sono le parole chiave che le persone stanno cercando per questa "
+"pagina."
+
+#: views/old/front/mobile-stats.php:7
+msgid "Mobile device Statistics"
+msgstr "Statistiche sui dispositivi mobili"
+
+#: views/old/front/mobile-stats.php:15 views/old/front/referrers-stats.php:15
+msgid "#"
+msgstr "#"
+
+#: views/old/front/mobile-stats.php:16
+msgid "Device"
+msgstr "Dispositivo"
+
+#: views/old/front/mobile-stats.php:41
+msgid "Listing statistics of Mobile usage."
+msgstr "Elenco delle statistiche sull’utilizzo del cellulare."
+
+#: views/old/front/os-stats.php:18
+msgid "Operating System (Version)"
+msgstr "Sistema operativo (versione)"
+
+#: views/old/front/os-stats.php:43
+msgid "Listing statistics of top Operating Systems."
+msgstr "Elenco statistiche dei migliori sistemi operativi."
+
+#: views/old/front/referrers-stats.php:16
+msgid "Social referrer"
+msgstr "Social correlati"
+
+#: views/old/front/referrers-stats.php:46
+msgid "These are the top referrers of this page."
+msgstr "Questi sono i principali referrer di questa pagina."
+
+#: views/old/front/social-stats.php:8
+msgid "Social media Statistics"
+msgstr "Statistiche Social media"
+
+#: views/old/front/social-stats.php:17
+msgid "Social"
+msgstr "Social"
+
+#: views/old/front/social-stats.php:42
+msgid "These are the social media statistics of this page."
+msgstr "Queste sono le statistiche sui social media di questa pagina."
+
+#: wp-analytify-pro.php:68
+msgid "The following required plugin is currently inactive &mdash; "
+msgstr "Il seguente plugin richiesto è attualmente inattivo  &mdash; "
+
+#: wp-analytify-pro.php:68
+msgid "Click here to activate Analytify Core (Free)"
+msgstr "Fai clic qui per attivare Analytify Core (gratuito)"
+
+#: wp-analytify-pro.php:79
+msgid ""
+"Please update Analytify Core to latest Free version to enable PRO features "
+"&mdash; "
+msgstr ""
+"Aggiorna Analytify Core all’ultima versione gratuita per abilitare le "
+"funzionalità PRO &mdash; "
+
+#: wp-analytify-pro.php:79
+msgid "Update now"
+msgstr "Aggiorna ora"
+
+#: wp-analytify-pro.php:90
+msgid "The following required plugin is not installed &mdash; "
+msgstr "Il seguente plugin richiesto non è installato &mdash; "
+
+#: wp-analytify-pro.php:90
+msgid "Install Analytify Core (Free) now"
+msgstr "Installa Analytify Core (gratuito) adesso"
+
+#. Plugin Name of the plugin/theme
+msgid "Analytify Pro"
+msgstr "Analytify Pro"
+
+#. Plugin URI of the plugin/theme
+msgid "https://analytify.io/"
+msgstr "https://analytify.io/"
+
+#. Description of the plugin/theme
+msgid ""
+"Analytify makes Google Analytics simple for everything in WordPress (posts,"
+"pages etc). It presents the statistics in a beautiful way under the "
+"WordPress Posts/Pages at front end, backend and in its own Dashboard. This "
+"provides Stats from Country, Referrers, Social media, General stats, New "
+"visitors, Returning visitors, Exit pages, Browser wise and Top keywords. "
+"This plugin provides the RealTime statistics in a new UI that is easy to "
+"understand and looks good."
+msgstr ""
+"Analytify rende Google Analytics semplice per tutto in WordPress (post, "
+"pagine, ecc.). Presenta le statistiche in modo meraviglioso sotto i "
+"post/pagine di WordPress nel front-end, nel back-end e nella propria "
+"dashboard. Ciò fornisce statistiche per paese, referrer, social media, "
+"statistiche generali, nuovi visitatori, visitatori di ritorno, pagine di "
+"uscita, browser e parole chiave principali. Questo plugin fornisce le "
+"statistiche RealTime in una nuova interfaccia utente facile da capire e di "
+"bell’aspetto."
+
+#. Author of the plugin/theme
+msgid "WPBrigade"
+msgstr "WPBrigade"
+
+#. Author URI of the plugin/theme
+msgid "https://wpbrigade.com/"
+msgstr "https://wpbrigade.com/"

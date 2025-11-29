@@ -1,0 +1,212 @@
+# Copyright (C) 2022 WPBrigade
+# This file is distributed under the same license as the Analytify - Authors Tracking plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Analytify - Authors Tracking 3.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-analytify-"
+"authors\n"
+"Last-Translator: \n"
+"Language-Team: Italiano\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2022-08-11T06:58:46+00:00\n"
+"PO-Revision-Date: 2023-11-29 12:15+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: wp-analytify-authors\n"
+"Language: it_IT\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Loco-Version: 2.6.6; wp-6.1.1"
+
+#. Plugin Name of the plugin
+msgid "Analytify - Authors Tracking"
+msgstr "Analytify - Autori Di Monitoraggio"
+
+#. Plugin URI of the plugin
+msgid ""
+"https://analytify.io/add-ons/authors-tracking/?utm_source=analytify-"
+"authors&utm_medium=plugin-uri"
+msgstr ""
+"https://analytify.io/add-ons/authors-tracking/?utm_source=analytify-"
+"authors&utm_medium=plugin-uri"
+
+#. Description of the plugin
+msgid ""
+"Analytify's Authors Tracking Addon will enable you to track the performance "
+"of various authors on your website. This will help in deciding  which "
+"Authors are performing the best for your website."
+msgstr ""
+"Analytify gli Autori di Monitoraggio Addon vi permetterà di monitorare le "
+"prestazioni dei vari autori sul tuo sito web. Questo vi aiuterà a decidere "
+"quale gli Autori stanno eseguendo i migliori per il vostro sito web."
+
+#. Author of the plugin
+msgid "WPBrigade"
+msgstr "WPBrigade"
+
+#. Author URI of the plugin
+msgid ""
+"https://wpbrigade.com/?utm_source=analytify-authors&utm_medium=author-uri"
+msgstr ""
+"https://wpbrigade.com/?utm_source=analytify-authors&utm_medium=author-uri"
+
+#: classes/analytify-author-tracking.php:208
+msgid "No activity during this period."
+msgstr "Nessuna attività durante questo periodo."
+
+#: classes/analytify-author-tracking.php:209
+msgid "Something went wrong. Please try again."
+msgstr "Qualcosa è andato storto. Si prega di riprovare."
+
+#: classes/analytify-author-tracking.php:254
+msgid "Authors Tracking"
+msgstr "Gli Autori Di Monitoraggio"
+
+#: classes/analytify-author-tracking.php:271
+msgid "Authors Tracking:"
+msgstr "Gli Autori Di Monitoraggio:"
+
+#: classes/analytify-author-tracking.php:280
+msgid "Activate License"
+msgstr "Attivare La Licenza"
+
+#: classes/analytify-author-tracking.php:354
+msgid "You must be authenticated to see the Analytics Dashboard."
+msgstr "Devi essere autenticato per vedere la Dashboard."
+
+#: classes/analytify-author-tracking.php:357
+msgid "You don't have access to Analytify Dashboard."
+msgstr "Non hai accesso a Analytify Cruscotto."
+
+#: classes/class-analytify-author-rest-api.php:135
+msgid "Invalid endpoint."
+msgstr "Endpoint non valido."
+
+#: classes/class-analytify-author-rest-api.php:147
+#: classes/class-analytify-author-rest-api.php:153
+msgid "Invalid author id."
+msgstr "Invalid id autore."
+
+#: classes/class-analytify-author-rest-api.php:157
+msgid "all authors"
+msgstr "tutti gli autori"
+
+#: classes/class-analytify-author-rest-api.php:165
+msgid "#"
+msgstr "#"
+
+#: classes/class-analytify-author-rest-api.php:171
+msgid "Post"
+msgstr "Post"
+
+#: classes/class-analytify-author-rest-api.php:176
+msgid "Author"
+msgstr "Autore"
+
+#: classes/class-analytify-author-rest-api.php:181
+msgid "Sessions"
+msgstr "Le sessioni di"
+
+#: classes/class-analytify-author-rest-api.php:186
+msgid "Page Views"
+msgstr "Visualizzazioni Di Pagina"
+
+#: classes/class-analytify-author-rest-api.php:191
+msgid "Visitors"
+msgstr "I visitatori"
+
+#: classes/class-analytify-author-rest-api.php:196
+msgid "Avg. Time"
+msgstr "Avg. Tempo"
+
+#: classes/class-analytify-author-rest-api.php:201
+msgid "Bounce Rate"
+msgstr "La Frequenza Di Rimbalzo"
+
+#. Translators: %s is the error message.
+#: classes/class-analytify-author-rest-api.php:319
+msgid "Top posts by %s."
+msgstr "Migliori post by %s."
+
+#: classes/class-analytify-author-rest-api.php:376
+msgid ""
+"Authors Dashboard can't be loaded until you enable the Custom Dimensions "
+"addon and setup the Author Custom Dimension."
+msgstr ""
+"Autori Dashboard non può essere caricato fino a quando non si attiva la "
+"Dimensioni Personalizzate addon e installazione l'Autore Dimensione "
+"Personalizzata."
+
+#: classes/class-analytify-author-rest-api.php:377
+#: classes/class-analytify-author-rest-api.php:382
+msgid "Click here to read our guide on Custom Dimensions"
+msgstr "Clicca qui per leggere la nostra guida su Dimensioni Personalizzate"
+
+#: classes/class-analytify-author-rest-api.php:381
+msgid ""
+"Authors Dashboard can't be loaded until you setup the Author Custom "
+"Dimension."
+msgstr ""
+"Autori Dashboard non può essere caricato fino a quando si imposta l'Autore "
+"Dimensione Personalizzata."
+
+#: classes/class-analytify-author-rest-api.php:386
+msgid "Unable To Fetch Reports"
+msgstr "Impossibile Recuperare I Rapporti"
+
+#. Translators: %s: Analytify core version
+#: views/author-dashboard.php:16
+msgid "Changelog - v%s"
+msgstr "Changelog - v%s"
+
+#: views/author-dashboard.php:36
+msgid "Authors Dashboard"
+msgstr "Autori Dashboard"
+
+#: views/author-dashboard.php:47
+msgid "Choose Author To View Stats:"
+msgstr "Scegli Autore Per Visualizzare Le Statistiche:"
+
+#: views/author-dashboard.php:50
+msgid "- All Authors -"
+msgstr "- Tutti Gli Autori -"
+
+#: views/author-dashboard.php:75
+msgid "Author Stats"
+msgstr "Autore Statistiche"
+
+#. translators: %s: analytify min supported version.
+#: wp-analytify-authors.php:111 wp-analytify-authors.php:122
+#: wp-analytify-authors.php:133 wp-analytify-authors.php:145
+msgid "Attention:"
+msgstr "Attenzione:"
+
+#: wp-analytify-authors.php:111
+msgid "Please Install Analytify Pro to use Analytify Authors Dashboard addon."
+msgstr ""
+"Si prega di Installare Analytify Pro per utilizzare Analytify Autori "
+"Dashboard addon."
+
+#. translators: %s: analytify min supported version.
+#: wp-analytify-authors.php:122
+msgid ""
+"The minimum version of Analytify required for Analytify Authors Dashboard "
+"addon is %s. You need to update Analytify Core (Free)."
+msgstr ""
+"La versione minima di Analytify richiesto per Analytify Autori Dashboard "
+"addon è %s. È necessario aggiornare Analytify Core (Gratuito)."
+
+#. translators: %s: analytify min supported version.
+#: wp-analytify-authors.php:133
+msgid ""
+"The minimum version of Analytify Pro required for Analytify Authors "
+"Dashboard addon is %s. You need to update Analytify Pro."
+msgstr ""
+"La versione minima di Analytify Pro per Analytify Autori Dashboard addon è "
+"%s. È necessario aggiornare Analytify Pro."
+
+#: wp-analytify-authors.php:145
+msgid "Please activate Analytify Pro to use Analytify Authors Dashboard addon."
+msgstr ""
+"Si prega di attivare Analytify Pro per utilizzare Analytify Autori Dashboard "
+"addon."

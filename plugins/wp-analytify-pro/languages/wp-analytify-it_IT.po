@@ -1,0 +1,2208 @@
+# Translation of Plugins - Analytify &#8211; Google Analytics Dashboard For WordPress (GA4 analytics made easy) - Stable (latest release) in Italian
+# This file is distributed under the same license as the Plugins - Analytify &#8211; Google Analytics Dashboard For WordPress (GA4 analytics made easy) - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-07-13 15:13:47+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.0-alpha.11\n"
+"Language: it\n"
+"Project-Id-Version: Plugins - Analytify &#8211; Google Analytics Dashboard For WordPress (GA4 analytics made easy) - Stable (latest release)\n"
+
+#: wp-analytify.php:1299
+msgid " PRO vs FREE"
+msgstr " Pro vs Gratuito"
+
+#: wp-analytify.php:1272
+msgid " License"
+msgstr " Licenza"
+
+#: wp-analytify.php:1257
+msgid " Help"
+msgstr " Aiuto"
+
+#: wp-analytify.php:1244
+msgid " Settings"
+msgstr " Impostazioni"
+
+#: wp-analytify.php:1214
+msgid " Dashboards"
+msgstr " Bacheche"
+
+#: inc/analytics-dashboard.php:272
+msgid "Keywords (How People Are Finding Your Website)"
+msgstr "Parole chiave (come le persone trovano il tuo sito web)"
+
+#: inc/analytics-dashboard.php:42 views/default/admin/addons-promo.php:14
+msgid "View Changelog"
+msgstr "Vedi l'elenco delle modifiche (Changelog)"
+
+#: classes/analytify-utils.php:453
+msgid "Yesterday"
+msgstr "Ieri"
+
+#: classes/analytify-settings.php:255
+msgid "Disable if you don't want to load statistics on all pages by default."
+msgstr "Disabilita se non vuoi che come predefinito vengano caricate le statistiche in tutte le pagine."
+
+#: wp-analytify.php:1834
+msgid "%1$sNotice:%2$s Please update the following plugins to make them work with the Analytify 5.0.0 smoothly. %3$s"
+msgstr "%1$sAvviso:%2$s Aggiorna i seguenti plugin per farli funzionare con Analytify 5.0.0 senza problemi. %3$s"
+
+#: wp-analytify.php:1029
+msgid "Something went wrong. Please try again."
+msgstr "Qualcosa è andato storto. Riprova più tardi."
+
+#: wp-analytify.php:909
+msgid "Something went wrong. Please try again later single."
+msgstr "Qualcosa è andato storto. Riprova più tardi."
+
+#: wp-analytify.php:908 wp-analytify.php:1028
+msgid "No activity during this period."
+msgstr "Nessuna attività durante questo periodo."
+
+#: views/default/admin/single-general-stats.php:40
+msgid "Page Views are the total number of Page views, Viewed by visitors including repeated views."
+msgstr "Le visualizzazioni di pagina sono il numero totale di pagine visualizzate dai visitatori, comprese le visualizzazioni ripetute."
+
+#: inc/analytics-dashboard.php:256
+msgid "Upgrade Now"
+msgstr "Aggiorna ora"
+
+#: inc/analytics-dashboard.php:255
+msgid "Premium feature"
+msgstr "Caratteristica Premium"
+
+#: inc/analytics-dashboard.php:251
+msgid "Upgrade to Pro"
+msgstr "Aggiorna a Pro"
+
+#: inc/analytics-dashboard.php:249
+msgid "Dismiss"
+msgstr "Ignora"
+
+#: classes/analytify-utils.php:295
+msgid "%1$sInsufficient Authentication Scopes:%2$s Please reauthenticate Analytify with your Google Analytics account and select all permission scopes at the Auth screen to ensure data from your website is properly tracked in Google Analytics."
+msgstr "%1$sScopi di autenticazione insufficienti:%2$s effettua nuovamente l'autenticazione ad Analytify con il tuo account Google Analytics e seleziona tutti gli scopi di autorizzazione nella schermata Auth per garantire che i dati del tuo sito web siano tracciati correttamente in Google Analytics."
+
+#: classes/analytify-settings.php:1396 inc/class-wpa-adminbar.php:40
+msgid "Refresh Statistics"
+msgstr "Ricarica statistiche"
+
+#: classes/analytify-settings.php:333
+msgid "Analytify creates measurement protocol secret itself, however you can also create your own secret key."
+msgstr "Analytify crea autonomamente il segreto del protocollo di misurazione, ma è anche possibile creare la propria chiave segreta."
+
+#: classes/analytify-settings.php:332
+msgid "Measurement Protocol Secret"
+msgstr "Segreto del protocollo di misurazione"
+
+#: classes/analytify-settings.php:326
+msgid "Choose GA4 data/web stream to use for website tracking."
+msgstr "Scegli i dati GA4/flusso web da utilizzare per il tracciamento del sito web."
+
+#: classes/analytify-settings.php:325
+msgid "Data Streams"
+msgstr "Flussi dati"
+
+#: classes/analytify-settings.php:305
+msgid "Select either Google Analytics 4(GA4) or Universal Analytics(UA)"
+msgstr "Seleziona Google Analytics 4(GA4) o Universal Analytics(UA)"
+
+#: classes/analytify-settings.php:304
+msgid "Google Analytics Version"
+msgstr "Versione Google Analytics"
+
+#: classes/analytify-settings.php:222
+msgid "Select your Google Analytics website profile/stream for Analytify front-end/back-end statistics. <br /><strong>Note:</strong> Choose UA or GA4 properties from the above list."
+msgstr "Seleziona il profilo/stream del tuo sito web di Google Analytics per le statistiche frontend/backend di Analytify. <br /><strong>Nota:</strong> Scegli le proprietà UA o GA4 dall'elenco in alto."
+
+#: classes/analytify-rest-api.php:1699
+msgid "%s days ago"
+msgstr "%s giorni fa"
+
+#: classes/analytify-rest-api.php:1631
+msgid "Total time visitors spent on your site: %s?"
+msgstr "Tempo totale che i visitatori trascorrono sul tuo sito: %s?"
+
+#: classes/analytify-rest-api.php:1610
+msgid "Total Reached"
+msgstr "Totale raggiunti"
+
+#: classes/analytify-rest-api.php:1605
+msgid "Scroll Percentage"
+msgstr "Percentuale di scorrimento"
+
+#: classes/analytify-rest-api.php:1553
+msgid "Displaying Analytics of this page from %1$s to %2$s."
+msgstr "Visualizzazione di Analytics per questa pagina da %1$s a %2$s."
+
+#: classes/analytify-rest-api.php:1550
+msgid "No sections found."
+msgstr "Nessuna sezione trovata."
+
+#: classes/analytify-rest-api.php:1457
+msgid "Engagement Rate"
+msgstr "Tasso di coinvolgimento"
+
+#: classes/analytify-rest-api.php:1447
+msgid "User Engagement Duration"
+msgstr "Durata del coinvolgimento dell'utente"
+
+#: classes/analytify-rest-api.php:1150
+msgid "Clicks"
+msgstr "Clic"
+
+#: classes/analytify-rest-api.php:1145
+msgid "Impressions"
+msgstr "Impressioni"
+
+#: classes/analytify-rest-api.php:1140
+msgid "Keywords"
+msgstr "Parole chiave"
+
+#: classes/analytify-rest-api.php:1124 classes/analytify-utils.php:940
+msgid "Message:"
+msgstr "Messaggio:"
+
+#: classes/analytify-rest-api.php:1124 classes/analytify-utils.php:939
+msgid "Status:"
+msgstr "Stato:"
+
+#: classes/analytify-rest-api.php:1123
+msgid "Unable To Fetch Reports"
+msgstr "Impossibile recuperare i rapporti"
+
+#: classes/analytify-rest-api.php:1091
+msgid "Top browsers and operating systems."
+msgstr "I maggiori browser e sistemi operativi."
+
+#: classes/analytify-rest-api.php:851
+msgid "Hight"
+msgstr "Altezza"
+
+#: classes/analytify-rest-api.php:614
+msgid "#"
+msgstr "#"
+
+#: classes/analytify-rest-api.php:261
+msgid "The number of sessions that lasted longer than 10 seconds, or had a conversion event, or had 2 or more page views."
+msgstr "Il numero di sessioni che sono durate più di 10 secondi, o che hanno avuto un evento di conversione, o che hanno avuto 2 o più visualizzazioni di pagina."
+
+#: classes/analytify-rest-api.php:253
+msgid "A new session is the time period when a new user comes to your website and is actively engaged with your website."
+msgstr "Una nuova sessione è il periodo di tempo in cui un nuovo utente si impegna attivamente con il tuo sito web."
+
+#: classes/analytify-rest-api.php:246
+msgid "Pages per Session is the number of pages viewed by a user during a single session. Repeated views are counted."
+msgstr "Pagine per sessione è il numero di pagine visualizzate da un utente durante una singola sessione. Vengono conteggiate le visualizzazioni ripetute."
+
+#: classes/analytify-rest-api.php:245
+msgid "Pages per Session"
+msgstr "Pagine per sessione"
+
+#: classes/analytify-rest-api.php:227
+msgid "Page Views are the total number of Pageviews, these include repeated views."
+msgstr "Le visualizzazioni di pagina sono il numero totale di pagine visualizzate, queste comprendono le visualizzazioni ripetute."
+
+#: classes/analytify-report-core.php:220 classes/analytify-report-core.php:224
+#: classes/analytify-report-core.php:272 classes/analytify-report-core.php:276
+#: classes/analytify-rest-api.php:1698
+msgid "%"
+msgstr "%"
+
+#: classes/analytify-report-abstract.php:140
+msgid "Number of page views by a user during a single session. Repeated views are counted."
+msgstr "Numero di pagine viste da un utente durante una singola sessione. Vengono conteggiate le visualizzazioni ripetute."
+
+#: classes/analytify-report-abstract.php:138 classes/analytify-rest-api.php:260
+#: classes/analytify-rest-api.php:1452
+msgid "Engaged Sessions"
+msgstr "Sessioni impegnate"
+
+#: classes/analytify-report-abstract.php:128 classes/analytify-rest-api.php:239
+msgid "Percentage of single page visits (i.e number of visits in which a visitor leaves your website from the landing page without browsing your website)."
+msgstr "Percentuale di visite di una singola pagina (cioè numero di visite in cui un visitatore lascia il tuo sito web dalla pagina di destinazione senza navigare nel tuo sito web)."
+
+#: classes/analytify-report-abstract.php:116
+msgid "Total number of Page Views, these include repeated views."
+msgstr "Numero totale di visualizzazioni della pagina, comprese le visualizzazioni ripetute."
+
+#: classes/analytify-report-abstract.php:114 classes/analytify-rest-api.php:226
+msgid "Page Views"
+msgstr "Visualizzazioni di pagina"
+
+#: classes/analytify-report-abstract.php:110 classes/analytify-rest-api.php:221
+msgid "Users who complete a minimum of one session on your website."
+msgstr "Utenti che completano almeno una sessione sul tuo sito web."
+
+#: classes/analytify-report-abstract.php:104 classes/analytify-rest-api.php:215
+msgid "A session is a time period in which a user is actively engaged with your website."
+msgstr "Una sessione è il periodo di tempo in cui un utente si impegna attivamente con il tuo sito web."
+
+#: analytify-general.php:1206
+msgid "Analytify gets GA4 Keyword stats from Search Console. Make sure you've verified and have owner access to your site in Search Console."
+msgstr "Analytify ottiene le statistiche delle parole chiave GA4 da Search Console. Assicurati di aver verificato e di avere accesso come proprietario al tuo sito in Search Console."
+
+#: analytify-general.php:1172
+msgid "No URL found for the selected stream"
+msgstr "Nessun URL trovato per il flusso selezionato"
+
+#: wp-analytify.php:689
+msgid "%1$s Required by Analytify Dashboard Widget %2$s | "
+msgstr "%1$s Necessario per Analytify Dashboard Widget %2$s | "
+
+#: wp-analytify.php:685
+msgid "%1$s Required by Analytify Pro %2$s | "
+msgstr "%1$s Necessario per Analytify Pro %2$s | "
+
+#: classes/analytify-settings.php:1429
+msgid "Reloading settings page to reflect settings.."
+msgstr "Ricarica la pagina impostazioni per propagare le impostazioni.."
+
+#: classes/analytify-settings.php:1428
+msgid "Import completed successfully!"
+msgstr "Importazione completata con successo!"
+
+#: classes/analytify-settings.php:1426
+msgid "Upload Import File"
+msgstr "Carica file d'importazione"
+
+#: classes/analytify-settings.php:1423
+msgid "This will not include your Google authentication, you might need to authenticate again after import."
+msgstr "Questo non include l'autenticazione di Google; potrebbe essere necessario effettuare nuovamente l'autenticazione dopo l'importazione."
+
+#: classes/analytify-settings.php:1422
+msgid "Select the export file and click on Upload Import File button."
+msgstr "Selezionare il file di esportazione e fare clic sul pulsante Carica file di importazione."
+
+#: classes/analytify-settings.php:1418
+msgid "Download Export File"
+msgstr "Scarica il file di esportazione"
+
+#: classes/analytify-settings.php:1417
+msgid "Export the Analytify settings file in JSON format."
+msgstr "Esporta il file delle impostazioni di Analytify in formato JSON"
+
+#: classes/analytify-settings.php:1413
+msgid "Import / Export Analytify Settings"
+msgstr "Importa/Esporta impostazioni di Analytify"
+
+#: classes/analytify-settings.php:1408
+msgid "View Error Logs"
+msgstr "Vedi registri degli errori"
+
+#: classes/analytify-settings.php:1407
+msgid "Download Diagnostic Log"
+msgstr "Scarica registri di diagnostica"
+
+#: inc/analytics-dashboard.php:58
+msgid "Overview Dashboard"
+msgstr "Bacheca panoramica"
+
+#: wp-analytify.php:2661
+msgid "Upgrade to Analytify Pro"
+msgstr "Aggiorna ad Analytify Pro"
+
+#: wp-analytify.php:2657
+msgid "This is a PRO feature."
+msgstr "Questa è una caratteristica Pro."
+
+#: classes/analytify-settings.php:459
+msgid "This will add inline css code in admin dashboard pages of Analytify"
+msgstr "Questo aggiungerà un codice CSS in linea nelle pagine della bacheca di amministrazione di Analytify."
+
+#: inc/analytics-dashboard.php:101
+msgid "Export General Stats"
+msgstr "Esporta statistiche generali"
+
+#: classes/analytify-settings.php:944
+msgid "Email Address"
+msgstr "Indirizzo email"
+
+#: classes/analytify-settings.php:943
+msgid "Name"
+msgstr "Nome"
+
+#: classes/analytify-email.php:133
+msgid "Receiver Email Address"
+msgstr "Indirizzo email del destinatario"
+
+#: classes/analytify-email.php:125
+msgid "Sender Email Address"
+msgstr "Indirizzo email del mittente"
+
+#: wp-analytify.php:2107
+msgid "I've already left a 5-star review"
+msgstr "Ho già lasciato una recensione a 5 stelle"
+
+#: wp-analytify.php:2103
+msgid "How's Analytify going, impressed?"
+msgstr "Come sta andando Analytify, sei rimasto sorpreso?"
+
+#: wp-analytify.php:1941
+msgid "I have moved to gtag.js"
+msgstr "Sono passato a gtag.js"
+
+#: wp-analytify.php:1938
+msgid "Analytify introduced the new gtag.js tracking mode. Switch it now from plugin Advanced settings to use recommended Google Analytics gtag.js tracking method. <br />"
+msgstr "Analytify ha introdotto la nuova modalità di tracciamento gtag.js. Attivala ora dalle impostazioni avanzate del plugin per utilizzare il metodo di tracciamento gtag.js raccomandato da Google Analytics. <br />"
+
+#: classes/analytify-settings.php:1436
+msgid "Videos %1$s (Subscribe To Our Youtube Channel) %2$s"
+msgstr "Video %1$s (iscriviti al nostro canale Youtube) %2$s"
+
+#: classes/analytify-settings.php:232
+msgid "Select your Google Analytics website profile/stream for Analytify dashboard statistics. <br /><strong>Note:</strong> Not seeing new GA4 properties in the above list? See <a href=\"https://analytify.io/doc/how-to-integrate-analytify-with-google-analytics-4-ga4/\" target=\"_blank\">why and how to fix it</a>."
+msgstr "Seleziona il profilo/stream del tuo sito web di Google Analytics per le statistiche della bacheca di Analytify. <br /><strong>Nota:</strong> Non vedi le proprietà GA4 nell'elenco di sopra? Vedi <a href=\"https://analytify.io/doc/how-to-integrate-analytify-with-google-analytics-4-ga4/\" target=\"_blank\">perché e come correggere questo</a>."
+
+#: classes/analytify-email.php:126
+msgid "Sender Email Address."
+msgstr "Indirizzo email del mittente"
+
+#: wp-analytify.php:1915
+msgid "%1$sNotice:%2$s Please update the following plugins to make them work with the Analytify gtag.js tracking mode. %3$s"
+msgstr "%1$sAvviso:%2$s Aggiorna i seguenti plugin per farli funzionare con la modalità di tracciamento Analytify gtag.js. %3$s"
+
+#: classes/analytify-settings.php:439
+msgid "All the linked domains separated by a comma"
+msgstr "Tutti i domini collegati separati da una virgola"
+
+#: classes/analytify-settings.php:438
+msgid "Domain"
+msgstr "Dominio"
+
+#: classes/analytify-settings.php:316
+msgid "Recommended: Upgrade to the gtag.js tracking mode for the latest Google Analytics tracking features."
+msgstr "Consigliato: aggiorna la modalità di tracciamento gtag.js per ottenere le ultime funzionalità di tracciamento di Google Analytics."
+
+#: classes/analytify-settings.php:315
+msgid "Tracking mode"
+msgstr "Modalità di tracciamento"
+
+#: classes/analytify-utils.php:401
+msgid "%1$sUnexpected Error:%2$s An unexpected error occurred while getting profiles list from the Google Analytics account. let us know this issue in Help tab of Analytify->settings page."
+msgstr "%1$sErrore imprevisto:%2$s Si è verificato un errore imprevisto durante l'acquisizione dell'elenco dei profili dall'account di Google Analytics. Facci sapere di questo problema tramite la scheda Aiuto della pagina Analytify->Impostazioni."
+
+#. Description of the plugin
+msgid "Analytify brings a brand new and modern feeling of Google Analytics superbly integrated within the WordPress."
+msgstr "Analytify offre una nuova e moderna sensazione di Google Analytics superbamente integrata con WordPress."
+
+#: views/email/general-stats-deprecated.php:465
+#: views/email/general-stats-single.php:112 views/email/general-stats.php:507
+msgid "Upgrade to Analytify Pro + Email Notifications bundle"
+msgstr "Aggiorna al pacchetto Analytify Pro + Email Notifications"
+
+#: views/email/general-stats-deprecated.php:461
+#: views/email/general-stats-single.php:108 views/email/general-stats.php:503
+msgid "Buy Email Notifications addon"
+msgstr "Acquista l'add-on Email Notifications"
+
+#: views/email/general-stats-deprecated.php:435
+#: views/email/general-stats-deprecated.php:438
+#: views/email/general-stats-deprecated.php:441
+#: views/email/general-stats-deprecated.php:448
+#: views/email/general-stats-single.php:82
+#: views/email/general-stats-single.php:85
+#: views/email/general-stats-single.php:88
+#: views/email/general-stats-single.php:95
+#: views/email/general-stats-single.php:98 views/email/general-stats.php:474
+#: views/email/general-stats.php:477 views/email/general-stats.php:480
+#: views/email/general-stats.php:489
+msgid "checkmark"
+msgstr "segno di spunta"
+
+#: inc/analytify-go-pro.php:130
+msgid "Forms Tracking (addon)"
+msgstr "Forms Tracking (add-on)"
+
+#: inc/analytify-go-pro.php:129
+msgid "Authors Tracking (addon)"
+msgstr "Authors Tracking (add-on)"
+
+#: inc/analytify-go-pro.php:127
+msgid "Google AMP Support"
+msgstr "Compatibilità con Google AMP"
+
+#: inc/analytify-go-pro.php:126
+msgid "Google Optimize Support"
+msgstr "Compatibilità con Google Optimize"
+
+#: inc/analytify-go-pro.php:124
+msgid "404 Page, Ajax & JS Error Stats"
+msgstr "Statistiche errori pagine 404, Ajax & JS"
+
+#: inc/analytify-go-pro.php:121
+msgid "Real-Time Live Stats"
+msgstr "Statistiche in tempo reale"
+
+#: inc/analytify-go-pro.php:118
+msgid "Email Notifications (addon)"
+msgstr " Notifiche email (add-on)"
+
+#: inc/page-addons.php:196
+msgid "Something Went Wrong"
+msgstr "Si è verificato un problema"
+
+#: inc/page-addons.php:189
+msgid "Deactivated"
+msgstr "Disattivato"
+
+#: inc/page-addons.php:182
+msgid "Deactivating..."
+msgstr "Disattivazione in corso…"
+
+#: inc/page-addons.php:173
+msgid "Activated"
+msgstr "Attivato"
+
+#: inc/page-addons.php:166
+msgid "Activating..."
+msgstr "Attivazione in corso..."
+
+#: inc/page-addons.php:79 inc/page-addons.php:137
+msgid "%1$s Deactivate add-on %2$s"
+msgstr "%1$s Disattiva add-on %2$s"
+
+#: classes/analytify-rest-api.php:1294
+msgid "Number of visitors coming from Social Channels."
+msgstr "Numero di visitatori provenienti dai canali social."
+
+#: inc/analytics-dashboard.php:311
+msgid "Social Network"
+msgstr "Reti social"
+
+#: classes/analytify-rest-api.php:1442 classes/analytify-rest-api.php:1493
+msgid "Title / Link"
+msgstr "Titolo/link"
+
+#: classes/analytify-report-abstract.php:134
+#: views/default/admin/single-general-stats-deprecated.php:64
+msgid "A new session is a time period when a new user comes to your website and is actively engaged with your website."
+msgstr "Una nuova sessione è un periodo di tempo in cui un nuovo utente si impegna attivamente con il tuo sito web."
+
+#: views/default/admin/single-general-stats-deprecated.php:56
+#: views/default/admin/single-general-stats.php:56
+msgid "Percentage of Single page visits (i.e Number of visits in which a visitor leaves your website from the landing page without browsing your website)."
+msgstr "Percentuale di visite di una singola pagina (cioè numero di visite in cui un visitatore lascia il tuo sito web dalla pagina di destinazione senza navigare nel tuo sito web)."
+
+#: classes/analytify-report-abstract.php:122 classes/analytify-rest-api.php:233
+#: views/default/admin/single-general-stats-deprecated.php:48
+#: views/default/admin/single-general-stats.php:48
+msgid "Total time that a single user spends on your website."
+msgstr "Tempo totale che un singolo utente trascorre sul tuo sito web."
+
+#: views/default/admin/single-general-stats-deprecated.php:40
+msgid "Page Views are the total number of Pageviews, Viewed by visitors including repeated views."
+msgstr "Le visualizzazioni di pagina sono il numero totale di pagine visualizzate dai visitatori, comprese le visualizzazioni ripetute."
+
+#: views/default/admin/single-general-stats-deprecated.php:32
+#: views/default/admin/single-general-stats.php:32
+msgid "Users, who complete a minimum one session on your website or content."
+msgstr "Utenti che completano almeno una sessione sul tuo sito web o contenuto."
+
+#: views/default/admin/single-general-stats-deprecated.php:24
+#: views/default/admin/single-general-stats.php:24
+msgid "A session is a time period in which a user is actively engaged with your Website."
+msgstr "Una sessione è il periodo di tempo in cui un utente si impegna attivamente con il tuo sito web."
+
+#: analytify-general.php:1586
+msgid "No Activity During This Period."
+msgstr "Nessuna attività durante questo periodo."
+
+#: wp-analytify.php:1311
+msgid "Analytify Promo"
+msgstr "Promo di Analytify"
+
+#: wp-analytify.php:1273
+msgid "License"
+msgstr "Licenza"
+
+#: classes/class.upgrade.php:202
+msgid "Analytify's AMP Addon will enable accurate reporting and tracking of mobile visitors to your AMP pages. "
+msgstr "L'addon AMP di Analytify consente di creare rapporti precisi e di tracciare i visitatori da dispositivi mobili delle vostre pagine AMP. "
+
+#: classes/class.upgrade.php:201
+msgid "AMP"
+msgstr "AMP"
+
+#: classes/class.upgrade.php:193
+msgid "Google Optimize addon will easily track the results from different Google Ads campaigns and display within your WordPress dashboard."
+msgstr "L'add-on Google Optimize traccerà facilmente i risultati delle diverse campagne di Google Ads e li visualizzerà all'interno della tua bacheca di WordPress."
+
+#: classes/class.upgrade.php:184
+msgid "With the Custom Dimensions addon you can view data which can be segmented and organized according to your businesses."
+msgstr "Con l'add-on Custom Dimensions è possibile visualizzare dati che possono essere segmentati e organizzati in base alle proprie attività."
+
+#: classes/analytify-settings.php:131 classes/class.upgrade.php:183
+#: inc/analytify-go-pro.php:128
+msgid "Custom Dimensions"
+msgstr "Dimensioni personalizzate"
+
+#: classes/class.upgrade.php:175
+msgid "This Add-on will track custom events in a unique and intiutive way which is very understandable even for non-technical WordPress users."
+msgstr "Questo add-on tiene traccia degli eventi personalizzati in un modo unico e intuitivo, molto comprensibile anche per gli utenti non tecnici di WordPress."
+
+#: classes/analytify-settings.php:987
+msgid "Label (example: loginpress link)"
+msgstr "Etichetta (esempio: link loginpress)"
+
+#: classes/analytify-settings.php:986
+msgid "Path (example: /refer/)"
+msgstr "Percorso (esempio: /refer/)"
+
+#: classes/analytify-settings.php:339
+msgid "Setup Custom API keys?"
+msgstr "Configurare chiavi API personalizzate?"
+
+#: classes/analytify-settings.php:141
+msgid "Forms Tracking"
+msgstr "Tracciamento dei moduli"
+
+#: classes/analytify-settings.php:136 classes/class.upgrade.php:192
+msgid "Google Optimize"
+msgstr "Google Optimize"
+
+#: classes/analytify-settings.php:126 classes/class.upgrade.php:174
+#: inc/analytify-go-pro.php:125
+msgid "Events Tracking"
+msgstr "Tracciamento degli eventi"
+
+#: classes/analytify-settings.php:121
+msgid "Tracking"
+msgstr "Tracciamento"
+
+#: classes/analytify-email.php:120
+msgid "This will stop sending your website stats email reports."
+msgstr "In questo modo si interromperà l'invio di rapporti email sulle statistiche del sito web."
+
+#: classes/analytify-email.php:119
+msgid "Disable Email Reporting"
+msgstr "Disabilita i rapporti via email"
+
+#: wp-analytify.php:1888
+msgid "%1$sNotice:%2$s %3$sConnect%4$s %2$s Analytify with your Google account."
+msgstr "%1$sAvviso:%2$s %3$sConnect%4$s %2$s Analytify con il tuo account Google."
+
+#: classes/analytify-report-abstract.php:120
+msgid "Avg. Time on Page"
+msgstr "Tempo medio per la pagina"
+
+#: views/email/general-stats-deprecated.php:374
+#: views/email/general-stats.php:417
+msgid "Returning visitors"
+msgstr "Visitatori di ritorno"
+
+#: views/email/general-stats-deprecated.php:340
+msgid "New visitors"
+msgstr "Nuovi visitatori"
+
+#: views/email/general-stats-deprecated.php:198
+#: views/email/general-stats.php:280
+msgid "Avg time on site"
+msgstr "Tempo medio nel sito"
+
+#: classes/analytify-settings.php:1484
+msgid "Schedule monthly reports"
+msgstr "Programma i rapporti mensili"
+
+#: classes/analytify-settings.php:1483
+msgid "Schedule weekly reports"
+msgstr "Programma i rapporti settimanali"
+
+#: classes/analytify-settings.php:1482
+msgid "Add personal note"
+msgstr "Aggiungi nota personale"
+
+#: classes/analytify-settings.php:1481
+msgid "Edit Email Subject"
+msgstr "Modifica oggetto dell'email"
+
+#: classes/analytify-settings.php:1480
+msgid " Choose your own metrics to display in reports"
+msgstr " Scegli le tue metriche da visualizzare nei rapporti"
+
+#: classes/analytify-settings.php:1479
+msgid "Add your logo"
+msgstr "Aggiungi il tuo logo"
+
+#: classes/analytify-settings.php:1477
+msgid "Email notifications add-on extends the Analytify Pro, and enables more control on customizing Analytics Email reports for your websites, delivers Analytics summaries straight in your inbox weekly and monthly."
+msgstr "L'add-on per le notifiche via email estende Analytify Pro e consente un maggiore controllo sulla personalizzazione dei rapporti email di Analytics per i propri siti web, fornendo riepiloghi di Analytics direttamente nella propria casella di posta elettronica, settimanalmente e mensilmente."
+
+#: classes/analytify-settings.php:1476
+msgid "Unlock weekly and monthly reports"
+msgstr "Sblocca i rapporti settimanali e mensili"
+
+#: classes/analytify-settings.php:1468
+msgid "Email Notifications bundle"
+msgstr "Pacchetto per le notifiche via email"
+
+#: classes/analytify-settings.php:1468
+msgid "Explore Analytify Pro"
+msgstr "Esplora Analytify Pro"
+
+#: classes/analytify-settings.php:1465
+msgid "Explore Email Notifications addon"
+msgstr "Esplora l'add-on Email Notifications"
+
+#: classes/analytify-email.php:689
+msgid "Analytics Report"
+msgstr "Rapporto analitico"
+
+#: classes/analytify-email.php:502
+msgid "Send Email"
+msgstr "Invia email"
+
+#: classes/analytify-email.php:224
+msgid "Monthly Engagement Summary of "
+msgstr "Riepilogo mensile dell'impegno di "
+
+#: classes/analytify-email.php:222
+msgid "Weekly Engagement Summary of "
+msgstr "Riepilogo settimanale dell'impegno di "
+
+#: classes/analytify-email.php:332
+msgid " Report"
+msgstr " Rapporto"
+
+#: classes/analytify-email.php:89
+msgid "Email"
+msgstr "Email"
+
+#: views/default/admin/single-depth-stats-deprecated.php:16
+#: views/default/admin/single-depth-stats.php:23
+msgid "Total Reach"
+msgstr "Totale raggiunti"
+
+#: classes/analytify-rest-api.php:1600
+#: views/default/admin/single-depth-stats-deprecated.php:14
+#: views/default/admin/single-depth-stats.php:21
+msgid "Scroll Depth Reach"
+msgstr "Raggiunta la profondità di scorrimento"
+
+#: classes/analytify-settings.php:808
+msgid "ID"
+msgstr "ID"
+
+#: classes/analytify-settings.php:807 classes/analytify-settings.php:875
+msgid "Type"
+msgstr "Tipo"
+
+#: classes/analytify-settings.php:402
+msgid "Track page scroll depth percentage. This will help you figure out the most highlighted area of the page. Percentage events are fired at the 25%, 50%, 75%, and 100% scrolling points"
+msgstr "Traccia la percentuale di profondità di scorrimento della pagina. Questo aiuta a capire quale sia l'area più evidenziata della pagina. Gli eventi di percentuale vengono attivati ai punti di scorrimento 25%, 50%, 75% e 100%."
+
+#: classes/analytify-settings.php:289 classes/analytify-settings.php:401
+msgid "Scroll Depth"
+msgstr "Profondità di scorrimento"
+
+#: classes/analytify-settings.php:197
+msgid "by Google Analytics."
+msgstr "di Google Analytics."
+
+#: classes/analytify-settings.php:197
+msgid "Global Site Tag (gtag.js)"
+msgstr "Tag globale del sito (gtag.js)"
+
+#: classes/analytify-settings.php:197
+msgid "Our default tracking method is newly recommended"
+msgstr "Il nostro metodo di tracciamento predefinito è di recente raccomandato"
+
+#: classes/analytify-settings.php:197
+msgid "Manually add the Tracking ID that looks a like"
+msgstr "Aggiungi manualmente l'ID di tracciamento che assomiglia a"
+
+#: classes/analytify-settings.php:196
+msgid "GA Tracking ID"
+msgstr "GA Tracking ID"
+
+#: classes/analytify-settings.php:290
+msgid "Entrance Exits Stats"
+msgstr "Statistiche di ingresso e uscite"
+
+#: wp-analytify.php:2602
+msgid "Rate"
+msgstr "Frequenza"
+
+#: wp-analytify.php:2524
+msgid ""
+"<strong>Biggest Black Friday Deal</strong> in the WordPress Analytics Universe! Everything is <strong>50%% OFF</strong> for <strong>Analytify</strong> [Limited Availability].<a href=\"https://analytify.io/in/thanks2018\" target=\"_blank\" style=\"text-decoration: none;\"><span class=\"dashicons dashicons-smiley\" style=\"margin-left: 10px;\"></span> Grab The Deal</a>\n"
+"\t\t\t\t\t\t<a href=\"%1$s\" style=\"text-decoration: none; margin-left: 10px;\"><span class=\"dashicons dashicons-dismiss\"></span> I'm good with free version</a>"
+msgstr ""
+"<strong>La più grande offerta del Black Friday</strong> nell'universo analitico di WordPress! Tutto con il <strong>50%% di sconto</strong> per <strong>Analytify</strong> [Limited Availability].<a href=\"https://analytify.io/in/thanks2018\" target=\"_blank\" style=\"text-decoration: none;\"><span class=\"dashicons dashicons-smiley\" style=\"margin-left: 10px;\"></span> Afferra l'offerta</a>\n"
+"\t\t\t\t\t\t<a href=\"%1$s\" style=\"text-decoration: none; margin-left: 10px;\"><span class=\"dashicons dashicons-dismiss\"></span> Mi trovo bene con la versione gratuita</a>"
+
+#: wp-analytify.php:979
+msgid "Sat"
+msgstr "Sab"
+
+#: wp-analytify.php:978
+msgid "Fri"
+msgstr "Ven"
+
+#: wp-analytify.php:977
+msgid "Thu"
+msgstr "Gio"
+
+#: wp-analytify.php:976
+msgid "Wed"
+msgstr "Mer"
+
+#: wp-analytify.php:975
+msgid "Tue"
+msgstr "Mar"
+
+#: wp-analytify.php:974
+msgid "Mon"
+msgstr "Lun"
+
+#: wp-analytify.php:973
+msgid "Sun"
+msgstr "Dom"
+
+#: wp-analytify.php:970
+msgid "Saturday"
+msgstr "Sabato"
+
+#: wp-analytify.php:969
+msgid "Friday"
+msgstr "Venerdì"
+
+#: wp-analytify.php:968
+msgid "Thursday"
+msgstr "Giovedì"
+
+#: wp-analytify.php:967
+msgid "Wednesday"
+msgstr "Mercoledì"
+
+#: wp-analytify.php:966
+msgid "Tuesday"
+msgstr "Martedì"
+
+#: wp-analytify.php:965
+msgid "Monday"
+msgstr "Lunedì"
+
+#: wp-analytify.php:964
+msgid "Sunday"
+msgstr "Domenica"
+
+#: wp-analytify.php:961
+msgid "December"
+msgstr "Dicembre"
+
+#: wp-analytify.php:960
+msgid "November"
+msgstr "Novembre"
+
+#: wp-analytify.php:959
+msgid "October"
+msgstr "Ottobre"
+
+#: wp-analytify.php:958
+msgid "September"
+msgstr "Settembre"
+
+#: wp-analytify.php:957
+msgid "August"
+msgstr "Agosto"
+
+#: wp-analytify.php:956
+msgid "July"
+msgstr "Luglio"
+
+#: wp-analytify.php:955
+msgid "June"
+msgstr "Giugno"
+
+#: wp-analytify.php:954
+msgid "May"
+msgstr "Maggio"
+
+#: wp-analytify.php:953
+msgid "April"
+msgstr "Aprile"
+
+#: wp-analytify.php:952
+msgid "March"
+msgstr "Marzo"
+
+#: wp-analytify.php:951
+msgid "February"
+msgstr "Febbraio"
+
+#: wp-analytify.php:950
+msgid "January"
+msgstr "Gennaio"
+
+#: wp-analytify.php:948
+msgid "Next Month"
+msgstr "Mese successivo"
+
+#: wp-analytify.php:947
+msgid "Previous Month"
+msgstr "Mese precedente"
+
+#: inc/analytics-dashboard.php:350
+msgid "View All Top Referrers"
+msgstr "Vedi classifica di tutti i riferimenti"
+
+#: inc/analytics-dashboard.php:135
+msgid "View All Top Pages"
+msgstr "Vedi classifica di tutte le pagine"
+
+#: classes/analytify-rest-api.php:687
+msgid "View All Top Cities"
+msgstr "Vedi tutte le migliori città"
+
+#: classes/analytify-rest-api.php:685
+msgid "View All Top Countries"
+msgstr "Vedi tutti i migliori paesi"
+
+#: wp-analytify.php:2563
+msgid ""
+"<strong>The Biggest New Year Deal</strong> in the WordPress Universe! Everything is <strong>50%% OFF</strong> for <strong>Analytify</strong> [Limited Availability].<a href=\"https://analytify.io/in/winter2019\" target=\"_blank\" style=\"text-decoration: none;\"><span class=\"dashicons dashicons-smiley\" style=\"margin-left: 10px;\"></span> Grab The Deal</a>\n"
+"\t\t\t\t\t\t<a href=\"%1$s\" style=\"text-decoration: none; margin-left: 10px;\"><span class=\"dashicons dashicons-dismiss\"></span> I'm good with free version</a>"
+msgstr ""
+"<strong>La più grande offerta del nuovo anno</strong> nell'universo analitico di WordPress! Tutto con il <strong>50%% di sconto</strong> per <strong>Analytify</strong> [Limited Availability].<a href=\"https://analytify.io/in/winter2019\" target=\"_blank\" style=\"text-decoration: none;\"><span class=\"dashicons dashicons-smiley\" style=\"margin-left: 10px;\"></span> Afferra l'offerta</a>\n"
+"\t\t\t\t\t\t<a href=\"%1$s\" style=\"text-decoration: none; margin-left: 10px;\"><span class=\"dashicons dashicons-dismiss\"></span> Mi trovo bene con la versione gratuita</a>"
+
+#: lib/logs/class-analytify-logger.php:117
+msgid "%1$s was called with an invalid level \"%2$s\"."
+msgstr "%1$s è stato chiamato con un livello non valido \"%2$s\"."
+
+#: inc/analytify-logs.php:94
+msgid "There are currently no logs to view."
+msgstr "Non ci sono al momento registrazioni da vedere."
+
+#: inc/analytify-logs.php:85
+msgid "View"
+msgstr "Vedi"
+
+#. translators: 1: last access date 2: last access time
+#: inc/analytify-logs.php:80
+msgid "%1$s at %2$s"
+msgstr "%1$s alle %2$s"
+
+#: inc/analytify-logs.php:69
+msgid "Delete log"
+msgstr "Elimina il registro"
+
+#: classes/analytify-rest-api.php:1387
+msgid "Top referrers to your website."
+msgstr "I principali riferimenti al tuo sito web"
+
+#: classes/analytify-rest-api.php:1200
+msgid "Ranked keywords."
+msgstr "Parole chiave classificate."
+
+#: classes/analytify-rest-api.php:860
+msgid "Top countries and cities."
+msgstr "Classifica dei paesi e delle città"
+
+#: classes/analytify-rest-api.php:642
+msgid "Top pages and posts."
+msgstr "Classifica pagine e articoli"
+
+#: classes/analytify-settings.php:1401
+msgid "Diagnostic Information"
+msgstr "Informazioni diagnostiche"
+
+#: classes/analytify-settings.php:452
+msgid "Custom JavaScript Code"
+msgstr "Codice personalizzato JavaScript"
+
+#: classes/analytify-settings.php:414
+msgid "Track all 404 pages."
+msgstr "Traccia tutte le pagine 404."
+
+#: classes/analytify-settings.php:408
+msgid "This allows you to view extra dimensions about users: Age, gender, affinity categories, in-market segments, etc."
+msgstr "Ciò ti permette di visualizzare informazioni aggiuntive sugli utenti: età, sesso, categorie di affinità, segmenti di mercato, ecc."
+
+#: classes/analytify-settings.php:390
+msgid "Analytics traffic will always be encrypted if your site uses HTTPS. Enable this option if you don’t use HTTPS and want your analytics to be encrypted."
+msgstr "Il traffico di Analytics sarà sempre criptato se il sito utilizza HTTPS. Attiva questa opzione se non utilizzi l'HTTPS e vuoi che i tuoi dati analitici siano crittografati."
+
+#: classes/analytify-settings.php:363
+msgid "( Redirect URL is very important when you are using your own keys. Paste this into the above field: %1$s )"
+msgstr "(L'URL di reindirizzamento o Redirect URL è molto importante quando si usano le proprie chiavi. Incolla questo nel campo soprastante: %1$s)"
+
+#: classes/analytify-settings.php:346
+msgid "Client ID"
+msgstr "Client ID"
+
+#: classes/analytify-settings.php:296
+msgid "Enter a comma-separated list of the post/page ID's you do not want to display analytics for. For example: 21,44,66"
+msgstr "Inserisci un elenco degli ID di articoli/pagine separati da virgola dove non vuoi visualizzare Analytics. Per esempio: 21,44,66"
+
+#: classes/analytify-settings.php:278
+msgid "Edit posts/pages analytics panels"
+msgstr "Modifica dei pannelli di Analytics di articoli/pagine"
+
+#: classes/analytify-settings.php:269
+msgid "Analytics on post types"
+msgstr "Analytics nei tipi di contenuto"
+
+#: classes/analytify-settings.php:260
+msgid "Display analytics to roles (posts & pages)"
+msgstr "Visualizzare le statistiche per i ruoli (articoli e pagine)"
+
+#: classes/analytify-settings.php:240
+msgid "Hide the selection of profiles for the back-end/front-end dashboard and posts. You might want to do this so clients cannot see other profiles available."
+msgstr "Nascondi la selezione dei profili per la bacheca e gli articoli del backend/frontend. In questo modo i clienti non possono vedere gli altri profili disponibili."
+
+#: classes/analytify-settings.php:206
+msgid "Insert Google Analytics (GA) JavaScript code between the HEADER tags in your website. Uncheck this option if you have already inserted the GA code."
+msgstr "Inserisci il codice JavaScript Google Analytics (GA) tra i tag header del tuo sito web. Deseleziona questa opzione se hai già inserito il codice GA."
+
+#: classes/analytify-rest-api.php:199
+msgid "Invalid endpoint."
+msgstr "Endpoint non valido."
+
+#: classes/analytify-logs.php:131
+msgid "Action failed. Please refresh the page and retry."
+msgstr "Azione fallita. Ricarica la pagina e riprova."
+
+#: classes/analytify-logs.php:82
+msgid "Analytify Logs"
+msgstr "Registri di Analytify"
+
+#: classes/analytify-dashboard-widget.php:60
+msgid "Install Dashboard Add-on Free"
+msgstr "Installa Dashboard add-on gratuito"
+
+#: classes/analytify-dashboard-widget.php:57
+#: classes/analytify-dashboard-widget.php:61
+msgid "Activate Dashboard Add-on"
+msgstr "Attiva Dashboard Add-on"
+
+#: classes/analytify-dashboard-widget.php:54
+msgid "Once you install Analytify Dashboard Widget Addon, this dashboard widget will be filled with Analytics."
+msgstr "Dopo aver installato l'add-on Analytify Dashboard Widget, questo widget della bacheca sarà riempito con le statistiche di Analytics."
+
+#: classes/analytify-dashboard-widget.php:53
+msgid "View All Analytics on the WordPress Dashboard"
+msgstr "Vedi tutte le statistiche di Analytics nella bacheca di WordPress"
+
+#: classes/user_optout.php:128
+msgid "Thanks. Google Analytics data collection is enabled for you."
+msgstr "Grazie. La raccolta dei dati di Google Analytics è stata abilitata."
+
+#: classes/user_optout.php:114
+msgid "Click here to opt-in."
+msgstr "Fare clic qui per effettuare l'opt-in."
+
+#: classes/analytify-settings.php:1094
+msgid "%5$s%1$sDaily Limit Exceeded:%2$s This Indicates that user has exceeded the daily quota (either per project or per view (profile)). Please %3$sfollow this tutorial%4$s to fix this issue. let us know this issue (if it still doesn't work) in the Help tab of Analytify->settings page.%6$s"
+msgstr "%5$s%1$sLimite giornaliero superato:%2$s Questo indica che l'utente ha superato la quota giornaliera (per progetto o per vista (profilo)). Segui %3$squesto tutorial%4$s per risolvere il problema. segnalaci il problema (se ancora non funziona) nella scheda Aiuto della pagina Analytify->impostazioni.%6$s"
+
+#: wp-analytify.php:770
+msgid "%1$s Explore Add Ons %2$s"
+msgstr "%1$s Esplora gli add-on %2$s"
+
+#: wp-analytify.php:769
+msgid "%1$s Get FREE Help %2$s"
+msgstr "%1$s Ottieni aiuto gratuito %2$s"
+
+#: wp-analytify.php:697
+msgid "%1$s Get Analytify Pro %2$s |"
+msgstr "%1$s Ottieni Analytify Pro %2$s |"
+
+#: wp-analytify.php:694
+msgid "%1$s Support %2$s | "
+msgstr "%1$s Supporto %2$s | "
+
+#: classes/user_optout.php:71
+msgid "Thanks. Google Analytics data collection is disabled for you."
+msgstr "Grazie. La raccolta dei dati di Google Analytics è stata disabilitata."
+
+#: classes/user_optout.php:56
+msgid "Click here to opt-out."
+msgstr "Fare clic qui per effettuare l'opt-out."
+
+#: classes/analytify-rest-api.php:630
+msgid "Avg. Time"
+msgstr "Tempo medio"
+
+#: classes/analytify-utils.php:451
+msgid "Today"
+msgstr "Oggi"
+
+#: classes/analytify-settings.php:1380
+msgid "As this is a free plugin, Post all of your questions to the %1$s WordPress.org support forum %2$s. Response time can range from a couple of days to a week as this is a free support."
+msgstr "Poiché si tratta di un plugin gratuito, invia tutte le tue domande al %1$s forum di supporto di WordPress.org %2$s. I tempi di risposta possono variare da un paio di giorni a una settimana, dato che si tratta di un supporto gratuito."
+
+#: classes/analytify-settings.php:261
+msgid "Show analytics under posts and pages to the above selected user roles only."
+msgstr "Mostra Analytics sotto gli articoli e le pagine solo per i ruoli utente selezionati qui sopra."
+
+#: inc/analytify-deactivate-form.php:102
+msgid "No need to deactivate this Analytify Core version. Pro version works as an add-on with Core version."
+msgstr "Non è necessario disattivare la versione Core di Analytify. La versione Pro funziona come add-on della versione Core."
+
+#: inc/analytify-deactivate-form.php:100
+msgid "I upgraded to Analytify Pro"
+msgstr "Ho aggiornato ad Analytify Pro"
+
+#: inc/analytify-deactivate-form.php:90
+msgid "Quick feedback about Analytify (Google Analytics for WordPress)"
+msgstr "Feedback rapido su Analytify (Google Analytics for WordPress)"
+
+#: classes/analytify-settings.php:432
+msgid "This will add the %1$s tag to your tracking code. Read this %2$sguide%3$s for more information."
+msgstr "Questo aggiungerà il tag %1$s al codice di tracciamento. Per ulteriori informazioni, leggere questa %2$sguida%3$s."
+
+#: classes/analytify-settings.php:396
+msgid "Detailed information about Track User ID in Google Analytics can be found %1$shere%2$s."
+msgstr "Informazioni dettagliate sul tracciamento dell'ID utente in Google Analytics sono disponibili %1$squi%2$s."
+
+#: classes/analytify-settings.php:384
+msgid "Detailed information about IP anonymization in Google Analytics can be found %1$shere%2$s."
+msgstr "Informazioni dettagliate su come rendere anonimi gli IP in Google Analytics puoi trovarle %1$squi%2$s."
+
+#: classes/analytify-settings.php:340
+msgid "It is highly recommended by Google to use your own API keys. %1$sYou need to create a Project in Google %2$s. %3$sHere is a short %4$svideo guide%5$s to get your own ClientID, Client Secret and Redirect URL and enter them in below inputs."
+msgstr "Google consiglia vivamente di utilizzare le proprie chiavi API. %1$sÈ necessario creare un progetto in Google %2$s. %3$sEcco una breve%4$s guida video%5$s per ottenere il proprio Client ID, Client Secret e Redirect URL e inserirli negli input sottostanti."
+
+#: classes/analytify-settings.php:279
+msgid "Select which statistic panels you want to display under posts/pages. Only \"General Stats\" will visible in Free Version. Buy %1$sPremium%2$s version to see the full statistics."
+msgstr "Seleziona quali pannelli delle statistiche vuoi visualizzare sotto articoli/pagine. Solo le \"Statistiche generali\" saranno visibili nella versione free. Acquista la versione %1$sPremium%2$s per le statistiche complete."
+
+#: classes/analytify-settings.php:270
+msgid "Show analytics below these post types only. Buy %1$sPremium%1$s version for Custom Post Types."
+msgstr "Mostra Analytics solo sotto questi tipi di contenuto. Acquista la versione %1$sPremium%1$s per i tipi di contenuto personalizzati."
+
+#: views/default/admin/single-general-stats-deprecated.php:70
+#: views/default/admin/single-general-stats.php:62
+msgid "Did you know that Average Session Duration of this page is"
+msgstr "Lo sapevi che la durata media della sessione di questa pagina è"
+
+#: classes/analytify-utils.php:457
+msgid "Last 14 days"
+msgstr "Ultimi 14 giorni"
+
+#: classes/analytify-utils.php:455
+msgid "Last 7 days"
+msgstr "Ultimi 7 giorni"
+
+#: wp-analytify.php:1177
+msgid "Activate"
+msgstr "Attiva"
+
+#: wp-analytify.php:706
+msgid "%1$s Dashboard %2$s "
+msgstr "%1$s Bacheca %2$s "
+
+#: wp-analytify.php:703
+msgid "%1$s Opt In %2$s | "
+msgstr "%1$s Opt In %2$s | "
+
+#: wp-analytify.php:701
+msgid "%1$s Opt Out %2$s | "
+msgstr "%1$s Opt Out %2$s | "
+
+#: wp-analytify.php:693
+msgid "%1$s Settings %2$s | "
+msgstr "%1$s Impostazioni %2$s | "
+
+#: inc/analytify-optin-form.php:740
+msgctxt "as in privacy policy"
+msgid "Privacy"
+msgstr "Privacy"
+
+#: inc/analytify-optin-form.php:740
+msgctxt "as in terms and conditions"
+msgid "Terms"
+msgstr "Termini"
+
+#: inc/analytify-optin-form.php:549
+msgid "Step 4: Display Statistics under Edit pages (backend)"
+msgstr "Passaggio 4: Visualizzazione delle statistiche nelle pagine di modifica (backend)"
+
+#: inc/analytify-optin-form.php:515
+msgid "Step 3: Display Statistics at front-end pages"
+msgstr "Passaggio 3: Visualizzazione delle statistiche nelle pagine frontend"
+
+#: inc/analytify-optin-form.php:487
+msgid "Step 2: Setting up profiles"
+msgstr "Passaggio 2: Impostazione dei profili"
+
+#: inc/analytify-optin-form.php:477
+msgid "Step 1: Authentication"
+msgstr "Passaggio 1: Autenticazione"
+
+#: inc/analytify-optin-form.php:468
+msgid "Getting started with Analytify, plugin settings are very easy to use and ready to go in minutes. If there is something you don't understand or confusing, do ask us on %1$sWordPress.org support forum%2$s without hesitation."
+msgstr "Per iniziare con Analytify, le impostazioni del plugin sono molto facili da usare e pronte in pochi minuti. Se c'è qualcosa che non capisci o che ti confonde, chiedici pure sul forum di supporto di %1$sWordPress.org%2$s senza esitare."
+
+#: inc/analytify-optin-form.php:413
+msgid "Active, Deactive, Uninstallation and How you use this plugin's features and settings. This is limited to usage data. It does not include any of your sensitive Google Analytics data, such as traffic. This data helps us learn which features are most popular, so we can improve the plugin further."
+msgstr "Attivo, disattivo, disinstallazione e modalità di utilizzo delle caratteristiche e delle impostazioni di questo plugin. Si tratta di dati limitati all'utilizzo. Non include i dati sensibili di Google Analytics, come il traffico. Questi dati ci aiutano a capire quali sono le caratteristiche più apprezzate, in modo da poter migliorare ulteriormente il plugin."
+
+#: inc/analytify-optin-form.php:412
+msgid "Plugin Actions"
+msgstr "Azioni del plugin"
+
+#: inc/analytify-optin-form.php:410
+msgid "Updates, Announcement, Marketing. No Spam, I promise."
+msgstr "Aggiornamenti, annunci, marketing. Niente spam, promesso."
+
+#: inc/analytify-optin-form.php:409
+msgid "Admin Notices"
+msgstr "Avvisi di amministrazione"
+
+#: inc/analytify-optin-form.php:407
+msgid "Your name and email address."
+msgstr "Il tuo nome e indirizzo email."
+
+#: inc/analytify-optin-form.php:406
+msgid "Your Profile Overview"
+msgstr "Panoramica del tuo profilo"
+
+#: inc/analytify-optin-form.php:404
+msgid "Your Site URL, WordPress & PHP version, plugins & themes. This data lets us make sure this plugin always stays compatible with the most popular plugins and themes."
+msgstr "URL del sito, versione di WordPress e PHP, plugin e temi. Questi dati ci consentono di garantire che questo plugin sia sempre compatibile con i plugin e i temi più diffusi."
+
+#: inc/analytify-optin-form.php:403
+msgid "Your Website Overview"
+msgstr "Panoramica del tuo sito web"
+
+#: inc/analytify-optin-form.php:401
+msgid "What permissions are being granted?"
+msgstr "Quali sono le autorizzazioni concesse?"
+
+#: inc/analytify-optin-form.php:399
+msgid "Skip This Step"
+msgstr "Salta questo passaggio"
+
+#: inc/analytify-optin-form.php:398
+msgid "Allow and Continue  "
+msgstr "Accetta e continua  "
+
+#: inc/analytify-optin-form.php:393
+msgid "Hey %2$s,  %4$s If you opt-in some data about your installation of Analytify will be sent to analytify.io (This doesn't include stats)%4$s and You will receive new feature updates, security notifications etc %7$sNo Spam, I promise.%8$s %4$s%4$s Help us %5$sImprove Google Analytics by Analytify%6$s %4$s %4$s "
+msgstr "Ciao %2$s,  %4$s Se accetti alcuni dati sulla tua installazione di Analytify saranno inviati ad analytify.io (questo non include le statistiche)%4$s e riceverai aggiornamenti di nuove funzionalità, notifiche di sicurezza ecc %7$sNo Spam, promesso.%8$s %4$s%4$s Aiutaci a %5$smigliorare Google Analytics con Analytify%6$s %4$s %4$s "
+
+#: inc/analytify-optin-form.php:387
+msgid "Welcome to Google Analytics by Analytify"
+msgstr "Benvenuto in Google Analytics by Analytify"
+
+#: inc/analytify-deactivate-form.php:177
+msgid "Cancel"
+msgstr "Annulla"
+
+#: inc/analytify-deactivate-form.php:172
+msgid "Anonymous feedback"
+msgstr "Feedback anonimo"
+
+#: inc/analytify-deactivate-form.php:167
+msgid "Kindly tell us the reason so we can improve."
+msgstr "Puoi dirci cortesemente il motivo affinché possiamo migliorarlo."
+
+#: inc/analytify-deactivate-form.php:164
+msgid "Other"
+msgstr "Altro"
+
+#: inc/analytify-deactivate-form.php:155
+msgid "It's a temporary deactivation. I'm just debugging an issue."
+msgstr "È una disattivazione temporanea, sto risolvendo un problema."
+
+#: inc/analytify-deactivate-form.php:146
+msgid "I no longer need the plugin"
+msgstr "Non mi serve più il plugin"
+
+#: inc/analytify-deactivate-form.php:137
+msgid "The plugin suddenly stopped working"
+msgstr "Il plugin ha smesso di funzionare all'improvviso"
+
+#: inc/analytify-deactivate-form.php:128
+msgid "The plugin broke my site"
+msgstr "Il plugin ha bloccato il mio sito"
+
+#: inc/analytify-deactivate-form.php:121
+msgid "Kindly tell us the name of plugin"
+msgstr "Puoi dirci cortesemente il nome del plugin"
+
+#: inc/analytify-deactivate-form.php:118
+msgid "I found a better plugin"
+msgstr "Ho trovato un plugin migliore"
+
+#: inc/analytify-deactivate-form.php:109
+msgid "I only needed the plugin for a short period"
+msgstr "Mi serviva il plugin soltanto per un breve periodo"
+
+#: inc/analytify-deactivate-form.php:93
+msgid "If you have a moment, please let us know why you are deactivating:"
+msgstr "Se hai un attimo, facci sapere il motivo della disattivazione:"
+
+#: classes/analytify-rest-api.php:852
+msgid "Low"
+msgstr "Basso"
+
+#: classes/analytify-utils.php:166 wp-analytify.php:1760
+msgctxt "Second Time"
+msgid "s"
+msgstr "s"
+
+#: classes/analytify-utils.php:163 wp-analytify.php:1757
+msgctxt "Minute Time"
+msgid "m"
+msgstr "m"
+
+#: classes/analytify-utils.php:160 wp-analytify.php:1754
+msgctxt "Hour Time"
+msgid "h"
+msgstr "o"
+
+#: classes/analytify-settings.php:1498
+msgid "Note: Please save changes before sending a test email."
+msgstr "Nota: salva le modifiche prima di inviare un'email di prova."
+
+#: classes/analytify-settings.php:1497
+msgid "Test Email"
+msgstr "Email di prova"
+
+#: classes/analytify-rest-api.php:295
+msgid "Desktop"
+msgstr "Desktop"
+
+#: classes/analytify-rest-api.php:291
+msgid "Tablet"
+msgstr "Tablet"
+
+#: classes/analytify-rest-api.php:287
+msgid "Mobile"
+msgstr "Dispositivi mobili"
+
+#: inc/analytify-go-pro.php:176
+msgid "%1$sUpgrade Now%2$s use %3$s discount code for 10&#37; OFF "
+msgstr "%1$sAggiorna ora%2$s usa il codice sconto %3$s per 10&#37; OFF "
+
+#: inc/analytify-go-pro.php:169
+msgid "WordPress.org Forum Support"
+msgstr "Support forum WordPress.org"
+
+#: inc/analytify-go-pro.php:167 inc/analytify-go-pro.php:168
+msgid "Only Tracking"
+msgstr "Solo tracciamento"
+
+#: inc/analytify-go-pro.php:162 inc/analytify-go-pro.php:163
+#: inc/analytify-go-pro.php:164 inc/analytify-go-pro.php:165
+#: inc/analytify-go-pro.php:166
+msgid "No"
+msgstr "No"
+
+#: inc/analytify-go-pro.php:145 inc/analytify-go-pro.php:146
+#: inc/analytify-go-pro.php:147 inc/analytify-go-pro.php:148
+msgid "Similar but limited"
+msgstr "Simile ma limitato"
+
+#: inc/analytify-go-pro.php:131
+msgid "Priority Email Support"
+msgstr "Supporto email prioritario"
+
+#: inc/analytify-go-pro.php:123
+msgid "Analytics under Custom Post Types (front/admin)"
+msgstr "Statistiche sotto i tipi di contenuto personalizzati (frontend/amministrazione)"
+
+#: inc/analytify-go-pro.php:122
+msgid "ShortCodes"
+msgstr "Shortcode"
+
+#: inc/analytify-go-pro.php:120
+msgid "Comparison Stats (Visitors & Views monthly/yearly)"
+msgstr "Confronto statistiche (Visitatori e visualizzazioni mensili/annuali)"
+
+#: inc/analytify-go-pro.php:119 inc/analytify-go-pro.php:161
+msgid "Analytics under Pages (admin)"
+msgstr "Statistiche sotto le pagine (amministrazione)"
+
+#: inc/analytify-go-pro.php:117 inc/analytify-go-pro.php:159
+msgid "Analytics under Posts (admin)"
+msgstr "Statistiche sotto gli articoli (amministrazione)"
+
+#: inc/analytify-go-pro.php:116
+msgid "Dashboards (Advanced)"
+msgstr "Bacheche (Avanzate)"
+
+#: classes/analytify-settings.php:288
+msgid "Referrers Stats"
+msgstr "Statistiche sui referenti"
+
+#: classes/analytify-rest-api.php:849 classes/analytify-settings.php:284
+#: inc/analytics-dashboard.php:176
+msgid "Geographic Stats"
+msgstr "Statistiche geografiche"
+
+#: wp-analytify.php:2109
+msgid "Never show again"
+msgstr "Non mostrare più"
+
+#: wp-analytify.php:2108
+msgid "Maybe Later"
+msgstr "Magari più tardi"
+
+#: wp-analytify.php:2106
+msgid "Sure! I'd love to!"
+msgstr "Certo, volentieri!"
+
+#: wp-analytify.php:2104
+msgid "We hope you've enjoyed using Analytify! Would you consider leaving us a 5-star review on WordPress.org?"
+msgstr "Ci auguriamo che l'utilizzo di Analytify sia stato di tuo gradimento! Potresti lasciarci una recensione a 5 stelle su WordPress.org?"
+
+#: classes/analytify-settings.php:1243
+msgid "Choose Image"
+msgstr "Seleziona immagine"
+
+#: wp-analytify.php:1300
+msgid "PRO vs FREE"
+msgstr "Pro vs Gratuito"
+
+#: analytify-general.php:573 wp-analytify.php:1405
+msgid "Notice: You must authenticate to access your web profiles."
+msgstr "Avviso: devi autenticarti per accedere ai tuoi profili web."
+
+#: wp-analytify.php:771
+msgid "Vote!"
+msgstr "Vota!"
+
+#: classes/analytify-utils.php:388
+msgid "%1$sAccess Not Configured:%2$s Google Analytics API has not been used in this project before or it is disabled. Enable it by visiting your project in %3$sGoogle Project Console%4$s then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+msgstr "%1$sAccesso non configurato:%2$s l'API di Google Analytics non è stata utilizzata in questo progetto o è disattivata. Abilitala visitando il progetto in %3$sGoogle Project Console%4$s e riprova. Se l'API è stata abilitata di recente, attendi qualche minuto affinché l'azione si propaghi ai nostri sistemi e riprova."
+
+#: classes/analytify-utils.php:374
+msgid "%1$sQuota Exceeded:%2$s This indicates that the 10 concurrent requests per view (profile) in the Core Reporting API has been reached. let us know this issue in Help tab of Analytify->settings page."
+msgstr "%1$sQuota superata:%2$s indica che è stato raggiunto il limite di 10 richieste contemporanee per vista (profilo) nell'API Core Reporting. Facci sapere di questo problema tramite la scheda Aiuto della pagina Analytify->Impostazioni."
+
+#: classes/analytify-utils.php:361
+msgid "%1$sRate Limit Exceeded:%2$s Indicates that the global or overall project rate limits have been exceeded. let us know this issue in Help tab of Analytify->settings page."
+msgstr "%1$sLimite di tariffa superato:%2$s indica che sono stati superati i limiti di tariffa globali o complessivi del progetto. Facci sapere di questo problema tramite la scheda Aiuto della pagina Analytify->Impostazioni."
+
+#: classes/analytify-utils.php:348
+msgid "%1$sUser Rate Limit Exceeded:%2$s Indicates that the user rate limit has been exceeded. The maximum rate limit is 10 qps per IP address. The default value set in Google API Console is 1 qps per IP address. You can increase this limit in the %3$sGoogle API Console%4$s to a maximum of 10 qps. let us know this issue in Help tab of Analytify->settings page."
+msgstr "%1$sLimite di tariffa utente superato:%2$s indica che il limite di tariffa utente è stato superato. Il limite massimo di tariffa è di 10 qps per indirizzo IP. Il valore predefinito impostato in Google API Console è 1 qps per indirizzo IP. È possibile aumentare questo limite nella %3$sGoogle API Console%4$s fino a un massimo di 10 qps. Facci sapere di questo problema tramite la scheda Aiuto della pagina Analytify->Impostazioni."
+
+#: classes/analytify-utils.php:334
+msgid "%1$susageLimits.userRateLimitExceededUnreg:%2$s Indicates that the application needs to be registered in the Google API Console. Read %3$sthis guide%4$s for to make it work. let us know this issue in (if it still doesn't work) Help tab of Analytify->settings page."
+msgstr "%1$susageLimits.userRateLimitExceededUnreg:%2$s indica che l'applicazione deve essere registrata in Google API Console. Leggi %3$squesta guida%4$sper farlo funzionare. Facci sapere di questo problema (se ancora non funziona) tramite la scheda Aiuto della pagina Analytify->Impostazioni."
+
+#: classes/analytify-utils.php:321
+msgid "Insufficient Permissions: Indicates that the user does not have sufficient permissions for the entity specified in the query. let us know this issue in Help tab of Analytify->settings page."
+msgstr "Autorizzazioni insufficienti: indica che l'utente non dispone di autorizzazioni sufficienti per l'entità specificata nella query. Facci sapere di questo problema tramite la scheda Aiuto della pagina Analytify->Impostazioni."
+
+#: classes/analytify-utils.php:308
+msgid "%1$sDaily Limit Exceeded:%2$s This Indicates that user has exceeded the daily quota (either per project or per view (profile)). Please %3$sfollow this tutorial%4$s to fix this issue. let us know this issue (if it still doesn't work) in the Help tab of Analytify->settings page."
+msgstr "%1$sLimite giornaliero superato:%2$s indica che l'utente ha superato la quota giornaliera (per progetto o per vista (profilo)). %3$sSegui questa guida%4$s per risolvere il problema. Facci sapere di questo problema (se ancora non funziona) tramite la scheda Aiuto della pagina Analytify->Impostazioni."
+
+#: wp-analytify.php:2017
+msgid "Thankyou!\\nYour Coupon code is Analytify2016"
+msgstr "Grazie! Il tuo codice coupon è Analytify2016"
+
+#: wp-analytify.php:1593
+msgid "%1$s Displaying Analytics of this page from %2$s to %3$s %4$s"
+msgstr "%1$s Visualizzazione di Analytics per questa pagina da %2$s a %3$s %4$s"
+
+#: wp-analytify.php:1533
+msgid "Select your website profile at Analytify->settings->profile tab to load stats."
+msgstr "Seleziona il profilo del tuo sito web in Analytify-> Impostazioni ->Scheda profili per caricare le statistiche."
+
+#: classes/analytify-utils.php:557
+msgid "View Stats"
+msgstr "Vedi statistiche"
+
+#: wp-analytify.php:326
+msgid "Analytify - Stats of this Post/Page"
+msgstr "Analytify - Statistiche di quest'articolo/pagina"
+
+#: classes/analytify-rest-api.php:1514
+msgid "Did you know that %1$s people landed directly to your site at %2$s?"
+msgstr "Lo sapevi che %1$s persone sono arrivate direttamente al tuo sito da %2$s?"
+
+#: inc/page-addons.php:90
+msgid "%1$s Download %2$s"
+msgstr "%1$s Scarica %2$s"
+
+#: classes/analytify-utils.php:471
+msgid "Select a custom date"
+msgstr "Seleziona una data personalizzata"
+
+#: classes/analytify-utils.php:471
+msgid "Custom Range"
+msgstr "Intervallo personalizzato"
+
+#: classes/analytify-utils.php:469
+msgid "Last year"
+msgstr "Lo scorso anno"
+
+#: classes/analytify-utils.php:467
+msgid "Last 6 months"
+msgstr "Gli ultimi 6 mesi"
+
+#: classes/analytify-utils.php:465
+msgid "Last 3 months"
+msgstr "Gli ultimi 3 mesi"
+
+#: classes/analytify-utils.php:463
+msgid "Last month"
+msgstr "Mese scorso"
+
+#: classes/analytify-utils.php:461
+msgid "This month"
+msgstr "Questo mese"
+
+#: classes/analytify-utils.php:459
+msgid "Last 30 days"
+msgstr "Ultimi 30 giorni"
+
+#: classes/analytify-utils.php:547
+msgid "To:"
+msgstr "A:"
+
+#: classes/analytify-utils.php:545
+msgid "From:"
+msgstr "Da:"
+
+#: classes/analytify-settings.php:453
+msgid "This will add inline tracking code before sending the pageview hit to Google Analytics."
+msgstr "Questo aggiungerà un codice di tracciamento in linea prima di inviare la pagina visitata a Google Analytics."
+
+#: classes/analytify-settings.php:458
+msgid "Custom CSS Code"
+msgstr "Codice CSS personalizzato"
+
+#: classes/analytify-settings.php:431
+msgid "Setup Cross-domain Tracking"
+msgstr "Impostazione del tracciamento cross-domain"
+
+#: classes/analytify-settings.php:231
+msgid "Profile for dashboard"
+msgstr "Profilo per la bacheca"
+
+#: classes/analytify-settings.php:221
+msgid "Profile for posts (Backend/Front-end)"
+msgstr "Profilo per gli articoli (backend/front-end)"
+
+#: classes/analytify-settings.php:212
+msgid "Exclude users from tracking"
+msgstr "Escludere gli utenti dal tracciamento"
+
+#: classes/analytify-settings.php:205
+msgid "Install Google Analytics tracking code"
+msgstr "Installa il codice di tracciamento Google Analytics"
+
+#: wp-analytify.php:2259
+msgid "%1$s %2$s %3$s Authentication Cleared login again. %4$s %5$s %6$s"
+msgstr "%1$s %2$s %3$s Autenticazione cancellata, accedere di nuovo. %4$s %5$s %6$s"
+
+#: wp-analytify.php:1895
+msgid "Congratulations! Analytify is now authenticated. Please select your website profile %1$s here %2$s to get started."
+msgstr "Congratulazioni! Analytify è ora autenticato. Seleziona il profilo del tuo sito web %1$s qui %2$s per iniziare."
+
+#: wp-analytify.php:1456
+msgid "%1$s Google Analytics Profile is not set. Set the %2$s Profile %3$s"
+msgstr "%1$s Il profilo Google Analytics non è configurato. Imposta il %2$s profilo %3$s"
+
+#: wp-analytify.php:1453
+msgid "Analytify is not active. Please %1$sAuthenticate%2$s in order to get started using this plugin."
+msgstr "Analytify non è attivo. %1$sAutenticati%2$s per poter iniziare ad usare questo plugin."
+
+#: wp-analytify.php:1387
+msgid "%1$s %2$s Oops, Something went wrong!%3$s %4$s Try to %5$s Reset %6$s Authentication."
+msgstr "%1$s %2$s Oops! Qualcosa è andato storto!%3$s %4$s Prova a %5$s reimpostare %6$s l'autenticazione."
+
+#: wp-analytify.php:1287
+msgid "Add-ons"
+msgstr "Add-on"
+
+#: wp-analytify.php:1286
+msgid " list of all Add-ons"
+msgstr " elenco di tutti gli add-on"
+
+#: inc/analytify-go-pro.php:158 wp-analytify.php:1215
+msgid "Dashboards"
+msgstr "Bacheche"
+
+#: wp-analytify.php:1076
+msgid "Your license has been activated. You will now receive automatic updates and access to email support."
+msgstr "La tua licenza è stata attivata. Pertanto riceverai  gli aggiornamenti automatici e l'accesso al supporto via email."
+
+#: wp-analytify.php:1075
+msgid "A problem occurred when trying to check the license, please try again."
+msgstr "Si è verificato un problema durante la verifica della licenza, riprova."
+
+#: wp-analytify.php:1074
+msgid "A problem occurred when trying to register the license, please try again."
+msgstr "Si è verificato un problema durante la registrazione della licenza, riprova."
+
+#: wp-analytify.php:1073
+msgid "Please enter your license key."
+msgstr "Inserisci la tua chiave di licenza."
+
+#: wp-analytify.php:592 wp-analytify.php:663
+msgid "%2$s This code is added by Analytify (%1$s) %3$s"
+msgstr "%2$s Questo codice è aggiunto da Analytify (%1$s) %3$s"
+
+#: wp-analytify.php:504 wp-analytify.php:613
+msgid "%2$s This code is added by Analytify (%1$s) %4$s %3$s"
+msgstr "%2$s Questo codice è aggiunto da Analytify (%1$s) %4$s %3$s"
+
+#: inc/analytify-optin-form.php:588
+msgid "We have a year based pricing model as we think this is the best model to keep our normal lives easier and down the costs of support servers etc. You need a valid license key if you want to get support and updates in the future for a year. After a year, you will get discount to renew your license. "
+msgstr "Abbiamo un modello di prezzo basato sull'anno, in quanto riteniamo che questo sia il modello migliore per semplificare la nostra vita normale e ridurre i costi dei server di supporto ecc. È necessario disporre di una chiave di licenza valida se vuoi ottenere il supporto e gli aggiornamenti futuri per un anno. Dopo un anno, riceverai uno sconto per rinnovare la tua licenza. "
+
+#: inc/analytify-optin-form.php:585
+msgid "Licensing"
+msgstr "Licenze"
+
+#: inc/analytify-optin-form.php:572
+msgid "Select which Stats panels you want to display at backend. We recommend to use upto 10 Panels for better page speed."
+msgstr "Seleziona i pannelli delle statistiche che vuoi visualizzare nel backend. Consigliamo di utilizzare fino a 10 pannelli per migliorare la velocità della pagina."
+
+#: inc/analytify-optin-form.php:571
+msgid "Edit pages/posts Analytics panels"
+msgstr "Modifica i pannelli di Analytics di pagine/articoli"
+
+#: inc/analytify-optin-form.php:564
+msgid "Show %1$s Google %2$s Analytics to selected user roles only."
+msgstr "Mostra %1$s Google %2$s Analytics soltanto per i ruoli utente selezionati."
+
+#: inc/analytify-optin-form.php:561
+msgid "Check it, If you don't want to load Stats by default on all pages. If you disable it, you can still fetch the stats under each post/page on single click."
+msgstr "Selezionala, se non vuoi che come predefinito vengano caricate le statistiche in tutte le pagine. Se la disabiliti, puoi sempre richiamare le statistiche sotto ogni singolo articolo/pagina con un solo clic."
+
+#: inc/analytify-optin-form.php:560
+msgid "Disable Analytics under posts/pages."
+msgstr "Disabilita Analytics sotto gli articoli/pagine."
+
+#: inc/analytify-optin-form.php:556
+msgid "Admin tab section is to manage the Analytics panels under EDIT screen of post/pages in wp-admin."
+msgstr "La sezione della scheda amministrazione serve a gestire i pannelli di Analytics nella schermata Modifica degli articoli/pagine di wp-admin."
+
+#: inc/analytify-optin-form.php:555
+msgid "Admin Tab"
+msgstr "Scheda amministrazione"
+
+#: inc/analytify-optin-form.php:529
+msgid "Show %1$sfront-end%2$s Analytics to selected user roles only."
+msgstr "Mostra Analytics nel %1$sfrontend%2$s soltanto per i ruoli utente selezionati."
+
+#: inc/analytify-optin-form.php:522
+msgid "In version %4$s, We have introduced the %1$s New Front-end Analytics%2$s which will fetch the stats like backend but with an awesome UI for front-end stats. It was a long awaited feature which was under development since 1.0 but finally It is here. It can be customized (if you are good at CSS) according to your website look and feel. %3$s Below are it's important options: "
+msgstr "Nella versione %4$s, abbiamo introdotto il %1$s nuovo frontend di Analytics%2$s che recupererà le statistiche come nel backend, ma con una fantastica interfaccia utente per le statistiche del frontend. Si tratta di una funzionalità tanto attesa, che era in fase di sviluppo dalla 1.0, ma finalmente è arrivata. Può essere personalizzata (se si è bravi con i CSS) in base all'aspetto del proprio sito web. %3$s Di seguito sono riportate le opzioni più importanti: "
+
+#: inc/analytify-optin-form.php:521
+msgid "Front Tab"
+msgstr "Scheda frontend"
+
+#: inc/analytify-optin-form.php:505
+msgid "Select your website profile for wp-admin edit pages and Front-end pages. Select profile which matches your current WordPress website."
+msgstr "Seleziona il profilo del tuo sito web per le pagine di modifica di wp-admin e per le pagine di frontend. Seleziona il profilo che corrisponde al tuo sito WordPress attuale."
+
+#: inc/analytify-optin-form.php:502
+msgid "Google recommends to use Analytics.js (Universal Tracking) now. So, we recommend to use this option."
+msgstr "Google consiglia di utilizzare ora Analytics.js (Universal Tracking). Pertanto, ti consigliamo di utilizzare questa opzione."
+
+#: inc/analytify-optin-form.php:501
+msgid "c) Tracking code type"
+msgstr "c) Tipo di codice di tracciamento"
+
+#: inc/analytify-optin-form.php:499
+msgid "Usually Administrators don't want to track themselves. So, this option can be commonly used if you want to exclude your special users from tracking data."
+msgstr "Di solito gli amministratori non vogliono tracciare se stessi. Pertanto, questa opzione può essere utilizzata comunemente se si desidera escludere gli utenti speciali dai dati di tracciamento."
+
+#: inc/analytify-optin-form.php:496
+msgid "First, you need to check if you want to install Google Analytics tracking code by Analytify or uncheck it if you have already installed it manually or via some other way. "
+msgstr "Per prima cosa, è necessario verificare se vuoi installare il codice di tracciamento di Google Analytics da Analytify o deselezionarlo se lo hai già installato manualmente o in altro modo. "
+
+#: inc/analytify-optin-form.php:493
+msgid "This tab section consists of many important settings. After Authentication, Setup your profiles here. All of the options are easy to understand."
+msgstr "Questa sezione della scheda contiene molte impostazioni importanti. Dopo l'autenticazione, occorre impostare qui i profili. Tutte le opzioni sono di facile comprensione."
+
+#: inc/analytify-optin-form.php:492
+msgid "Profile Tab"
+msgstr "Scheda profili"
+
+#: inc/analytify-optin-form.php:478
+msgid "You must have a registered Google Analytics account and setup your website profiles to use with Analytify on your WordPress based sites. Click on Login button and It will redirect you to separate Google access page. Allow this plugin to fetch the data from Google Analytics and It will take you back to your profile tab."
+msgstr "Per utilizzare Analytify sui siti basati su WordPress, è necessario avere un account Google Analytics registrato e aver impostato i profili del sito web. Fai clic sul pulsante Accedi e verrai reindirizzato alla pagina di accesso separata di Google. Consenti a questo plugin di recuperare i dati da Google Analytics e ti riporterà alla scheda del tuo profilo."
+
+#: inc/analytify-optin-form.php:742
+msgid "View the Full Changelog"
+msgstr "Vedi la lista completa dei cambiamenti"
+
+#: inc/analytify-optin-form.php:741
+msgid "Go to Analytify Settings"
+msgstr "Vai alle impostazioni di Analytify"
+
+#: inc/analytify-optin-form.php:542 inc/analytify-optin-form.php:577
+#: inc/analytify-optin-form.php:673
+msgid "Select posts or pages on which you don't want to show Analytics."
+msgstr "Seleziona gli articoli o le pagine dove non vuoi che venga mostrato Analytics."
+
+#: inc/analytify-optin-form.php:541 inc/analytify-optin-form.php:576
+#: inc/analytify-optin-form.php:672
+msgid "Exclude Analytics on specific pages"
+msgstr "Escludere Analytics su pagine specifiche"
+
+#: inc/analytify-optin-form.php:537 inc/analytify-optin-form.php:668
+msgid "Select which Stats panels you want to display at front-end. We recommend to use upto 8 Panels for better page speed."
+msgstr "Seleziona i pannelli delle statistiche che vuoi visualizzare nel frontend. Ti consigliamo di utilizzare fino a 8 riquadri per migliorare la velocità della pagina."
+
+#: inc/analytify-optin-form.php:536 inc/analytify-optin-form.php:667
+msgid "Front-end Analytics panels"
+msgstr "Pannelli frontend di Analytics"
+
+#: inc/analytify-optin-form.php:534 inc/analytify-optin-form.php:569
+#: inc/analytify-optin-form.php:665
+msgid "Show Analytics under the selected post types only. You can select your custom post types as well."
+msgstr "Mostra Analytics soltanto sotto i tipi di contenuto selezionati. Puoi selezionare anche i tipi di contenuto personalizzati."
+
+#: inc/analytify-optin-form.php:659
+msgid "Show %1$s front-end %2$s Analytics to selected user roles only."
+msgstr "Mostra nel %1$s front-end %2$s Analytics solo per i ruoli utente selezionati."
+
+#: inc/analytify-optin-form.php:528 inc/analytify-optin-form.php:563
+#: inc/analytify-optin-form.php:657
+msgid "Display Analytics to Users"
+msgstr "Visualizzare Analytics per gli utenti"
+
+#: inc/analytify-optin-form.php:526 inc/analytify-optin-form.php:654
+msgid "We introduced the ability to disable the front-end stats on the full site. Check it, if you don't want to load Analytics at all. Remember, you can use Shortcodes still."
+msgstr "Abbiamo introdotto la possibilità di disabilitare le statistiche frontend sul sito completo. Selezionala, se non vuoi caricare affatto Analytics. Ricordati che puoi ancora usare gli shortcode."
+
+#: inc/analytify-optin-form.php:525 inc/analytify-optin-form.php:652
+msgid "Disable front-end"
+msgstr "Disabilita frontend"
+
+#: inc/analytify-optin-form.php:647
+msgid "We have introduced the %1$s New Front-end Analytics %2$s which will fetch the stats like backend but with an awesome UI for front-end stats. It was a long awaited feature which was under development but finally It is here. It can be customized (if you are good at CSS) according to your website look and feel. %3$s below are it's important options: "
+msgstr "Abbiamo introdotto la %1$s nuova Analytics per il frontend %2$s che recupera le statistiche come nel backend, ma con una fantastica interfaccia utente per le statistiche del frontend. Era una caratteristica tanto attesa che era in fase di sviluppo, ma finalmente è arrivata. Può essere personalizzata (se si è bravi con i CSS) in base all'aspetto del proprio sito web. %3$s Di seguito sono riportate le opzioni più importanti: "
+
+#: inc/analytify-optin-form.php:645
+msgid "Front-end Statistics"
+msgstr "Statistiche frontend"
+
+#: inc/analytify-optin-form.php:635
+msgid "With this Advanced option, You can choose %1$s more than 1 Metrics and Dimensions, Sort the results, get maximum rows, apply permissions and fetch Analytics with specified start-date and end-date. %2$s Advanced shortcode returns results in table form which can be styled according to your website."
+msgstr "Con questa opzione avanzata, è possibile scegliere %1$s più di 1 metrica e dimensione, ordinare i risultati, ottenere il massimo delle righe, applicare i permessi e recuperare gli Analytics con data di inizio e data di fine specificate. Lo shortcode avanzato %2$s restituisce i risultati in forma di tabella che può essere adattata al proprio sito web."
+
+#: inc/analytify-optin-form.php:633
+msgid "b) Advanced:"
+msgstr "b) Avanzato::"
+
+#: inc/analytify-optin-form.php:630
+msgid "Simple Analytify shortcode returns you only the numbers i.e results. It is useful when you want results of only 1 Metrics and can apply permissions using roles. You can fetch numbers of %1$s Sessions, Pageviews, Bounce Rate and Users %2$s etc"
+msgstr "Lo shortcode Analytify semplice restituisce solo i numeri, cioè i risultati. È utile quando si vogliono i risultati di una sola metrica e si possono applicare i permessi utilizzando i ruoli. È possibile ottenere i numeri di %1$s sessioni, pagine viste, frequenza di rimbalzo, utenti %2$s, ecc."
+
+#: inc/analytify-optin-form.php:628
+msgid "a) Simple:"
+msgstr "a) Semplice:"
+
+#: inc/analytify-optin-form.php:625
+msgid "Analytify shortcodes can be used for multiple purposes. It gives you more flexibility than the front-end statistics. You can disable front-end stats and use these shortcodes in any of your pages/posts to show Analytics in tabular style. If you are familiar with CSS, It can be easily modified to match with your website look and feel. %1$s Following are two types of shortcodes:"
+msgstr "Puoi utilizzare gli shortcode di Analytify per molteplici scopi. Ti danno una maggiore flessibilità rispetto alle statistiche frontend. È possibile disattivare le statistiche frontend e utilizzare questi shortcode in qualsiasi pagina/articolo per mostrare Analytics in stile tabellare. Se hai dimestichezza con i CSS, puoi modificarli facilmente per adattarli all'aspetto del tuo sito web. %1$s Di seguito sono riportati due tipi di shortcode:"
+
+#: inc/analytify-optin-form.php:623
+msgid "Analytify Shortcodes"
+msgstr "Shortcode Analytify"
+
+#: inc/analytify-optin-form.php:609
+msgid "Analytify %1$s contains all the strings ready to translate in any language. %2$s Click here %3$s to start translating this plugin into your language and don't forget to share your language files with us to ease for other users."
+msgstr "Analytify %1$s contiene tutte le stringhe pronte per essere tradotte in qualsiasi lingua. %2$s Fai clic qui %3$s per iniziare a tradurre questo plugin nella tua lingua e non dimenticare di condividere i tuoi file della traduzione con noi per facilitare gli altri utenti."
+
+#: inc/analytify-optin-form.php:607
+msgid "Translation ready"
+msgstr "Pronto per la traduzione"
+
+#: inc/analytify-optin-form.php:604
+msgid "You don't need to worry about copy and paste access code any more. "
+msgstr "Non devi più preoccuparti di copiare e incollare il codice di accesso. "
+
+#: inc/analytify-optin-form.php:602
+msgid "Simple Authentication"
+msgstr "Autenticazione semplice"
+
+#: inc/analytify-optin-form.php:596
+msgid "New features"
+msgstr "Nuove caratteristiche"
+
+#: inc/analytify-optin-form.php:463
+msgid "Credits"
+msgstr "Crediti"
+
+#: inc/analytify-optin-form.php:457
+msgid "Getting Started"
+msgstr "Guida introduttiva"
+
+#: inc/analytify-optin-form.php:460
+msgid "What's New"
+msgstr "Cosa c'è di nuovo"
+
+#: classes/analytify-rest-api.php:272
+msgid "New"
+msgstr "Nuovo"
+
+#: classes/analytify-rest-api.php:276
+msgid "Returning"
+msgstr "Ritornato"
+
+#: classes/analytify-rest-api.php:625
+msgid "Views"
+msgstr "Visualizzazioni"
+
+#: classes/analytify-rest-api.php:1057
+msgid "Operating system statistics"
+msgstr "Statistiche sistema operativo"
+
+#: classes/analytify-rest-api.php:1041
+msgid "Browsers statistics"
+msgstr "Statistiche dei browser"
+
+#: views/default/admin/single-general-stats-deprecated.php:45
+#: views/default/admin/single-general-stats.php:45
+msgid "Avg. time on Page"
+msgstr "Tempo medio per la pagina"
+
+#: classes/analytify-rest-api.php:1508
+msgid "Entrance% Exits%"
+msgstr "Ingressi% Uscite%"
+
+#: classes/analytify-rest-api.php:1503
+msgid "Exits"
+msgstr "Uscite"
+
+#: classes/analytify-rest-api.php:1498
+msgid "Entrance"
+msgstr "Ingresso"
+
+#: classes/analytify-report-abstract.php:108 classes/analytify-rest-api.php:220
+#: classes/analytify-rest-api.php:822 classes/analytify-rest-api.php:838
+#: views/default/admin/single-general-stats-deprecated.php:29
+#: views/default/admin/single-general-stats.php:29
+msgid "Visitors"
+msgstr "Visitatori"
+
+#: classes/analytify-rest-api.php:283
+msgid "Devices of Visitors"
+msgstr "Dispositivi dei visitatori"
+
+#: classes/analytify-rest-api.php:268
+msgid "New vs Returning Visitors"
+msgstr "Nuovi vs visitatori di ritorno"
+
+#: classes/analytify-report-abstract.php:132
+#: views/default/admin/single-general-stats-deprecated.php:61
+msgid "% New sessions"
+msgstr "% nuove sessioni"
+
+#: classes/analytify-rest-api.php:232
+msgid "Avg. Time on Site"
+msgstr "Tempo medio nel sito"
+
+#: views/default/admin/single-general-stats-deprecated.php:37
+#: views/default/admin/single-general-stats.php:37
+msgid "Page views"
+msgstr "Visualizzazioni di pagina"
+
+#: views/email/general-stats-deprecated.php:234
+#: views/email/general-stats.php:307
+msgid "Pages/Session"
+msgstr "Pagine/Sessione"
+
+#: classes/analytify-report-abstract.php:126 classes/analytify-rest-api.php:238
+#: classes/analytify-rest-api.php:635
+#: views/default/admin/single-general-stats-deprecated.php:53
+#: views/default/admin/single-general-stats.php:53
+msgid "Bounce Rate"
+msgstr "Frequenza di rimbalzo"
+
+#: classes/analytify-rest-api.php:252
+msgid "% New Sessions"
+msgstr "% nuove sessioni"
+
+#: classes/analytify-report-abstract.php:102 classes/analytify-rest-api.php:214
+#: views/default/admin/single-general-stats-deprecated.php:21
+#: views/default/admin/single-general-stats.php:21
+msgid "Sessions"
+msgstr "Sessioni"
+
+#: inc/wpa-core-functions.php:158
+msgid "Thank you for tracking with Analytify."
+msgstr "Grazie per tracciare con Analytify."
+
+#: inc/wpa-core-functions.php:150
+msgid "If you like %1$s Analytify %2$s please leave us a %5$s %3$s %6$s rating. %4$s A huge thank you from %1$s WPBrigade %2$s in advance!"
+msgstr "Se ti piace %1$s Analytify %2$s ti preghiamo di lasciarci una %5$s %3$s %6$s valutazione. %4$s Un enorme grazie da %1$s WPBrigade %2$s in anticipo!"
+
+#: inc/page-addons.php:92 inc/page-addons.php:145
+msgid "%1$s Get this add-on %2$s"
+msgstr "%1$s Ricevi quest'add-on %2$s"
+
+#: inc/page-addons.php:85 inc/page-addons.php:141
+msgid "%1$s Activate add-on %2$s"
+msgstr "%1$s Attiva add-on %2$s"
+
+#: inc/analytify-go-pro.php:160
+msgid "Email Notifications"
+msgstr "Notifiche via email"
+
+#: inc/class-analytify-logging.php:47
+msgid "Logs"
+msgstr "Registri"
+
+#: inc/analytify-widgets.php:33
+msgid "Description:"
+msgstr "Descrizione:"
+
+#: classes/analytify-rest-api.php:620 inc/analytify-widgets.php:28
+msgid "Title"
+msgstr "Titolo"
+
+#: inc/analytify-widgets.php:10
+msgid "It shows Live Stats of your site."
+msgstr "Questo mostra in tempo reale le statistiche del tuo sito."
+
+#: inc/analytify-widgets.php:9
+msgid "Analytify Live Stats"
+msgstr "Statistiche in tempo reale Analytify"
+
+#: classes/analytify-rest-api.php:1199 classes/analytify-rest-api.php:1293
+#: classes/analytify-rest-api.php:1386
+msgid "Total Visits"
+msgstr "Visite totali"
+
+#: classes/analytify-settings.php:285 inc/analytics-dashboard.php:212
+msgid "System Stats"
+msgstr "Statistiche del sistema"
+
+#: inc/analytics-dashboard.php:134
+msgid "Top pages by views"
+msgstr "Classifica delle pagine per visualizzazioni"
+
+#: inc/analytics-dashboard.php:433
+msgid "You don't have access to Analytify Dashboard."
+msgstr "Non hai i permessi per accedere alla bacheca delle statistiche."
+
+#: classes/analytify-settings.php:1384
+msgid "If you've found a bug, please %1$s submit an issue at Github %2$s."
+msgstr "Se hai trovato un bug, ti invitiamo a %1$s inviare un messaggio su Github %2$s."
+
+#: classes/analytify-settings.php:1382
+msgid "If you want a %1$s timely response via email from a developer %2$s who works on this plugin, %3$s upgrade to Analytify Pro %4$s and send us an email."
+msgstr "Se vuoi una risposta %1$s tempestiva via email da uno sviluppatore %2$s che lavora su questo plugin, %3$s passa a WP Analytify Pro %4$s e inviaci un'email."
+
+#: classes/analytify-settings.php:1378
+msgid "Support"
+msgstr "Supporto"
+
+#: classes/analytify-settings.php:1345
+msgid "Log in with your Google Analytics Account"
+msgstr "Accedi con il tuo account Google Analytics"
+
+#: classes/analytify-settings.php:1264
+msgid "Choose File"
+msgstr "Seleziona file"
+
+#: classes/analytify-settings.php:426
+msgid "Track all AJAX errors."
+msgstr "Traccia tutti gli errori AJAX."
+
+#: classes/analytify-settings.php:425
+msgid "AJAX Errors"
+msgstr "Errori AJAX"
+
+#: classes/analytify-settings.php:420
+msgid "Track all JavaScript errors."
+msgstr "Traccia tutti gli errori JavaScript."
+
+#: classes/analytify-settings.php:419
+msgid "JavaScript Errors"
+msgstr "Errori JavaScript"
+
+#: classes/analytify-settings.php:413
+msgid "Page Not Found (404)"
+msgstr "Pagina non trovata (404)"
+
+#: classes/analytify-settings.php:407
+msgid "Demographic & Interest Tracking"
+msgstr "Tracciamento demografico e degli interessi"
+
+#: classes/analytify-settings.php:395
+msgid "Track User ID"
+msgstr "Traccia ID utente"
+
+#: classes/analytify-settings.php:389
+msgid "Force Analytics Traffic Over SSL"
+msgstr "Forza il traffico di Analytics su SSL"
+
+#: classes/analytify-settings.php:383
+msgid "Anonymize IP addresses"
+msgstr "Rendi anonimi gli indirizzi IP"
+
+#: classes/analytify-settings.php:279
+msgid "Select which statistic panels you want to display under posts/pages."
+msgstr "Seleziona quali pannelli delle statistiche vuoi visualizzare sotto articoli/pagine."
+
+#: classes/analytify-settings.php:270
+msgid "Show Analytics under the above post types only"
+msgstr "Mostra Analytics solo sotto i tipi di contenuto di cui sopra"
+
+#: classes/analytify-settings.php:239
+msgid "Hide profiles list"
+msgstr "Nascondi elenco profili"
+
+#: inc/analytify-optin-form.php:508
+msgid "Select your website profile for Dashboard Stats. You can select your any Website profile. It will show Analytics for your selected website profile."
+msgstr "Seleziona il profilo del tuo sito web per le statistiche della bacheca. Puoi selezionare qualsiasi profilo di sito web. Verranno mostrate le statistiche per il profilo del sito web selezionato."
+
+#: classes/analytify-settings.php:213
+msgid "Don't insert the tracking code for the above user roles."
+msgstr "Non inserire il codice di tracciamento per i ruoli utenti sopra indicati."
+
+#: classes/analytify-settings.php:155 wp-analytify.php:1258
+msgid "Help"
+msgstr "Aiuto"
+
+#: classes/analytify-settings.php:149
+msgid "Advanced"
+msgstr "Avanzate"
+
+#: classes/analytify-settings.php:115
+msgid "Admin"
+msgstr "Amministrazione"
+
+#: classes/analytify-settings.php:108
+msgid "Profile"
+msgstr "Profilo"
+
+#: classes/analytify-settings.php:103
+msgid "Authentication"
+msgstr "Autenticazione"
+
+#: classes/analytify-sanitize.php:165
+msgid "Unknown sanitization rule \"%1$s\" supplied by %2$s"
+msgstr "Regola di sanitizzazione sconosciuta \"%1$s\" fornita da %2$s"
+
+#: classes/analytify-sanitize.php:159
+msgid "%1$s was expecting a bool but got something else: \"%2$s\""
+msgstr "%1$s si aspettava un booleano ma ha ricevuto qualcos'altro: \"%2$s\""
+
+#: classes/analytify-sanitize.php:151
+msgid "%1$s was expecting a URL but got something else: \"%2$s\""
+msgstr "%1$s si aspettava un URL ma ha ricevuto qualcos'altro: \"%2$s\""
+
+#: classes/analytify-sanitize.php:144
+msgid "%1$s was expecting an empty value but got something else: \"%2$s\""
+msgstr "%1$s si aspettava un valore vuoto ma ha ricevuto qualcos'altro: \"%2$s\""
+
+#: classes/analytify-sanitize.php:137
+msgid "%1$s was expecting 0 (int) but got something else: \"%2$s\""
+msgstr "%1$s si aspettava 0 (intero) ma ha ricevuto qualcos'altro: \"%2$s\""
+
+#: classes/analytify-sanitize.php:130
+msgid "%1$s was expecting a negative number (int) but got something else: \"%2$s\""
+msgstr "%1$s si aspettava un numero negativo (intero) ma ha ricevuto qualcos'altro: \"%2$s\""
+
+#: classes/analytify-sanitize.php:123
+msgid "%1$s was expecting a positive number (int) but got something else: \"%2$s\""
+msgstr "%1$s si aspettava un numero positivo (intero) ma ha ricevuto qualcos'altro: \"%2$s\""
+
+#: classes/analytify-sanitize.php:116
+msgid "%1$s was expecting an integer but got something else: \"%2$s\""
+msgstr "%1$s si aspettava un numero intero ma ha ricevuto qualcos'altro: \"%2$s\""
+
+#: classes/analytify-sanitize.php:109
+msgid "%1$s was expecting a valid numeric but got something else: \"%2$s\""
+msgstr "%1$s si aspettava un valore numerico valido ma ha ricevuto qualcos'altro: \"%2$s\""
+
+#: classes/analytify-sanitize.php:88
+msgid "%1$s was expecting serialized data but got something else: \"%2$s\""
+msgstr "%1$s si aspettava dei dati serializzati ma ha ricevuto qualcos'altro: \"%2$s\""
+
+#: classes/analytify-sanitize.php:81
+msgid "%1$s was expecting text but got something else: \"%2$s\""
+msgstr "%1$s si aspettava un testo ma ha ricevuto qualcos'altro: \"%2$s\""
+
+#: classes/analytify-sanitize.php:73
+msgid "%1$s was expecting a valid key but got something else: \"%2$s\""
+msgstr "%1$s si aspettava una chiave valida ma ha ricevuto qualcos'altro: \"%2$s\""
+
+#: classes/analytify-sanitize.php:66
+msgid "%1$s was expecting a string but got something else: \"%2$s\""
+msgstr "%1$s si aspettava una stringa ma ha ricevuto qualcos'altro: \"%2$s\""
+
+#: classes/analytify-sanitize.php:60
+msgid "%1$s was expecting an array but got something else: \"%2$s\""
+msgstr "%1$s si aspettava un array ma ha ricevuto qualcos'altro: \"%2$s\""
+
+#: classes/analytify-sanitize.php:39
+msgid "%1$s was not expecting data to be an array."
+msgstr "%1$s non si aspettava che i dati fossero un array."
+
+#: analytify-general.php:1509
+msgid "Access denied for: %s"
+msgstr "Accesso negato per: %s"
+
+#: analytify-general.php:1501
+msgid "Invalid nonce for: %s"
+msgstr "Nonce non valido per: %s"
+
+#: analytify-general.php:1301 analytify-general.php:1403
+#: analytify-general.php:1469 analytify-general.php:1740
+msgid "%1$s Oops! %2$s %5$s %2$s %3$s Don't worry, This error message is only visible to Administrators. %4$s %2$s"
+msgstr "%1$s Oops! %2$s %5$s %2$s %3$s Non preoccuparti, questo messaggio di errore è visibile solo agli amministratori. %4$s %2$s"
+
+#: analytify-general.php:1294 analytify-general.php:1394
+#: analytify-general.php:1464 analytify-general.php:1730
+msgid "%1$s Oops, Try to %3$s Reset %4$s Authentication. %2$s %7$s %2$s %5$s Don't worry, This error message is only visible to Administrators. %6$s %2$s"
+msgstr "%1$s Oops! Prova a %3$s reimpostare %4$s l'autenticazione. %2$s %7$s %2$s %5$s Non preoccuparti, questo messaggio di errore è visibile solo agli amministratori. %6$s %2$s"
+
+#: analytify-general.php:1287 analytify-general.php:1459
+msgid "%1$s Oops, Something went wrong. %2$s %5$s %2$s %3$s Don't worry, This error message is only visible to Administrators. %4$s %2$s"
+msgstr "%1$s Oops! Qualcosa è andato storto. %2$s %5$s %2$s %3$s Non preoccuparti, questo messaggio di errore è visibile solo agli amministratori. %4$s %2$s"
+
+#: analytify-general.php:151 analytify-general.php:168
+msgid "%1$s Oops, Try to %2$s Reset %3$s Authentication. %4$s %7$s %4$s %5$s Don't worry, This error message is only visible to Administrators. %6$s %4$s"
+msgstr "%1$s Oops! Prova a %2$s reimpostare %3$s l'autenticazione. %4$s %7$s %4$s %5$s Non preoccuparti, questo messaggio di errore è visibile solo agli amministratori. %6$s %4$s"
+
+#: analytify-general.php:146 analytify-general.php:163
+msgid "%1$s Oops, Something went wrong. %2$s %5$s %2$s %3$s Don't worry, This error message is only visible to Administrators. %4$s %2$s "
+msgstr "%1$s Oops! Qualcosa è andato storto. %2$s %5$s %2$s %3$s Non preoccuparti, questo messaggio di errore è visibile solo agli amministratori. %4$s %2$s "
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+msgid "https://analytify.io/details"
+msgstr "https://analytify.io/details"
+
+#: classes/analytify-dashboard-widget.php:35
+msgid "Google Analytics Dashboard By Analytify"
+msgstr "Google Analytics Dashboard By Analytify"
+
+#: wp-analytify.php:1384
+msgid "You must authenticate to access your web profiles."
+msgstr "Devi autenticarti per accedere ai tuoi profili web."
+
+#: wp-analytify.php:417
+msgid "You are not allowed to see stats"
+msgstr "Non hai i permessi per vedere le statistiche"
+
+#: wp-analytify.php:382
+msgid "This post is excluded and will NOT show Analytics."
+msgstr "Quest'articolo è escluso e non mostra Analytics."
+
+#: classes/analytify-rest-api.php:1046 classes/analytify-rest-api.php:1062
+#: classes/analytify-rest-api.php:1078
+msgid "Visits"
+msgstr "Visite"
+
+#: inc/analytics-dashboard.php:349
+msgid "Top Referrers"
+msgstr "Classifica riferimenti"
+
+#: inc/analytics-dashboard.php:387
+msgid "What's happening when users come to your site"
+msgstr "Che cosa succede quando gli utenti arrivano sul tuo sito?"
+
+#: classes/analytify-rest-api.php:1073
+msgid "Mobile device statistics"
+msgstr "Statistiche dispositivi mobili"
+
+#: classes/analytify-rest-api.php:1587 inc/analytics-dashboard.php:98
+#: views/default/admin/single-general-stats-deprecated.php:16
+#: views/default/admin/single-general-stats.php:16
+msgid "General Statistics"
+msgstr "Statistiche generali"
+
+#: classes/analytify-rest-api.php:817
+msgid "Top Countries"
+msgstr "Classifica Paesi"
+
+#: classes/analytify-rest-api.php:833
+msgid "Top Cities"
+msgstr "Classifica città"
+
+#: inc/page-addons.php:239
+msgid "Extend the functionality of Analytify with these awesome Add-ons"
+msgstr "Estendi le funzionalità di Analytify con questi fantastici add-on"
+
+#: inc/class-wpa-adminbar.php:45 wp-analytify.php:1245
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: inc/class-wpa-adminbar.php:39
+msgid "Dashboard"
+msgstr "Bacheca"
+
+#. Author of the plugin
+msgid "Analytify"
+msgstr "Analytify"
+
+#: classes/analytify-settings.php:362
+msgid "Redirect URL"
+msgstr "Redirect URL"
+
+#: classes/analytify-settings.php:355
+msgid "Your Client Secret"
+msgstr "Il tuo Client Secret"
+
+#: classes/analytify-settings.php:354
+msgid "Client secret"
+msgstr "Client secret"
+
+#: classes/analytify-settings.php:347
+msgid "Your Client ID"
+msgstr "Il tuo Client ID"
+
+#: classes/analytify-settings.php:295
+msgid "Exclude analytics on specific pages"
+msgstr "Escludere Analytics su pagine specifiche"
+
+#: classes/analytify-settings.php:287
+msgid "Social Media Stats"
+msgstr "Statistiche dei social media"
+
+#: classes/analytify-settings.php:286
+msgid "Keywords Stats"
+msgstr "Statistiche delle parole chiave"
+
+#: classes/analytify-settings.php:283
+msgid "General Stats"
+msgstr "Statistiche generali"
+
+#: inc/analytify-optin-form.php:533 inc/analytify-optin-form.php:568
+#: inc/analytify-optin-form.php:664
+msgid "Analytics on Post types"
+msgstr "Analytics nei tipi di contenuto"
+
+#: classes/analytify-settings.php:254
+msgid "Enable analytics under posts/pages (wp-admin)"
+msgstr "Abilita analytics negli articoli/pagine (wp-admin)"
+
+#: inc/analytify-optin-form.php:507
+msgid "e) Profile for Dashboard"
+msgstr "e) Profilo per la bacheca"
+
+#: inc/analytify-optin-form.php:504
+msgid "d) Profile for posts (Backend/Front-end)"
+msgstr "d) Profilo per gli articoli (backend/front-end)"
+
+#: inc/analytify-optin-form.php:498
+msgid "b) Exclude users from tracking"
+msgstr "b) Escludere gli utenti dal tracciamento"
+
+#: inc/analytify-optin-form.php:495
+msgid "a) Install Google Analytics tracking code"
+msgstr "a) Installa il codice di tracciamento di Google Analytics"
+
+#: inc/analytics-dashboard.php:430
+msgid "You must be authenticated to see the Analytics Dashboard."
+msgstr "Devi autenticarti per vedere la bacheca delle statistiche."
+
+#. Plugin Name of the plugin
+msgid "Analytify Dashboard"
+msgstr "Bacheca Analytify"

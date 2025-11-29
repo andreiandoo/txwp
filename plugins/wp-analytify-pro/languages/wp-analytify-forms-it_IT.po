@@ -1,0 +1,201 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Analytify Forms\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-11-29 11:41+0000\n"
+"PO-Revision-Date: 2023-11-29 12:18+0000\n"
+"Last-Translator: \n"
+"Language-Team: Italiano\n"
+"Language: it_IT\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.6; wp-6.1.1\n"
+"X-Domain: wp-analytify-forms"
+
+#: includes/forms-dashboard.php:272
+msgid " hits."
+msgstr " ."
+
+#: includes/forms-dashboard.php:217
+msgid "' Stats"
+msgstr " Statistiche"
+
+#. %s is the form name.
+#: views/dashboard-forms.php:101
+#, php-format
+msgid "'%s' Stats"
+msgstr "'%s' Statistiche"
+
+#: classes/analytify-forms-dashboard.php:292
+msgid "'. Name attribute is also required."
+msgstr "'. Nome attributo è obbligatorio."
+
+#: classes/class-analytify-forms-rest-api.php:123
+msgid "'Impressions' show how many times a particular form has been viewed."
+msgstr ""
+"\"Impressioni\" mostra quante volte una forma particolare è stato visto."
+
+#: classes/analytify-forms-dashboard.php:205
+msgid "Activate License"
+msgstr "Attivare La Licenza"
+
+#. Author of the plugin
+msgid "Analytify"
+msgstr "Analytify"
+
+#. Name of the plugin
+msgid "Analytify Forms"
+msgstr "Analytify Forme"
+
+#: wp-analytify-forms.php:83 wp-analytify-forms.php:93
+#: wp-analytify-forms.php:104 wp-analytify-forms.php:116
+msgid "Attention:"
+msgstr "Attenzione:"
+
+#. %s is the name of the 3rd party forms plugin.
+#: classes/analytify-forms-dashboard.php:308
+#, php-format
+msgid "Enable Tracking for %s"
+msgstr "Consentire il Tracciamento di %s"
+
+#: classes/analytify-forms-dashboard.php:291
+msgid "Enable Tracking on Custom Forms"
+msgstr "Attivare la verifica su Moduli Personalizzati"
+
+#. %s is the name of the 3rd party forms plugin.
+#: classes/analytify-forms-dashboard.php:313
+#, php-format
+msgid "Enable/Disable from tracking of forms build with %s"
+msgstr ""
+"Abilitare/Disabilitare il rilevamento da parte dei moduli di costruire con %s"
+
+#: includes/forms-dashboard.php:229
+msgid "Form Name"
+msgstr "Nome Del Modulo"
+
+#: views/dashboard-forms.php:146
+msgid ""
+"Form Tracking is not enabled for any forms. Please go to Analytify Settings >"
+" Tracking > Forms Tracking and enable tracking for forms."
+msgstr ""
+"Il monitoraggio dei moduli non è abilitato per nessun modulo. Vai su "
+"Impostazioni Analytify > Tracciamento > Tracciamento moduli e abilita il "
+"tracciamento per i moduli."
+
+#: views/dashboard-forms.php:144
+msgid "Form Tracking is not enabled!"
+msgstr "Modulo di Tracking non è abilitato!"
+
+#: classes/analytify-forms-dashboard.php:173
+#: classes/analytify-forms-dashboard.php:268
+msgid "Forms Tracking"
+msgstr "Forme Di Monitoraggio"
+
+#: includes/forms-dashboard.php:126 views/dashboard-forms.php:43
+msgid "Forms Tracking Dashboard"
+msgstr "Forme Di Monitoraggio Dashboard"
+
+#: classes/analytify-forms-dashboard.php:191
+msgid "Forms Tracking:"
+msgstr "Forme Di Monitoraggio:"
+
+#. Author URI of the plugin
+msgid "https://analytify.io/?utm_source=analytify-forms&utm_medium=author-uri"
+msgstr "https://analytify.io/?utm_source=analytify-forms&utm_medium=author-uri"
+
+#. URI of the plugin
+msgid ""
+"https://analytify.io/add-ons/forms-tracking/?utm_source=analytify-"
+"forms&utm_medium=plugin-uri"
+msgstr ""
+"https://analytify.io/add-ons/forms-tracking/?utm_source=analytify-"
+"forms&utm_medium=plugin-uri"
+
+#: classes/class-analytify-forms-rest-api.php:132
+msgid "ID"
+msgstr "ID"
+
+#: includes/forms-dashboard.php:230
+#: classes/class-analytify-forms-rest-api.php:142
+msgid "Impressions"
+msgstr "Impressioni"
+
+#: classes/class-analytify-forms-rest-api.php:137
+msgid "Name"
+msgstr "Nome"
+
+#: classes/analytify-forms-dashboard.php:100
+msgid "No activity during this period."
+msgstr "Nessuna attività durante questo periodo."
+
+#: wp-analytify-forms.php:93
+msgid "Please activate Analytify Pro to use Analytify - Forms addon."
+msgstr ""
+"Si prega di attivare Analytify Pro per utilizzare Analytify Forme di addon."
+
+#: wp-analytify-forms.php:83
+msgid "Please install Analytify Pro to use Analytify - Forms addon."
+msgstr ""
+"Si prega di installare Analytify Pro per utilizzare Analytify Forme di addon."
+
+#: classes/analytify-forms-dashboard.php:173
+msgid "Show Forms Tracking Stats in a Dashboard"
+msgstr "Mostra Forme di Monitoraggio Statistiche in un Dashboard"
+
+#: classes/analytify-forms-dashboard.php:101
+msgid "Something went wrong. Please try again."
+msgstr "Qualcosa è andato storto. Si prega di riprovare."
+
+#: includes/forms-dashboard.php:231
+#: classes/class-analytify-forms-rest-api.php:147
+msgid "Submissions"
+msgstr "Contributi"
+
+#. %s is the version of the pro plugin.
+#: wp-analytify-forms.php:115
+#, php-format
+msgid ""
+"The minimum version of Analytify Pro required for Analytify Forms addon is "
+"%s. You need to update Analytify Pro."
+msgstr ""
+"La versione minima di Analytify Pro per Analytify Forme addon è %s. È "
+"necessario aggiornare Analytify Pro."
+
+#. %s is the version of the core plugin.
+#: wp-analytify-forms.php:103
+#, php-format
+msgid ""
+"The minimum version of Analytify required for Analytify Forms addon is %s. "
+"You need to update Analytify Core (Free)"
+msgstr ""
+"La versione minima di Analytify richiesto per Analytify Forme addon è %s. È "
+"necessario aggiornare Analytify Core (Gratuito)"
+
+#. Description of the plugin
+msgid ""
+"This is a premium add-on to show you All forms tracking results from Google "
+"Analytics in a Dashboard."
+msgstr ""
+"Questo è un premium add-on per mostrare Tutte le forme di monitoraggio dei "
+"risultati da Google Analytics in un Dashboard."
+
+#: classes/analytify-forms-dashboard.php:269
+msgid "Track form conversions in Google Analytics."
+msgstr "Modulo traccia conversioni in Google Analytics."
+
+#: includes/forms-dashboard.php:297 views/dashboard-forms.php:157
+msgid "You don't have access to Forms Dashboard."
+msgstr "Non hai accesso a Forme di Dashboard."
+
+#. %s is the name of the 3rd party forms plugin.
+#: classes/analytify-forms-dashboard.php:322
+#, php-format
+msgid "You don't have the %s plugin activated."
+msgstr "Non hai il %s plugin attivati."
+
+#: includes/forms-dashboard.php:294 views/dashboard-forms.php:154
+msgid "You must be logged in to see the Analytics Dashboard."
+msgstr "Devi essere registrato per visualizzare il Dashboard."

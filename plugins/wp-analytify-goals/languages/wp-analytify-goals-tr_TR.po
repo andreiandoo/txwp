@@ -1,0 +1,189 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Google Analytics Goals by Analytify\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-01-05 09:25+0000\n"
+"PO-Revision-Date: 2023-06-19 18:06+0500\n"
+"Last-Translator: \n"
+"Language-Team: Türkçe\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 3.3.1\n"
+"X-Loco-Version: 2.5.0; wp-5.5.3\n"
+
+#: class-wp-analytify-goals.php:122
+msgid "Activate License"
+msgstr "Lisansı aktifleştir"
+
+#. Author of the plugin
+msgid "Analytify"
+msgstr "Analytify"
+
+#: class-wp-analytify-goals.php:106
+msgid "Analytify for Goals (License Key):"
+msgstr "Hedefler için Analytify (Lisans Anahtarı)"
+
+#: includes/analytify-goals-view.php:158
+msgid "Custom Range"
+msgstr "Özel Aralık"
+
+#: includes/analytify-goals-detail-view.php:53
+msgid "Details of Source / Medium"
+msgstr "Kaynak / Ortam detayları"
+
+#: includes/analytify-goals-view.php:129
+msgid "From:"
+msgstr "Başlangıç:"
+
+#: includes/analytify-goals-view.php:239
+msgid "Goal Completions"
+msgstr "Tamamlanan Hedefler"
+
+#: includes/analytify-goals-view.php:251
+msgid "Goal Conversion Rate"
+msgstr "Hedef Dönüşüm Oranı"
+
+#: includes/analytify-goals-view.php:245
+msgid "Goal Value"
+msgstr "Hedef Değeri"
+
+#: class-wp-analytify-goals.php:74
+msgid "Goals"
+msgstr "Hedefler"
+
+#: includes/analytify-goals-view.php:111
+msgid "Goals Dashboard"
+msgstr "Hedefler Genel Bakış"
+
+#: includes/analytify-goals-detail-view.php:44
+msgid "Goals Detail Dashboard"
+msgstr "Hedef Detay Gösterge Tablosu"
+
+#: includes/analytify-goals-view.php:112
+#: includes/analytify-goals-detail-view.php:45
+msgid "Goals Statistics of the Site"
+msgstr "Sitenin Hedefler İstatistikleri"
+
+#. Name of the plugin
+msgid "Google Analytics Goals by Analytify"
+msgstr "Analytify ile Google Analytics Hedefleri"
+
+#. Author URI of the plugin
+msgid "https://analytify.io"
+msgstr "https://analytify.io"
+
+#. URI of the plugin
+msgid "https://analytify.io/add-ons/google-analytics-goals-wordpress/"
+msgstr ""
+
+#: includes/analytify-goals-view.php:141
+msgid "Last 14 days"
+msgstr "Son 14 gün"
+
+#: includes/analytify-goals-view.php:150
+msgid "Last 3 months"
+msgstr "Son 3 ay"
+
+#: includes/analytify-goals-view.php:143
+msgid "Last 30 days"
+msgstr "Son 30 gün"
+
+#: includes/analytify-goals-view.php:152
+msgid "Last 6 months"
+msgstr "Son 6 ay"
+
+#: includes/analytify-goals-view.php:139
+msgid "Last 7 days"
+msgstr "Son 7 gün"
+
+#: includes/analytify-goals-view.php:147
+msgid "Last month"
+msgstr "Geçen ay"
+
+#: includes/analytify-goals-view.php:155
+msgid "Last year"
+msgstr "Geçen yıl"
+
+#: includes/analytify-goals-view.php:259
+msgid "Number of Total Abandonment Rate"
+msgstr "Vazgeçme Oranı Sayısı"
+
+#: wp-analytify-goals.php:24
+msgid "oops! Please activate Analytify Pro to use \"Analytify Goals\" add-on."
+msgstr ""
+"Eyvah! \"Analytify Hedefler\" eklentisini kullanmak için lütfen Analytify "
+"Pro'yu etkinleştirin."
+
+#: wp-analytify-goals.php:17
+msgid "oops! Please Install Analytify Pro to use \"Analytify Goals\" add-on."
+msgstr ""
+"Eyvah! \"Analytify Hedefler\" eklentisini kullanmak için lütfen Analytify "
+"Pro'yu yükleyin."
+
+#: includes/analytify-goals-view.php:158
+msgid "Select a custom date"
+msgstr "Özel bir tarih seçin"
+
+#. Description of the plugin
+msgid ""
+"This is a premium add-on to show you Goals results from Google Analytics."
+msgstr ""
+"Bu, Google Analytics'ten Hedefler raporunu göstermek için ilave bir "
+"eklentidir. "
+
+#: includes/analytify-goals-view.php:145
+msgid "This month"
+msgstr "Bu ay"
+
+#: includes/analytify-goals-view.php:131
+msgid "To:"
+msgstr "Bitiş:"
+
+#: includes/analytify-goals-view.php:257
+msgid "Total Abandonment Rate"
+msgstr "Toplam Vazgeçme Oranı"
+
+#: includes/analytify-goals-view.php:278
+msgid "Total Completions of Goal"
+msgstr "Toplam Tamamlanan Hedef "
+
+#: includes/analytify-goals-view.php:241
+msgid "Total number of Goal Completions"
+msgstr "Toplam Tamamlanan Hedef Sayısı"
+
+#: includes/analytify-goals-view.php:253
+msgid "Total number of Goal Conversion Rate"
+msgstr "Toplam Hedef Dönüşüm Oranı Sayısı"
+
+#: includes/analytify-goals-view.php:247
+msgid "Total number of Goal Value"
+msgstr "Toplam Hedef Değeri Sayısı "
+
+#: includes/analytify-goals-view.php:136
+msgid "View Stats"
+msgstr "İstatistikleri Görüntüle"
+
+#: includes/analytify-goals-view.php:301
+#: includes/analytify-goals-detail-view.php:101
+msgid "You don't have access to Analytify Dashboard."
+msgstr "Analytify Genel Bakış'a erişiminiz yok."
+
+#: includes/analytify-goals-view.php:297
+#: includes/analytify-goals-detail-view.php:97
+msgid "You must be authenticated to see the Analytics Dashboard."
+msgstr "Analytics tablosunu görmek için kimliğinizin doğrulanması gerekir."
+
+#: includes/analytify-goals-view.php:279
+msgid "View More Details"
+msgstr "Daha Fazla Detay Gör"
+
+#: includes/analytify-goals-detail-view.php:61
+msgid "Source / Medium"
+msgstr "Kaynak / Ortam"
+
+#: includes/analytify-goals-detail-view.php:62
+msgid "Total"
+msgstr "Toplam"

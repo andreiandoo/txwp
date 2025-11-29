@@ -1,0 +1,2083 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AMP\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-11-29 13:06+0000\n"
+"PO-Revision-Date: 2023-11-29 13:11+0000\n"
+"Last-Translator: \n"
+"Language-Team: Italiano\n"
+"Language: it_IT\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.6; wp-6.1.1\n"
+"X-Domain: amp"
+
+#. 1: amp_is_available function, 2: amp_is_request function, 3: is_amp_endpoint function
+#: includes/amp-helper-functions.php:408
+#, php-format
+msgid ""
+"%1$s (or %2$s, formerly %3$s) was called too early and so it will not work "
+"properly."
+msgstr ""
+"%1$s (o %2$s, precedentemente %3$s) è stato chiamato troppo presto e quindi "
+"non funzionerà correttamente."
+
+#. 1: AMP_Comment_Walker. 2: AMP_Comments_Sanitizer.
+#: includes/class-amp-comment-walker.php:11
+#, php-format
+msgid "%1$s functionality has been moved to %2$s."
+msgstr "%1$s, la funzionalità è stata spostata in %2$s."
+
+#. %s: the human-readable time difference.
+#: templates/meta-time.php:28 back-compat/templates-v0-3/meta-time.php:21
+#, php-format
+msgid "%s ago"
+msgstr "%s fa"
+
+#. %s is total count of validation errors
+#: includes/validation/class-amp-validation-manager.php:2156
+#, php-format
+msgid "%s issue:"
+msgid_plural "%s issues:"
+msgstr[0] "%s problema:"
+msgstr[1] "%s problemi:"
+
+#. %s the total count of unreviewed validation errors
+#: includes/validation/class-amp-validation-manager.php:2134
+#, php-format
+msgid "%s kept"
+msgid_plural "%s kept"
+msgstr[0] "%s conservati"
+msgstr[1] "%s conservati"
+
+#. %s the total count of unreviewed validation errors
+#: includes/validation/class-amp-validation-manager.php:2112
+#, php-format
+msgid "%s unreviewed"
+msgid_plural "%s unreviewed"
+msgstr[0] "%s unreviewed"
+msgstr[1] "%s unreviewed"
+
+#: src/Admin/SiteHealth.php:306
+msgid "(link goes to Add Plugins screen)."
+msgid_plural "(links go to Add Plugins screen)."
+msgstr[0] "(link va, Aggiungere i Plugin schermo)."
+msgstr[1] "(link vai Aggiungere i Plugin schermo)."
+
+#. The accessibility text.
+#: src/Admin/AmpPlugins.php:326 src/Admin/SiteHealth.php:252
+#: src/Admin/SiteHealth.php:489 src/Admin/SiteHealth.php:803
+#: src/Admin/SiteHealth.php:887
+msgid "(opens in a new tab)"
+msgstr "(si apre in una nuova scheda)"
+
+#. %s: wp option get amp-options command
+#: src/Cli/OptionCommand.php:280
+#, php-format
+msgid ""
+"* Only the above listed options can currently be updated via the CLI. To "
+"list all options, use the %s command."
+msgstr ""
+"* Solo sopra elencate le opzioni attualmente può essere aggiornato tramite "
+"la riga di comando. Per elencare tutte le opzioni, utilizzare il %s comando."
+
+#. %s: AMP plugin GitHub issues URL
+#: src/Cli/OptionCommand.php:288
+#, php-format
+msgid ""
+"* Please raise a feature request at %s to request a new option to be managed "
+"via the CLI."
+msgstr ""
+"* Si prega di alzare una richiesta di funzionalità a %s per la richiesta di "
+"una nuova opzione per essere gestito tramite il CLI."
+
+#. %s: path to the conflicting library
+#: includes/options/class-amp-options-manager.php:434
+#, php-format
+msgid ""
+"A conflicting version of PHP-CSS-Parser appears to be installed by another "
+"plugin or theme (located in %s). Because of this, CSS processing will be "
+"limited, and tree shaking will not be available."
+msgstr ""
+"Un conflitto di versione di PHP-CSS-Parser sembra essere installato da un "
+"altro plugin o un tema (che si trova in %s). A causa di questo, CSS "
+"trattamento sarà limitato, e l'albero di agitazione non sarà disponibile."
+
+#: src/Admin/SiteHealth.php:466
+msgid "A page caching plugin was detected."
+msgstr "Una pagina plugin di caching è stato rilevato."
+
+#: src/Admin/SiteHealth.php:469
+msgid "A page caching plugin was not detected."
+msgstr "Una pagina plugin di caching non è stata rilevata."
+
+#: includes/class-amp-theme-support.php:1744
+msgid ""
+"A PHP error occurred while trying to prepare the AMP response. This may not "
+"be caused by the AMP plugin but by some other active plugin or the current "
+"theme. You will need to review the error details to determine the source of "
+"the error."
+msgstr ""
+"PHP si è verificato un errore durante il tentativo di preparare la risposta "
+"di AMP. Questo non può essere causato da AMP plugin, ma da qualche altro "
+"plugin o tema corrente. Sarà necessario rivedere i dettagli di errore per "
+"determinare l'origine dell'errore."
+
+#: includes/validation/class-amp-validation-manager.php:2553
+msgid ""
+"A PHP fatal error occurred while validating the URL. This may indicate "
+"either a bug in theme/plugin code or it may be due to an issue in the AMP "
+"plugin itself."
+msgstr ""
+"PHP fatale si è verificato un errore durante la convalida del URL. Questo "
+"potrebbe indicare un bug nel tema/plugin codice o può essere dovuto a un "
+"problema nell'AMP plugin stesso."
+
+#: includes/admin/class-amp-post-meta-box.php:437
+msgid "A plugin or theme has disabled AMP support."
+msgstr "Un plugin o un tema, ha disattivato l'AMP di supporto."
+
+#: src/Admin/SiteHealth.php:1108
+msgid ""
+"Additionally, AMP requires HTTPS for most components to work properly, "
+"including iframes and videos."
+msgstr ""
+"Inoltre, l'AMPLIFICATORE richiede HTTPS per la maggior parte dei componenti "
+"per funzionare correttamente, compresi gli iframe e video."
+
+#. %s is WP_DEBUG_DISPLAY
+#: includes/validation/class-amp-validation-manager.php:2557
+#, php-format
+msgid "Alternatively, you may enable %s to show the error details below."
+msgstr ""
+"In alternativa, è possibile attivare %s per visualizzare i dettagli "
+"dell'errore riportato di seguito."
+
+#. Name of the plugin
+#: includes/amp-helper-functions.php:2002
+#: includes/admin/class-amp-template-customizer.php:269
+#: includes/admin/functions.php:136 includes/admin/functions.php:137
+#: includes/admin/class-amp-admin-pointers.php:66
+#: includes/templates/amp-paired-browsing.php:31
+#: includes/validation/class-amp-validation-manager.php:438
+#: src/Admin/SiteHealth.php:156 src/Admin/OptionsMenu.php:164
+msgid "AMP"
+msgstr "AMP"
+
+#: src/Admin/AmpPlugins.php:245 src/Admin/AmpPlugins.php:350
+#: src/Admin/AmpThemes.php:285
+msgid "AMP Compatible"
+msgstr "AMP Compatibile"
+
+#: src/DevTools/UserAccess.php:176
+msgid "AMP Developer Tools"
+msgstr "AMP Strumenti di sviluppo"
+
+#: includes/admin/class-amp-post-meta-box.php:516
+msgid "AMP enabled"
+msgstr "AMP abilitato"
+
+#: src/Editor/EditorSupport.php:67
+msgid ""
+"AMP functionality is not available since your version of the Block Editor is "
+"too old. Please either update WordPress core to the latest version or "
+"activate the Gutenberg plugin."
+msgstr ""
+"AMP funzionalità non è disponibile in quanto la versione del Block Editor è "
+"troppo vecchio. Si prega di aggiornare WordPress all'ultima versione, o di "
+"attivare il Gutenberg plugin."
+
+#: includes/admin/class-amp-template-customizer.php:603
+msgid "AMP is not available for the page currently being previewed."
+msgstr ""
+"AMP non è disponibile per la pagina attualmente visualizzata in anteprima."
+
+#. %s: The name of the post type.
+#: includes/admin/class-amp-post-meta-box.php:561
+#, php-format
+msgid "AMP is not supported for the \"%s\" post type."
+msgstr "AMP non è supportato per l' \"%s\" post type."
+
+#: src/Validation/URLValidationRESTController.php:141
+msgid "AMP is not supported on post."
+msgstr "AMP non è supportato su post."
+
+#: src/Admin/ReaderThemes.php:466
+msgid "AMP Legacy"
+msgstr "AMP Legacy"
+
+#: src/Admin/OnboardingWizardSubmenuPage.php:131
+#: src/Admin/OnboardingWizardSubmenu.php:44
+#: src/Admin/OnboardingWizardSubmenu.php:45
+msgid "AMP Onboarding Wizard"
+msgstr "AMP Attivazione Guidata"
+
+#: includes/class-amp-theme-support.php:2109
+msgid "AMP optimization could not be completed due to the following:"
+msgstr "AMP ottimizzazione non può essere completata a causa del seguente:"
+
+#: src/Admin/PairedBrowsing.php:331
+msgid "AMP Paired Browsing:"
+msgstr "AMP Associato di Navigazione:"
+
+#: amp.php:171 amp.php:191
+msgid "AMP plugin unable to initialize."
+msgstr "AMP plugin in grado di inizializzare."
+
+#: includes/admin/class-amp-template-customizer.php:742
+msgid "AMP preview enabled"
+msgstr "AMP anteprima attivata"
+
+#. Author of the plugin
+msgid "AMP Project Contributors"
+msgstr "AMP Collaboratori al Progetto"
+
+#: src/ReaderThemeLoader.php:243 src/Admin/OptionsMenu.php:163
+#: src/Admin/OptionsMenu.php:173
+msgid "AMP Settings"
+msgstr "Impostazioni AMP"
+
+#: src/Admin/SiteHealth.php:189
+msgid "AMP slug (query var) definition timing"
+msgstr "AMP slug (query var) definizione timing"
+
+#: includes/admin/class-amp-post-meta-box.php:104
+msgid "AMP status."
+msgstr "AMP di stato."
+
+#: includes/templates/amp-enabled-classic-editor-toggle.php:54
+msgid "AMP Unavailable"
+msgstr "AMP Disponibile"
+
+#: src/Validation/ScannableURLsRestController.php:234
+msgid "AMP URL"
+msgstr "AMP URL"
+
+#: includes/templates/amp-paired-browsing.php:70
+msgid "AMP version"
+msgstr "AMP versione"
+
+#: includes/templates/amp-enabled-classic-editor-toggle.php:26
+msgid "AMP:"
+msgstr "AMP:"
+
+#. Description of the plugin
+msgid ""
+"An easier path to great Page Experience for everyone. Powered by AMP. <em "
+"class=\"amp-deletion-notice\"><strong>Uninstall Note:</strong> To control "
+"whether all data from this plugin is deleted at uninstallation, first "
+"activate the plugin, go to the Other section on the Settings screen, and set "
+"the “Delete plugin data at uninstall” toggle.</em>"
+msgstr ""
+"Un percorso più semplice verso un'esperienza di pagina eccezionale per tutti."
+" Alimentato da AMP. <em class=\"amp-deletion-notice\"><strong>Nota sulla "
+"disinstallazione:</strong> per controllare se tutti i dati di questo plug-in "
+"vengono eliminati durante la disinstallazione, attivare prima il plug-in, "
+"andare alla sezione Altro nella schermata Impostazioni, e imposta "
+"l'interruttore \"Elimina i dati del plug-in durante la disinstallazione\"."
+"</em>"
+
+#. %s: amp_supportable_templates
+#: includes/class-amp-theme-support.php:544
+#, php-format
+msgid ""
+"An expected parent was not found. Did you filter %s to not honor the "
+"template hierarchy?"
+msgstr ""
+"Previsto per il genitore non è stato trovato. Hai il filtro di %s per non "
+"onorare il modello di gerarchia?"
+
+#: includes/validation/class-amp-validation-manager.php:2544
+msgid "An internal server error occurred when fetching the URL for validation."
+msgstr ""
+"Un errore interno del server si è verificato quando recupero l'URL per la "
+"convalida."
+
+#: src/Admin/AnalyticsOptionsSubmenu.php:59
+#: src/Admin/AnalyticsOptionsSubmenu.php:60
+msgid "Analytics"
+msgstr "Analytics"
+
+#. 1: the analytics entry ID. 2: type. 3: attributes. 4: config_data. 5: comma-separated list of the actual entry keys.
+#: includes/amp-helper-functions.php:1280
+#, php-format
+msgid ""
+"Analytics entry for %1$s is missing one of the following keys: `%2$s` or "
+"`%3$s` (array keys: %4$s)"
+msgstr ""
+"Analytics voce per %1$s è presente uno dei seguenti tasti: `%2$s` o `%3$s` "
+"(chiavi dell'array: %4$s)"
+
+#: includes/class-amp-theme-support.php:731
+msgid "Archives"
+msgstr "Archivi"
+
+#: includes/class-amp-theme-support.php:734
+msgid "Author"
+msgstr "Autore"
+
+#: src/Validation/ScannableURLProvider.php:200
+msgid "Author Archive"
+msgstr "Archivio Autore"
+
+#: templates/footer.php:24
+msgid "Back to top"
+msgstr "Back to top"
+
+#: includes/class-amp-theme-support.php:715
+#: src/Validation/ScannableURLProvider.php:151
+msgid "Blog"
+msgstr "Blog"
+
+#: src/Admin/PluginActivationNotice.php:79
+msgid ""
+"Bring the speed and capabilities of the AMP web framework to your site; "
+"support content authoring and website development with the effective tools "
+"the AMP plugin provides."
+msgstr ""
+"Portare la velocità e la capacità dell'AMPLIFICATORE framework web per il "
+"tuo sito; sostenere la creazione di contenuti e di sviluppo del sito web con "
+"gli strumenti efficaci AMP plugin fornisce."
+
+#: src/Admin/SiteHealth.php:1077
+msgid "Calculated time series for monitoring the stylesheet caching"
+msgstr ""
+"Calcolo del tempo di serie per il monitoraggio del foglio di stile per la "
+"memorizzazione nella cache"
+
+#. %s is key name
+#: includes/templates/class-amp-post-template.php:200
+#, php-format
+msgid "Called for non-existent key (\"%s\")."
+msgstr "Chiamato per inesistenti chiave (\"%s\")."
+
+#. 1: the wp action, 2: the WP_Query class, 3: the amp_skip_post() function
+#: includes/amp-helper-functions.php:427
+#, php-format
+msgid ""
+"Calling this function before the %1$s action means it will not have access "
+"to %2$s and the queried object to determine if it is an AMP response, thus "
+"neither the %3$s filter nor the AMP enabled toggle will be considered."
+msgstr ""
+"Richiamando questa funzione prima di %1$s azione significa che non hanno "
+"accesso a %2$s e l'oggetto di query per determinare se si tratta di un "
+"AMPLIFICATORE di risposta, quindi né di %3$s, di filtro, né l'AMP abilitato "
+"toggle saranno prese in considerazione."
+
+#: includes/templates/amp-enabled-classic-editor-toggle.php:67
+msgid "Cancel"
+msgstr "Annulla"
+
+#. %s: list of categories.
+#: templates/meta-taxonomy.php:27
+#, php-format
+msgid "Categories: %s"
+msgstr "Categorie: %s"
+
+#. %s is the AMP support forum URL.
+#: src/LoadingError.php:46
+#, php-format
+msgid ""
+"Check your connection and open your browser console to see if there are any "
+"error messages. You may share them on the <a href=\"%s\" target=\"_blank\" "
+"rel=\"noreferrer noopener\">support forum</a>."
+msgstr ""
+"Controlla la tua connessione e apri la console del browser per vedere se "
+"sono presenti messaggi di errore. Puoi condividerli sul <a href=\"%s\" "
+"target=\"_blank\" rel=\"noreferrer noopener\">forum di supporto</a>."
+
+#: includes/sanitizers/class-amp-core-theme-sanitizer.php:388
+#: includes/sanitizers/class-amp-nav-menu-dropdown-sanitizer.php:155
+msgid "collapse child menu"
+msgstr "crollo menu bambini"
+
+#: includes/settings/class-amp-customizer-design-settings.php:172
+msgid "Color Scheme"
+msgstr "Schema Di Colore"
+
+#. %s: option name
+#: src/Cli/OptionCommand.php:144
+#, php-format
+msgid "Could not get \"%s\" option. Does it exist?"
+msgstr "Non poteva ottenere \"%s\" opzione. Esiste?"
+
+#. %s: error message
+#: src/Cli/OptionCommand.php:139 src/Cli/OptionCommand.php:251
+#, php-format
+msgid "Could not retrieve options: %s"
+msgstr "Non è riuscito a recuperare opzioni: %s"
+
+#. %1$s: option name, %2$s: error message
+#: src/Cli/OptionCommand.php:195
+#, php-format
+msgid "Could not update \"%1$s\" option: %2$s"
+msgstr "Impossibile aggiornare \"%1$s\" opzione: %2$s"
+
+#: src/Admin/SiteHealth.php:195
+msgid "cURL multi functions"
+msgstr "cURL multi funzioni"
+
+#. %s: the URL to the edit post screen.
+#: includes/class-amp-theme-support.php:710
+#: includes/class-amp-theme-support.php:719
+#, php-format
+msgid "Currently disabled at the <a href=\"%s\">page level</a>."
+msgstr "Attualmente disabilitato a <a href=\"%s\">livello di pagina</a>."
+
+#: src/Admin/SiteHealth.php:1330
+msgid "Currently, the fallback WordPress logo is used."
+msgstr "Attualmente, il fallback WordPress logo viene utilizzato."
+
+#: includes/settings/class-amp-customizer-design-settings.php:296
+msgid "Dark"
+msgstr "Scuro"
+
+#: includes/class-amp-theme-support.php:738
+msgid "Date"
+msgstr "Data"
+
+#: src/Validation/ScannableURLProvider.php:211
+msgid "Date Archive"
+msgstr "Data Archive"
+
+#: src/Admin/SiteHealth.php:1024
+msgid "Debugging information for the Official AMP Plugin for WordPress."
+msgstr "Le informazioni di debug per l'Ufficiale AMP Plugin per WordPress."
+
+#: includes/settings/class-amp-customizer-design-settings.php:134
+msgid "Design"
+msgstr "Design"
+
+#. %s: amp_supportable_templates
+#: includes/class-amp-theme-support.php:633
+#, php-format
+msgid ""
+"Did not expect there to be more than one matching template. Did you filter "
+"%s to not honor the template hierarchy?"
+msgstr ""
+"Non aspettiamo che ci sia più di un corrispondente modello. Hai il filtro di "
+"%s per non onorare il modello di gerarchia?"
+
+#: includes/admin/class-amp-post-meta-box.php:370
+msgid "Disabled"
+msgstr "Disabili"
+
+#: src/Admin/SiteHealth.php:285
+msgid ""
+"During the test, we found the following object caching service may be "
+"available on your server:"
+msgid_plural ""
+"During the test, we found the following object caching services may be "
+"available on your server:"
+msgstr[0] ""
+"Durante il test, abbiamo trovato il seguente oggetto nella cache di servizio "
+"potrebbe essere disponibile sul vostro server:"
+msgstr[1] ""
+"Durante il test, abbiamo trovato il seguente oggetto nella cache di servizi "
+"potrebbero essere disponibili sul server:"
+
+#: includes/templates/amp-enabled-classic-editor-toggle.php:37
+msgid "Edit"
+msgstr "Modifica"
+
+#: includes/templates/amp-enabled-classic-editor-toggle.php:38
+msgid "Edit Status"
+msgstr "Modificare Lo Stato"
+
+#. 1: embed handler. 2: AMP_Base_Embed_Handler
+#: includes/class-amp-theme-support.php:993
+#: includes/templates/class-amp-content.php:179
+#, php-format
+msgid "Embed Handler (%1$s) must extend `%2$s`"
+msgstr "Incorporare Gestore (%1$s) deve estendere `%2$s`"
+
+#: src/DevTools/UserAccess.php:180
+msgid ""
+"Enable AMP developer tools to surface validation errors when editing posts "
+"and viewing the site."
+msgstr ""
+"Attivare AMP strumenti di sviluppo di superficie di convalida errori durante "
+"la modifica dei post e la visualizzazione del sito."
+
+#: includes/admin/class-amp-post-meta-box.php:369
+msgid "Enabled"
+msgstr "Abilitato"
+
+#: includes/validation/class-amp-validation-manager.php:515
+msgid "Error"
+msgstr "Errore"
+
+#: src/Admin/ReaderThemes.php:247
+msgid "Error:"
+msgstr "Errore:"
+
+#: includes/sanitizers/class-amp-form-sanitizer.php:354
+msgid ""
+"Even though the server responded OK, it is possible the submission was not "
+"processed."
+msgstr ""
+"Anche se il server ha risposto OK, è possibile la presentazione non è stata "
+"elaborata."
+
+#: includes/templates/amp-paired-browsing.php:50
+msgid "Exit"
+msgstr "Uscita"
+
+#: src/MobileRedirection.php:586
+msgid "Exit mobile version"
+msgstr "Uscita la versione mobile"
+
+#: includes/templates/amp-paired-browsing.php:31
+msgid "Exit paired browsing onto the AMP version."
+msgstr "Uscita associato di navigazione sulla versione AMP."
+
+#: includes/templates/amp-paired-browsing.php:30
+msgid "Exit paired browsing onto the non-AMP version."
+msgstr "Uscita associato di navigazione sulla non-AMP versione."
+
+#: includes/sanitizers/class-amp-core-theme-sanitizer.php:387
+#: includes/sanitizers/class-amp-nav-menu-dropdown-sanitizer.php:152
+msgid "expand child menu"
+msgstr "espandere il menu bambini"
+
+#: includes/validation/class-amp-validation-manager.php:2518
+msgid "Failed to fetch URL to validate."
+msgstr "Non è riuscito a recuperare l'URL per la convalida."
+
+#: includes/class-amp-theme-support.php:1743
+msgid "Failed to prepare AMP page"
+msgstr "Non è riuscita a preparare AMP pagina"
+
+#: src/Support/SupportRESTController.php:111
+msgid "Failed to send support request. Please try again later."
+msgstr ""
+"Non è riuscito a inviare richiesta di supporto. Si prega di riprovare più "
+"tardi."
+
+#. 1: amp_is_enabled filter name, 2: plugins_loaded action
+#: includes/amp-helper-functions.php:280
+#, php-format
+msgid ""
+"Filter for \"%1$s\" added too late. To disable AMP, this filter must be "
+"added before the \"%2$s\" action."
+msgstr ""
+"Filtro per \"%1$s\" aggiunta troppo tardi. Per disattivare AMP, questo "
+"filtro deve essere aggiunto prima i \"%2$s\"."
+
+#. %s is 'plugins_loaded'
+#: src/Admin/SiteHealth.php:750
+#, php-format
+msgid ""
+"For best results, the AMP slug (query var) should be available early in "
+"WordPress's execution flow, specifically before the %s action occurs (at "
+"priority 4). This slug is used to construct the paired AMP URLs."
+msgstr ""
+"Per ottenere i migliori risultati, l'AMPLIFICATORE slug (query var) dovrebbe "
+"essere disponibile all'inizio di WordPress flusso di esecuzione, in "
+"particolare prima di %s azione si verifica (priorità 4). Il proiettile viene "
+"utilizzato per costruire la abbinato AMP Url."
+
+#: includes/amp-helper-functions.php:2078
+#: includes/amp-helper-functions.php:2100
+#: includes/amp-helper-functions.php:2122
+msgid "Function called while AMP is disabled via `amp_is_enabled` filter."
+msgstr ""
+"Funzione chiamata mentre AMPLIFICATORE per portatori di handicap via "
+"`amp_is_enabled` di filtro."
+
+#: includes/amp-helper-functions.php:2080
+#: includes/amp-helper-functions.php:2102
+#: includes/amp-helper-functions.php:2124
+msgid "Function cannot be called before services are registered."
+msgstr "La funzione può essere chiamata prima che i servizi sono registrati."
+
+#: src/Admin/SupportLink.php:123 src/Admin/SupportLink.php:151
+msgid "Get Support"
+msgstr "Ottenere Supporto"
+
+#: src/Admin/SupportLink.php:86 src/Admin/SupportLink.php:177
+msgid "Get support"
+msgstr "Ottenere supporto"
+
+#: includes/templates/amp-paired-browsing.php:51
+msgid "Go Back"
+msgstr "Tornare Indietro"
+
+#: src/MobileRedirection.php:590
+msgid "Go to mobile version"
+msgstr "Vai alla versione mobile"
+
+#: includes/class-amp-theme-support.php:1765
+msgid "Go to non-AMP version"
+msgstr "Vai alla non-AMP versione"
+
+#: includes/settings/class-amp-customizer-design-settings.php:160
+msgid "Header Background & Link Color"
+msgstr "Intestazione Sfondo E Il Colore Del Collegamento"
+
+#: includes/settings/class-amp-customizer-design-settings.php:146
+msgid "Header Text Color"
+msgstr "Il Testo Di Intestazione Del Colore"
+
+#: includes/class-amp-theme-support.php:705
+#: includes/class-amp-theme-support.php:723
+#: src/Validation/ScannableURLProvider.php:124
+#: src/Validation/ScannableURLProvider.php:138
+msgid "Homepage"
+msgstr "Home page"
+
+#. URI of the plugin
+msgid "https://amp-wp.org"
+msgstr "https://amp-wp.org"
+
+#. Author URI of the plugin
+msgid "https://github.com/ampproject/amp-wp/graphs/contributors"
+msgstr "https://github.com/ampproject/amp-wp/graphs/contributors"
+
+#: includes/options/class-amp-options-manager.php:474
+msgid "https://wordpress.org/support/article/why-should-i-use-https/"
+msgstr "https://wordpress.org/support/article/why-should-i-use-https/"
+
+#: src/LoadingError.php:47 src/DevTools/ErrorPage.php:277
+msgid "https://wordpress.org/support/plugin/amp/"
+msgstr "https://wordpress.org/support/plugin/amp/"
+
+#: src/Admin/SiteHealth.php:800
+msgid "https://www.php.net/manual/en/book.curl.php"
+msgstr "https://www.php.net/manual/en/book.curl.php"
+
+#: src/Admin/SiteHealth.php:201
+msgid "ICU version"
+msgstr "ICU versione"
+
+#: src/Validation/URLValidationRESTController.php:86
+msgid "ID for AMP-enabled post."
+msgstr "ID AMP-enabled post."
+
+#. %1$s: Link to support forum. %2$s: Link to new topic form in support forum.
+#: includes/validation/class-amp-validation-manager.php:2487
+#, php-format
+msgid ""
+"If you are stuck, please search the <a href=\"%1$s\">support forum</a> for "
+"possible related topics, or otherwise start a <a href=\"%2$s\">new support "
+"topic</a> including the error message, the URL to your site, and your active "
+"theme/plugins."
+msgstr ""
+"Se sei bloccato, cerca nel <a href=\"%1$s\">forum di supporto</a> possibili "
+"argomenti correlati o altrimenti avvia un <a href=\"%2$s\">nuovo argomento "
+"di supporto</ a> incluso il messaggio di errore, l'URL del tuo sito e il "
+"tema/plug-in attivo."
+
+#. %s is the AMP support forum URL.
+#: src/DevTools/ErrorPage.php:276
+#, php-format
+msgid ""
+"If you get stuck, you may want to share any details in a new topic on the "
+"plugin's <a href=\"%s\" target=\"_blank\" rel=\"noreferrer noopener\">"
+"support forum</a>."
+msgstr ""
+"Se rimani bloccato, potresti voler condividere eventuali dettagli in un "
+"nuovo argomento sul <a href=\"%s\" target=\"_blank\" rel=\"noreferrer "
+"noopener\">forum di supporto</a> del plugin."
+
+#: src/Admin/SiteHealth.php:960
+msgid ""
+"If you have identified and eliminated the cause of the variable CSS, please "
+"re-enable transient caching to reduce the amount of CSS processing required "
+"to generate AMP pages."
+msgstr ""
+"Se si dispone di identificare ed eliminare la causa della variabile CSS, si "
+"prega di ri-abilitare transitoria di caching per ridurre la quantità di CSS "
+"elaborazione necessaria per generare AMP pagine."
+
+#: includes/admin/class-amp-template-customizer.php:554
+msgid "Import settings"
+msgstr "Impostazioni di importazione"
+
+#: src/Validation/ScannableURLsRestController.php:92
+msgid "Indicates whether to force Standard template mode."
+msgstr "Indica se per forza di modelli Standard mode."
+
+#: includes/class-amp-service-worker.php:344
+msgid "Installing service worker..."
+msgstr "L'installazione del service operaio..."
+
+#: includes/admin/class-amp-post-meta-box.php:571
+msgid "Insufficient permissions to change whether AMP is enabled."
+msgstr "Autorizzazioni insufficienti per cambiare il tipo di AMP è attivata."
+
+#. %1 is whether validation error is 'removed' or 'kept', %2 is whether validation error is 'reviewed' or 'unreviewed'
+#: src/PluginSuppression.php:288
+#, php-format
+msgid ""
+"Invalid markup causing the validation error is %1$s and %2$s. See all "
+"validated URL(s) with this validation error."
+msgstr ""
+"Il tag non valido causando l'errore di convalida di %1$s %2$s. Vedi tutti "
+"convalidati URL(s) con questo errore di convalida."
+
+#. placeholder is the slug of the must-use plugin
+#: includes/amp-helper-functions.php:443 src/DevTools/ErrorPage.php:311
+#, php-format
+msgid ""
+"It appears the must-use plugin with slug %s is responsible; please contact "
+"the author."
+msgstr ""
+"Sembra che la deve usare il plugin con slug %s è responsabile; si prega di "
+"contattare l'autore."
+
+#. placeholder is the slug of the plugin
+#: includes/amp-helper-functions.php:439 src/DevTools/ErrorPage.php:307
+#, php-format
+msgid ""
+"It appears the plugin with slug %s is responsible; please contact the author."
+msgstr ""
+"Sembra che il plugin con slug %s è responsabile; si prega di contattare "
+"l'autore."
+
+#. placeholder is the slug of the theme
+#: includes/amp-helper-functions.php:447 src/DevTools/ErrorPage.php:315
+#, php-format
+msgid ""
+"It appears the theme with slug %s is responsible; please contact the author."
+msgstr ""
+"Sembra che il tema slug %s è responsabile; si prega di contattare l'autore."
+
+#: includes/sanitizers/class-amp-form-sanitizer.php:353
+msgid "It appears your submission was successful."
+msgstr "La tua presentazione è stata un successo."
+
+#. text is describing validation issue(s)
+#: src/PluginSuppression.php:289
+#: includes/validation/class-amp-validation-manager.php:2125
+msgid "kept"
+msgstr "tenuto"
+
+#: src/Validation/ScannableURLsRestController.php:247
+msgid "Label"
+msgstr "Etichetta"
+
+#: src/BackgroundTask/BackgroundTaskDeactivator.php:153
+msgid ""
+"Large site detected. Deactivation will leave orphaned scheduled events "
+"behind."
+msgstr ""
+"Grande sito rilevato. Disattivazione lascerà orfani di eventi programmati "
+"dietro."
+
+#: includes/sanitizers/class-amp-form-sanitizer.php:366
+msgid "Learn More"
+msgstr "Saperne Di Più"
+
+#: src/Admin/SiteHealth.php:885
+msgid "Learn more about ICU"
+msgstr "Saperne di più su ICU"
+
+#: src/Admin/SiteHealth.php:487
+msgid "Learn more about page caching"
+msgstr "Imparare più circa il caching delle pagine"
+
+#: src/Admin/SiteHealth.php:250
+msgid "Learn more about persistent object caching"
+msgstr "Imparare più circa la persistente oggetto nella cache"
+
+#: src/Admin/SiteHealth.php:801
+msgid "Learn more about these functions"
+msgstr "Saperne di più su queste funzioni"
+
+#: includes/templates/class-amp-post-template.php:342
+msgid "Leave a Comment"
+msgstr "Lascia un Commento"
+
+#: src/Admin/PluginRowMeta.php:52
+msgid "Leave review"
+msgstr "Lasciare la recensione"
+
+#: includes/settings/class-amp-customizer-design-settings.php:295
+msgid "Light"
+msgstr "Luce"
+
+#: src/LoadingError.php:29
+msgid "Loading"
+msgstr "Il caricamento"
+
+#: includes/templates/amp-paired-browsing.php:20
+msgid "Loading&#8230;"
+msgstr "Caricamento&#8230;"
+
+#. %d is the response time in milliseconds
+#: src/Admin/SiteHealth.php:441
+#, php-format
+msgid ""
+"Median server response time was %1$s milliseconds. It should be less than "
+"%2$s milliseconds."
+msgstr ""
+"Mediana del tempo di risposta del server è %1$s millisecondi. Dovrebbe "
+"essere meno di %2$s millisecondi."
+
+#. %d is the response time in milliseconds
+#: src/Admin/SiteHealth.php:434
+#, php-format
+msgid ""
+"Median server response time was %1$s milliseconds. This is less than the "
+"%2$s millisecond threshold."
+msgstr ""
+"Mediana del tempo di risposta del server è %1$s millisecondi. Questo è meno "
+"di %2$s millisecondo soglia."
+
+#: includes/admin/class-amp-template-customizer.php:604
+msgid "Navigate to an AMP compatible page"
+msgstr "Passare ad un AMPLI compatibile pagina"
+
+#. %s: the WP_DEBUG constant
+#: src/Admin/SiteHealth.php:989
+#, php-format
+msgid ""
+"Nevertheless, %s is enabled which suggests that this site is currently under "
+"development or is undergoing debugging."
+msgstr ""
+"Tuttavia, %s è abilitato il che suggerisce che questo sito è attualmente in "
+"fase di sviluppo o in fase di debug."
+
+#: includes/admin/class-amp-admin-pointers.php:67
+msgid "New AMP Template Modes"
+msgstr "Nuovo AMPLIFICATORE Modello di Modalità di"
+
+#: src/Admin/SiteHealth.php:448
+msgid "No client caching response headers were detected."
+msgstr "No cache del client intestazioni di risposta sono stati rilevati."
+
+#: includes/class-amp-service-worker.php:327
+msgid "No service workers registered for the requested scope."
+msgstr "Nessun servizio di lavoratori iscritti per la richiesta di ambito."
+
+#: src/Admin/SiteHealth.php:1140
+msgid "No template supported"
+msgstr "Nessun modello supportato"
+
+#: includes/class-amp-theme-support.php:467
+msgid "No WP_Query available."
+msgstr "Non WP_Query disponibili."
+
+#: includes/templates/amp-paired-browsing.php:30
+msgid "Non-AMP"
+msgstr "Non AMP"
+
+#: includes/templates/amp-paired-browsing.php:61
+msgid "Non-AMP version"
+msgstr "Non AMP versione"
+
+#: includes/validation/class-amp-validation-manager.php:1760
+msgid "Nonce authentication failed."
+msgstr "Nonce l'autenticazione non riuscita."
+
+#: includes/class-amp-theme-support.php:745
+msgid "Not Found (404)"
+msgstr "Non Trovata (404)"
+
+#: src/Admin/SiteHealth.php:1072
+msgid "Number of stylesheet transient cache entries"
+msgstr "Numero di fogli di stile transitoria le voci della cache"
+
+#: includes/templates/amp-enabled-classic-editor-toggle.php:65
+msgid "OK"
+msgstr "OK"
+
+#. %1$s is wp_options table, %2$s is the amp_css_transient_monitoring_threshold filter, and %3$s is the amp_css_transient_monitoring_sampling_range filter
+#: src/Admin/SiteHealth.php:945
+#, php-format
+msgid ""
+"On sites which have highly variable CSS and are not using a persistent "
+"object cache, the transient caching of parsed stylesheets may be "
+"automatically disabled in order to prevent a site from filling up its <code>"
+"%1$s</code> table with too many transients. Examples of highly variable CSS "
+"include dynamically-generated style rules with selectors referring to user "
+"IDs or elements being given randomized background colors. There are two "
+"filters which may be used to configure the CSS transient monitoring: <code>"
+"%2$s</code> and <code>%3$s</code>."
+msgstr ""
+"Sui siti che hanno CSS altamente variabili e non utilizzano una cache di "
+"oggetti persistente, la memorizzazione temporanea nella cache dei fogli di "
+"stile analizzati potrebbe essere automaticamente disabilitata per evitare "
+"che un sito riempia la sua tabella <code>%1$s</code> con troppo molti "
+"transitori. Esempi di CSS altamente variabili includono regole di stile "
+"generate dinamicamente con selettori che si riferiscono a ID utente o "
+"elementi a cui vengono assegnati colori di sfondo casuali. Esistono due "
+"filtri che possono essere utilizzati per configurare il monitoraggio "
+"transitorio CSS: <code>%2$s</code> e <code>%3$s</code>."
+
+#: src/Admin/PluginActivationNotice.php:81
+msgid "Open the onboarding wizard"
+msgstr "Aprire la procedura guidata di attivazione"
+
+#: src/Admin/SiteHealth.php:230
+msgid "Page caching"
+msgstr "Il caching delle pagine"
+
+#: src/Admin/SiteHealth.php:412
+msgid "Page caching is detected and the server response time is good"
+msgstr ""
+"Il caching delle pagine viene rilevato e il tempo di risposta del server è "
+"buono"
+
+#: src/Admin/SiteHealth.php:419
+msgid "Page caching is detected but the server response time is still slow"
+msgstr ""
+"Il caching delle pagine viene rilevato, ma il tempo di risposta del server è "
+"ancora lento"
+
+#: src/Admin/SiteHealth.php:389
+msgid ""
+"Page caching is detected by looking for an active page caching plugin as "
+"well as making three requests to the homepage and looking for one or more of "
+"the following HTTP client caching response headers:"
+msgstr ""
+"Il caching delle pagine viene rilevato mediante la ricerca di una pagina "
+"attiva plugin di caching, nonché di realizzare tre richieste per la home "
+"page e cerca di uno o più dei seguenti client HTTP caching intestazioni di "
+"risposta:"
+
+#: src/Admin/SiteHealth.php:417
+msgid "Page caching is not detected and the server response time is slow"
+msgstr ""
+"Memorizzazione nella cache di pagina non viene rilevato e il tempo di "
+"risposta del server è lento"
+
+#: src/Admin/SiteHealth.php:408
+msgid "Page caching is not detected but the server response time is OK"
+msgstr ""
+"Memorizzazione nella cache di pagina non viene rilevato, ma il tempo di "
+"risposta del server è OK"
+
+#: src/Admin/PairedBrowsing.php:147 src/Admin/PairedBrowsing.php:248
+msgid "Paired Browsing"
+msgstr "Associato Di Navigazione"
+
+#. 1: the template file, 2: WP_CONTENT_DIR.
+#: includes/templates/class-amp-post-template.php:473
+#, php-format
+msgid ""
+"Path validation for template (%1$s) failed. Path cannot traverse and must be "
+"located in `%2$s`."
+msgstr ""
+"Percorso per la validazione del modello (%1$s) non riuscita. Percorso non "
+"può attraversare e deve essere posizionato in `%2$s`."
+
+#: src/Admin/SiteHealth.php:224
+msgid "Persistent object cache"
+msgstr "Oggetto persistente cache"
+
+#: src/Admin/SiteHealth.php:720
+msgctxt "persistent object cache service"
+msgid "APCu"
+msgstr "APCu"
+
+#: src/Admin/SiteHealth.php:711
+msgctxt "persistent object cache service"
+msgid "Memcached"
+msgstr "Memcached"
+
+#: src/Admin/SiteHealth.php:706
+msgctxt "persistent object cache service"
+msgid "Redis"
+msgstr "Redis"
+
+#: src/Admin/SiteHealth.php:323
+msgid "Persistent object caching is enabled"
+msgstr "Oggetto persistente è abilitata la cache"
+
+#: src/Admin/SiteHealth.php:331
+msgid "Persistent object caching is not enabled"
+msgstr "Oggetto persistente non è attivata la memorizzazione"
+
+#: src/Admin/SiteHealth.php:327
+msgid "Persistent object caching is not enabled, but page caching was detected"
+msgstr ""
+"Oggetto persistente non è attivata la memorizzazione, ma il caching delle "
+"pagine è stato rilevato"
+
+#: includes/options/class-amp-options-manager.php:443
+msgid ""
+"PHP-CSS-Parser is not available so CSS processing will not be available."
+msgstr ""
+"PHP-CSS-Parser non è disponibile in modo CSS trasformazione non sarà "
+"disponibile."
+
+#: src/Admin/SiteHealth.php:316
+msgid ""
+"Please check with your host for what persistent caching services are "
+"available."
+msgstr ""
+"Si prega di controllare con il vostro ospite per quello che persistente "
+"servizi di caching sono disponibili."
+
+#. %s is link to Site Health
+#: includes/validation/class-amp-validation-manager.php:2494
+#, php-format
+msgid ""
+"Please check your <a href=\"%s\">Site Health</a> to verify it can perform "
+"loopback requests."
+msgstr ""
+"Controlla lo <a href=\"%s\">stato del tuo sito</a> per verificare che possa "
+"eseguire richieste di loopback."
+
+#. %1$s is link to Debugging in WordPress, %2$s is WP_DEBUG_LOG
+#: includes/validation/class-amp-validation-manager.php:2476
+#, php-format
+msgid ""
+"Please check your server PHP error logs; to do this you may need to <a "
+"href=\"%1$s\" target=\"_blank\">enable</a> %2$s."
+msgstr ""
+"Controlla i log degli errori PHP del tuo server; per fare ciò potresti dover "
+"<a href=\"%1$s\" target=\"_blank\">abilitare</a> %2$s."
+
+#: includes/sanitizers/class-amp-form-sanitizer.php:356
+msgid ""
+"Please contact the developer of this form processor to improve this message."
+msgstr ""
+"Si prega di contattare lo sviluppatore di questo modulo processore per "
+"migliorare questo messaggio."
+
+#. %s: the WP_DEBUG constant
+#: src/Admin/SiteHealth.php:994
+#, php-format
+msgid ""
+"Please deactivate Xdebug to improve performance. Otherwise, you may enable "
+"%s to indicate that this site is currently under development or is "
+"undergoing debugging."
+msgstr ""
+"Si prega di disattivare Xdebug per migliorare le prestazioni. In caso "
+"contrario, è possibile attivare %s per indicare che il sito è attualmente in "
+"fase di sviluppo o in fase di debug."
+
+#. %s is the URL to Site Health Info.
+#: includes/validation/class-amp-validation-manager.php:2500
+#, php-format
+msgid "Please include your <a href=\"%s\">Site Health Info</a>."
+msgstr "Includi le <a href=\"%s\">informazioni sullo stato del sito</a>."
+
+#. %s: WP_Service_Worker_Cache_Registry.
+#: includes/class-amp-service-worker.php:110
+#, php-format
+msgid "Please update to PWA v0.2. Expected argument to be %s."
+msgstr "Si prega di aggiornare a PWA v0.2. Argomento previsto per essere %s."
+
+#: includes/class-amp-service-worker.php:151
+#: includes/class-amp-service-worker.php:185
+msgid ""
+"Please update to PWA v0.2. Expected argument to be WP_Service_Worker_Scripts."
+msgstr ""
+"Si prega di aggiornare a PWA v0.2. Argomento previsto per essere "
+"WP_Service_Worker_Scripts."
+
+#: src/ReaderThemeLoader.php:259 src/ReaderThemeLoader.php:271
+msgctxt "prefix for theme card in list"
+msgid "Reader:"
+msgstr "Lettore:"
+
+#: includes/admin/class-amp-post-meta-box.php:204
+msgid "Preview changes in AMP (opens in new window)"
+msgstr "Anteprima delle modifiche in AMP (si apre in una nuova finestra)"
+
+#: includes/validation/class-amp-validation-manager.php:514
+msgid "Preview link expired. Please try again."
+msgstr "Anteprima link è scaduto. Si prega di riprovare."
+
+#: src/Validation/URLValidationRESTController.php:93
+msgid "Preview nonce."
+msgstr "Anteprima nonce."
+
+#: src/Admin/SiteHealth.php:217
+msgid "Publisher Logo"
+msgstr "Editore Logo"
+
+#: src/Admin/SiteHealth.php:1325
+msgid "Publisher logo is defined"
+msgstr "Editore logo è definito"
+
+#: src/Admin/SiteHealth.php:1329
+msgid "Publisher logo is not defined"
+msgstr "Editore logo non è definito"
+
+#: src/Admin/SiteHealth.php:963
+msgid "Re-enable transient caching"
+msgstr "Ri-abilitare transitoria cache"
+
+#: includes/class-amp-theme-support.php:2135
+msgid "Redirecting since AMP version not available."
+msgstr "Il reindirizzamento dal AMP versione non disponibile."
+
+#: includes/class-amp-http.php:398
+msgid "Redirecting…"
+msgstr "Il reindirizzamento..."
+
+#: src/Admin/SiteHealth.php:964
+msgid "Reload the page to refresh the diagnostic check."
+msgstr "Ricarica la pagina per aggiornare il controllo diagnostico."
+
+#. 1: amphtml, 2: amp_add_amphtml_link(), 3: wp_head, 4: template_redirect
+#: includes/amp-helper-functions.php:726
+#, php-format
+msgid ""
+"Removal of %1$s link should be done by removing %2$s from the %3$s action at "
+"%4$s."
+msgstr ""
+"La rimozione di %1$s link dovrebbe essere fatto con la rimozione di %2$s di "
+"%3$s, di azione, su %4$s."
+
+#: src/PluginSuppression.php:289
+msgid "removed"
+msgstr "rimosso"
+
+#. text is describing validation issue(s)
+#: src/PluginSuppression.php:290
+#: includes/validation/class-amp-validation-manager.php:2146
+msgid "reviewed"
+msgstr "rivedendo"
+
+#: src/Admin/SiteHealth.php:1067
+msgid "Sampling range for monitoring stylesheet caching"
+msgstr ""
+"Campionamento intervallo per il monitoraggio foglio di stile per la "
+"memorizzazione nella cache"
+
+#: src/Sandboxing.php:260
+msgid "Sandboxing level: Loose (1)"
+msgstr "Sandboxing livello: Loose (1)"
+
+#: src/Sandboxing.php:264
+msgid "Sandboxing level: Moderate (2)"
+msgstr "Sandboxing livello: Moderato (2)"
+
+#: src/Sandboxing.php:268
+msgid "Sandboxing level: Strict (3)"
+msgstr "Sandboxing livello: Severi (3)"
+
+#. 1: sanitizer class. 2: AMP_Base_Sanitizer
+#: includes/templates/class-amp-content-sanitizer.php:100
+#, php-format
+msgid "Sanitizer (%1$s) must extend `%2$s`"
+msgstr "Disinfettante (%1$s) deve estendere `%2$s`"
+
+#. %s is sanitizer class
+#: includes/templates/class-amp-content-sanitizer.php:83
+#, php-format
+msgid "Sanitizer (%s) class does not exist"
+msgstr "Disinfettante (%s) di classe non esiste"
+
+#: includes/class-amp-theme-support.php:742
+msgid "Search"
+msgstr "Ricerca"
+
+#: src/Validation/ScannableURLProvider.php:219
+msgid "Search Results"
+msgstr "Risultati Della Ricerca"
+
+#: includes/embeds/class-amp-tumblr-embed-handler.php:87
+#: includes/embeds/class-amp-base-embed-handler.php:219
+#: includes/embeds/class-amp-base-embed-handler.php:236
+msgid "See more"
+msgstr "Vedere più"
+
+#: src/Admin/SiteHealth.php:1052
+msgid "Serve all templates as AMP?"
+msgstr "Servire tutti i modelli di AMP?"
+
+#: src/Admin/SiteHealth.php:427
+msgid ""
+"Server response time could not be determined. Verify that loopback requests "
+"are working."
+msgstr ""
+"Tempo di risposta del Server non può essere determinato. Verificare che le "
+"richieste di loopback del lavoro."
+
+#: includes/class-amp-service-worker.php:328
+#: includes/class-amp-service-worker.php:340
+msgid "Service Worker Installation"
+msgstr "Di Lavoro Del Servizio Di Installazione"
+
+#: includes/validation/class-amp-validation-manager.php:484
+#: src/Admin/OptionsMenu.php:136 src/Admin/OptionsMenu.php:174
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: includes/sanitizers/class-amp-iframe-sanitizer.php:220
+msgid "Show all"
+msgstr "Mostra tutti"
+
+#: src/Admin/SiteHealth.php:270
+msgid ""
+"Since page caching was detected, the need for persistent object caching is "
+"lessened. However, it still remains a best practice."
+msgstr ""
+"Dal momento che il caching delle pagine è stata rilevata, la necessità di "
+"persistente oggetto nella cache è diminuita. Tuttavia, rimane ancora una "
+"delle migliori prassi."
+
+#: includes/class-amp-theme-support.php:700
+msgid "Singular"
+msgstr "Singolare"
+
+#: templates/header-bar.php:27
+msgid "Site icon"
+msgstr "Icona del sito"
+
+#. %s: Plugin name
+#: src/Admin/AmpPlugins.php:323
+#, php-format
+msgid "Site link of %s"
+msgstr "Collegamento al sito di %s"
+
+#: includes/sanitizers/class-amp-accessibility-sanitizer.php:156
+msgid "Skip to content"
+msgstr "Salta al contenuto"
+
+#: includes/templates/amp-paired-browsing.php:26
+msgid "Skip to the AMP iframe"
+msgstr "Skip to AMP iframe"
+
+#: includes/templates/amp-paired-browsing.php:25
+msgid "Skip to the non-AMP iframe"
+msgstr "Passare al non-AMP iframe"
+
+#: src/LoadingError.php:37
+msgid "Something went wrong."
+msgstr "Qualcosa è andato storto."
+
+#: src/DevTools/UserAccess.php:228
+msgid "Sorry, the current user is not allowed to make this change."
+msgstr ""
+"Siamo spiacenti, l'utente corrente non è consentito apportare questa "
+"modifica."
+
+#: src/Validation/ScannableURLsRestController.php:114
+msgid "Sorry, you are not allowed to access validation data."
+msgstr "Siamo spiacenti, non è consentito accedere ai dati di convalida."
+
+#: src/OptionsRESTController.php:153
+#: includes/options/class-amp-reader-theme-rest-controller.php:67
+#: src/Cli/OptionCommand.php:341
+msgid ""
+"Sorry, you are not allowed to manage options for the AMP plugin for "
+"WordPress."
+msgstr ""
+"Spiacenti, non sono autorizzati a gestire le opzioni per l'amplificazione di "
+"un plugin per WordPress."
+
+#: src/Validation/URLValidationRESTController.php:197
+msgid "Sorry, you are not allowed to validate this post preview."
+msgstr "Siamo spiacenti, non può convalidare questo post di anteprima."
+
+#: src/Validation/ValidationCountsRestController.php:85
+msgid ""
+"Sorry, you are not allowed to view unreviewed counts for validation errors."
+msgstr ""
+"Siamo spiacenti, non sei autorizzato a visualizzare unreviewed conta per gli "
+"errori di convalida."
+
+#: src/Validation/URLValidationRESTController.php:158
+msgid ""
+"Sorry, you do not have access to dev tools for the AMP plugin for WordPress."
+msgstr ""
+"Siamo spiacenti, non hanno accesso ai dev strumenti per l'amplificazione di "
+"un plugin per WordPress."
+
+#: includes/sanitizers/class-amp-form-sanitizer.php:338
+msgid "Submitting…"
+msgstr "La presentazione di..."
+
+#: src/Admin/SupportScreen.php:168 src/Admin/SupportScreen.php:169
+msgid "Support"
+msgstr "Supporto"
+
+#. %s: the supportable template ID.
+#: includes/class-amp-theme-support.php:496
+#, php-format
+msgid "Supportable template \"%s\" does not have a callable callback."
+msgstr "Supportabile modello \"%s\" non dispone di una funzione di callback."
+
+#: src/PluginSuppression.php:518
+msgid "Suppressed on AMP Pages"
+msgstr "Soppresse AMP Pagine"
+
+#. %s: list of tags.
+#: templates/meta-taxonomy.php:44
+#, php-format
+msgid "Tags: %s"
+msgstr "Tags: %s"
+
+#: src/Admin/SiteHealth.php:1047
+msgid "Templates enabled"
+msgstr "Modelli abilitato"
+
+#. %s: $post
+#: includes/amp-helper-functions.php:1328
+#, php-format
+msgid "The %s argument is deprecated when theme supports AMP."
+msgstr "L' %s argomento è deprecato quando il tema supporta AMP."
+
+#. %s: $post
+#: includes/amp-helper-functions.php:1463
+#, php-format
+msgid "The %s argument is deprecated."
+msgstr "L' %s argomento è deprecato."
+
+#: includes/admin/class-amp-post-meta-box.php:588
+msgid "The AMP enabled status failed to be updated."
+msgstr ""
+"L'AMPLIFICATORE dello stato di attivazione non riuscita per essere "
+"aggiornati."
+
+#: src/Admin/SiteHealth.php:797
+msgid ""
+"The AMP plugin is able to more efficiently determine the dimensions of "
+"images lacking width or height by making parallel requests via cURL multi."
+msgstr ""
+"AMP plugin è in grado di rendere più efficiente determinare le dimensioni "
+"delle immagini prive di larghezza o l'altezza dal parallelo richieste "
+"tramite cURL multi."
+
+#: includes/class-amp-theme-support.php:828
+msgid ""
+"The AMP plugin no longer allows `amp_supportable_templates` filters to "
+"specify a template as being `supported`. This is now managed only in AMP "
+"Settings."
+msgstr ""
+"AMP plugin non permette più `amp_supportable_templates` i filtri per "
+"specificare un modello come sostenuto\". Questo è ora gestito solo in "
+"Impostazioni AMP."
+
+#: includes/class-amp-theme-support.php:835
+msgid ""
+"The AMP plugin no longer allows `amp_supportable_templates` filters to "
+"specify a template's support as being `immutable`. This is now managed only "
+"in AMP Settings."
+msgstr ""
+"AMP plugin non permette più `amp_supportable_templates` i filtri per "
+"specificare un modello di supporto come `immutabile`. Questo è ora gestito "
+"solo in Impostazioni AMP."
+
+#: src/Admin/SiteHealth.php:387
+msgid ""
+"The AMP plugin performs at its best when page caching is enabled. This is "
+"because the additional optimizations performed require additional server "
+"processing time, and page caching ensures that responses are served quickly."
+msgstr ""
+"AMP plugin esegue al suo meglio quando la pagina è abilitata la cache. "
+"Questo perché le ulteriori ottimizzazioni eseguite richiede ulteriori tempi "
+"di elaborazione del server, e il caching delle pagine assicura che le "
+"risposte sono serviti rapidamente."
+
+#: src/Admin/SiteHealth.php:266
+msgid ""
+"The AMP plugin performs at its best when persistent object cache is enabled. "
+"Persistent object caching is used to more effectively store image dimensions "
+"and parsed CSS using a caching backend rather than using the options table "
+"in the database."
+msgstr ""
+"AMP plugin esegue al suo meglio quando è persistente oggetto cache è "
+"abilitata. Oggetto persistente memorizzazione nella cache è utilizzata in "
+"modo più efficace di immagine del negozio dimensioni e analizzati CSS "
+"utilizzando una cache di backend, piuttosto che utilizzando le opzioni di "
+"tabella nel database."
+
+#. %s: required PHP version
+#: amp.php:36
+#, php-format
+msgid ""
+"The AMP plugin requires PHP %s. Please contact your host to update your PHP "
+"version."
+msgstr ""
+"AMP plugin richiede PHP %s. Si prega di contattare l'host per aggiornare la "
+"tua versione di PHP."
+
+#. 1: slug of the Reader theme, 2: the URL for the reader theme selection UI
+#: includes/options/class-amp-options-manager.php:501
+#, php-format
+msgid ""
+"The AMP Reader theme %1$s cannot be found. Your site is currently falling "
+"back to using the Legacy templates for AMP pages. Please <a href=\"%2$s\">re-"
+"select</a> the desired Reader theme."
+msgstr ""
+"Impossibile trovare il tema AMP Reader %1$s. Al momento il tuo sito sta "
+"tornando a utilizzare i modelli legacy per le pagine AMP. Per favore <a "
+"href=\"%2$s\">seleziona nuovamente</a> il tema Reader desiderato."
+
+#: src/Admin/SiteHealth.php:746
+msgid "The AMP slug (query var) was defined early"
+msgstr "AMP slug (query var) è stata definita precoce"
+
+#: src/Admin/SiteHealth.php:745
+msgid "The AMP slug (query var) was defined late"
+msgstr "AMP slug (query var) è stata definita in ritardo"
+
+#: src/Admin/SiteHealth.php:855
+msgid "The cURL multi functions are defined"
+msgstr "Il ricciolo multi funzioni sono definite"
+
+#: src/Admin/ReaderThemes.php:266
+msgid ""
+"The default reader themes cannot be displayed because a plugin appears to be "
+"overriding the themes response from WordPress.org."
+msgstr ""
+"Il lettore predefinito temi non può essere visualizzato perché un plugin "
+"sembra essere rilevante temi risposta WordPress.org."
+
+#: includes/validation/class-amp-validation-manager.php:2555
+msgid "The error details appear below."
+msgstr "L'errore vengono visualizzati i dettagli di seguito."
+
+#: src/DevTools/ErrorPage.php:350
+msgid ""
+"The exact details of the error are hidden for security reasons. To learn "
+"more about this error, enable the WordPress debugging display (by setting "
+"both <code>WP_DEBUG</code> and <code>WP_DEBUG_DISPLAY</code> to <code>"
+"true</code>), or look into the PHP error log. Learn more about <a "
+"href=\"https://wordpress.org/support/article/debugging-in-wordpress/\">"
+"Debugging in WordPress</a>."
+msgstr ""
+"I dettagli esatti dell'errore sono nascosti per motivi di sicurezza. Per "
+"saperne di più su questo errore, abilita la visualizzazione del debug di "
+"WordPress (impostando sia <code>WP_DEBUG</code> che <code>"
+"WP_DEBUG_DISPLAY</code> su <code>true</code>), oppure esamina l'errore PHP "
+"tronco d'albero. Ulteriori informazioni sul <a href=\"https://wordpress."
+"org/support/article/debugging-in-wordpress/\">debug in WordPress</a>."
+
+#: includes/validation/class-amp-validation-manager.php:2536
+msgid ""
+"The fetched URL was not found. It may have been deleted. If so, you can "
+"trash this."
+msgstr ""
+"Recuperata URL non è stato trovato. Potrebbe essere stato eliminato. Se è "
+"così, si può cestino questo."
+
+#. %1$s: the count of functions, %2$s: the name(s) of the cURL multi PHP function(s)
+#: src/Admin/SiteHealth.php:828
+#, php-format
+msgid "The following %1$s cURL multi function is not defined: %2$s."
+msgid_plural "The following %1$s cURL multi functions are not defined: %2$s."
+msgstr[0] "Le seguenti %1$s cURL multi funzione non è definita: %2$s."
+msgstr[1] "Le seguenti %1$s cURL multi funzioni non sono definiti: %2$s."
+
+#. %s is list of missing extensions
+#: amp.php:131
+#, php-format
+msgid ""
+"The following PHP class is missing: %s. Please contact your host to finish "
+"installation."
+msgid_plural ""
+"The following PHP classes are missing: %s. Please contact your host to "
+"finish installation."
+msgstr[0] ""
+"La seguente classe PHP è mancante: %s. Si prega di contattare l'host per "
+"terminare l'installazione."
+msgstr[1] ""
+"Le seguenti classi PHP sono mancanti: %s. Si prega di contattare l'host per "
+"terminare l'installazione."
+
+#. %s is list of missing extensions
+#: amp.php:116
+#, php-format
+msgid ""
+"The following PHP extension is missing: %s. Please contact your host to "
+"finish installation."
+msgid_plural ""
+"The following PHP extensions are missing: %s. Please contact your host to "
+"finish installation."
+msgstr[0] ""
+"La seguente estensione di PHP è mancante: %s. Si prega di contattare l'host "
+"per terminare l'installazione."
+msgstr[1] ""
+"Le seguenti estensioni di PHP sono mancanti: %s. Si prega di contattare "
+"l'host per terminare l'installazione."
+
+#. %s is list of missing extensions
+#: amp.php:146
+#, php-format
+msgid ""
+"The following PHP function is missing: %s. Please contact your host to "
+"finish installation."
+msgid_plural ""
+"The following PHP functions are missing: %s. Please contact your host to "
+"finish installation."
+msgstr[0] ""
+"La seguente funzione PHP è mancante: %s. Si prega di contattare l'host per "
+"terminare l'installazione."
+msgstr[1] ""
+"Le seguenti funzioni di PHP sono mancanti: %s. Si prega di contattare l'host "
+"per terminare l'installazione."
+
+#: includes/amp-helper-functions.php:450
+msgid ""
+"The function was called too early (before the plugins_loaded action) to "
+"determine the plugin source."
+msgstr ""
+"La funzione è stata chiamata troppo presto (prima il plugins_loaded azione) "
+"per determinare il plugin di origine."
+
+#. %s: the constant for the ICU version
+#: src/Admin/SiteHealth.php:895
+#, php-format
+msgid "The ICU version is unknown, as the constant %s is not defined"
+msgstr ""
+"L'unità di terapia intensiva versione è sconosciuto, come la costante di %s "
+"non è definito"
+
+#: includes/templates/amp-paired-browsing.php:45
+msgid "The navigated URL is not available for paired browsing."
+msgstr "\"Navigato\" URL non è disponibile per le coppie di navigazione."
+
+#: src/Admin/SiteHealth.php:965
+msgid "The operation failed, please reload the page and try again."
+msgstr ""
+"L'operazione non è riuscita, si prega di ricaricare la pagina e riprovare."
+
+#. %1$s: option name, %2$s: list of allowed options
+#: src/Cli/OptionCommand.php:183
+#, php-format
+msgid ""
+"The option \"%1$s\" is not among the following options that can currently be "
+"managed via CLI: %2$s"
+msgstr ""
+"L'opzione \"%1$s\" non è tra le seguenti opzioni che attualmente possono "
+"essere gestiti tramite CLI: %2$s"
+
+#: src/Admin/ReaderThemes.php:471
+msgid ""
+"The original templates included in the plugin with limited customization "
+"options."
+msgstr ""
+"I modelli originali incluso nel plugin con limitate opzioni di "
+"personalizzazione."
+
+#: includes/admin/class-amp-post-meta-box.php:440
+msgid "The post data could not be successfully retrieved."
+msgstr "Il post dati potrebbero non essere recuperati."
+
+#: src/Admin/SiteHealth.php:1320
+msgid ""
+"The publisher logo used in Schema.org metadata. The site icon is used as the "
+"publisher logo when it is specified."
+msgstr ""
+"L'editore logo utilizzato in Schema.org metadati. L'icona del sito è "
+"utilizzato come editore logo quando è specificato."
+
+#: src/Admin/ReaderThemes.php:245
+msgid ""
+"The request for reader themes from WordPress.org resulted in an invalid "
+"response. Check your Site Health to confirm that your site can communicate "
+"with WordPress.org. Otherwise, please try again later or contact your host."
+msgstr ""
+"La richiesta per il lettore di temi WordPress.org ha provocato una risposta "
+"non valida. Controllare il vostro Sito Salute per confermare che il tuo sito "
+"sia in grado di comunicare con WordPress.org. In caso contrario, si prega di "
+"riprovare più tardi o contattare il tuo host."
+
+#: includes/class-amp-theme-support.php:1906
+msgid "The requested URL did not result in an AMP page being rendered."
+msgstr ""
+"La URL richiesta non ha risultato in un AMPLIFICATORE, la pagina viene "
+"eseguito il rendering."
+
+#: includes/validation/class-amp-validation-manager.php:551
+msgid "The requested URL is not an AMP page."
+msgstr "L'URL richiesto non è un AMPLI pagina."
+
+#: includes/validation/class-amp-validation-manager.php:548
+msgid ""
+"The requested URL is not an AMP page. AMP may have been disabled for the URL."
+" If so, you can forget the Validated URL."
+msgstr ""
+"L'URL richiesto non è un AMPLI pagina. AMP potrebbe essere stato "
+"disabilitato per l'URL. Se è così, si può dimenticare il Convalidato URL."
+
+#. %1$s: HTTP status text, %2$s: HTTP status code
+#: includes/sanitizers/class-amp-form-sanitizer.php:351
+#, php-format
+msgid "The server responded with %1$s (code %2$s)."
+msgstr "Il server ha risposto con %1$s (codice di %2$s)."
+
+#: src/Admin/UserRESTEndpointExtension.php:59
+msgid ""
+"The template mode for which the Review panel on the Settings screen was "
+"dismissed by a user."
+msgstr ""
+"Il modello di modalità per cui la Revisione del pannello nella schermata "
+"delle Impostazioni è stato respinto da un utente."
+
+#: src/Validation/URLValidationRESTController.php:329
+msgid "The URL for AMP support."
+msgstr "La URL per AMP supporto."
+
+#: src/Validation/URLValidationRESTController.php:324
+msgid "The URL where validation errors can be reviewed."
+msgstr "La URL dove gli errori di convalida può essere oggetto di revisione."
+
+#. %s: the ICU version
+#: src/Admin/SiteHealth.php:899
+#, php-format
+msgid "The version of ICU (v%s) is out of date"
+msgstr "La versione di terapia intensiva (v%s) non è aggiornato"
+
+#. %s: the ICU version
+#: src/Admin/SiteHealth.php:903
+#, php-format
+msgid "The version of ICU (v%s) looks good"
+msgstr "La versione di terapia intensiva (v%s) sembra buono"
+
+#. %s: the minimum recommended ICU version
+#: src/Admin/SiteHealth.php:878
+#, php-format
+msgid ""
+"The version of ICU can affect how the intl extension runs. This extension is "
+"used to derive AMP Cache URLs for internationalized domain names (IDNs). The "
+"minimum recommended version of ICU is v%s."
+msgstr ""
+"La versione di ICU può influenzare come l'estensione intl corre. Questa "
+"estensione viene utilizzata per derivare AMP Cache Url per i nomi di dominio "
+"internazionalizzati (Idn). La versione minima consigliata di ICU è v%s."
+
+#: src/Admin/SiteHealth.php:983
+msgid ""
+"The Xdebug extension can cause some of the AMP plugin&#8217;s processes to "
+"time out depending on your system resources and configuration. It should not "
+"be enabled on a live site (production environment)."
+msgstr ""
+"L'estensione Xdebug può causare il timeout di alcuni processi del plug-in "
+"AMP a seconda delle risorse e della configurazione del sistema. Non dovrebbe "
+"essere abilitato su un sito live (ambiente di produzione)."
+
+#: includes/admin/class-amp-template-customizer.php:555
+msgctxt "theme"
+msgid "Import"
+msgstr "Importazione"
+
+#. %s is a link to the AMP settings screen
+#: includes/admin/class-amp-post-meta-box.php:425
+#, php-format
+msgid "There are no <a href=\"%s\" target=\"_blank\">supported templates</a>."
+msgstr "Non ci sono <a href=\"%s\" target=\"_blank\">modelli supportati</a>."
+
+#. %s is count of functions
+#: src/Admin/SiteHealth.php:816
+#, php-format
+msgid "There is %s undefined cURL multi function"
+msgid_plural "There are %s undefined cURL multi functions"
+msgstr[0] "Non c'è %s non definita cURL multi funzione"
+msgstr[1] "Ci sono %s non definita cURL multi funzioni"
+
+#: includes/amp-helper-functions.php:738
+msgid "There is no amphtml version available for this URL."
+msgstr "Non c'è amphtml versione disponibile per questo URL."
+
+#. Placeholder is number of caching headers
+#: src/Admin/SiteHealth.php:453
+msgid "There was %d client caching response header detected:"
+msgid_plural "There were %d client caching response headers detected:"
+msgstr[0] "C'è %d cache del client intestazione di risposta rilevati:"
+msgstr[1] "Ci sono %d cache del client intestazioni di risposta rilevati:"
+
+#. placeholder is link to AMP settings screen
+#: src/ReaderThemeLoader.php:186
+#, php-format
+msgid "This has been <a href=\"%s\">selected</a> as the AMP Reader theme."
+msgstr "Questo è stato <a href=\"%s\">selezionato</a> come tema AMP Reader."
+
+#: src/MobileRedirection.php:645
+msgid ""
+"This link is not applicable in this context. It remains here for preview "
+"purposes only."
+msgstr ""
+"Questo link non è applicabile in questo contesto. Resta qui per scopi di "
+"anteprima solo."
+
+#: src/Admin/SiteHealth.php:1153
+msgid "This option does not apply to Reader mode."
+msgstr "Questa opzione non si applica alle modalità di Lettore."
+
+#. %s is a link to the AMP settings screen
+#: includes/admin/class-amp-post-meta-box.php:432
+#, php-format
+msgid "This post type is not <a href=\"%s\" target=\"_blank\">enabled</a>."
+msgstr ""
+"Questo tipo di post non è <a href=\"%s\" target=\"_blank\">abilitato</a>."
+
+#: src/DevTools/UserAccess.php:183
+msgid ""
+"This presumes you have some experience coding with HTML, CSS, JS, and PHP."
+msgstr ""
+"Questo presuppone che si abbia una qualche esperienza di programmazione con "
+"HTML, CSS, JS e PHP."
+
+#: src/Admin/SiteHealth.php:1062
+msgid "Threshold for monitoring stylesheet caching"
+msgstr ""
+"Soglia per il monitoraggio foglio di stile per la memorizzazione nella cache"
+
+#. %s is the URL to the settings screen
+#: src/PairedRouting.php:765
+#, php-format
+msgid ""
+"To customize the structure of the paired AMP URLs (given the site is not "
+"using the Standard template mode), go to the <a href=\"%s\">Paired URL "
+"Structure</a> section on the AMP settings screen."
+msgstr ""
+"Per personalizzare la struttura degli URL AMP accoppiati (dato che il sito "
+"non utilizza la modalità modello standard), vai alla sezione <a href=\"%s\">"
+"Struttura URL accoppiati</a> nella schermata delle impostazioni AMP."
+
+#: includes/validation/class-amp-validation-manager.php:2334
+msgid "Too many redirects."
+msgstr "Troppi reindirizzamenti."
+
+#: src/Admin/SiteHealth.php:1057
+msgid "Transient caching for stylesheets disabled"
+msgstr "Transitori di caching per i fogli di stile disabili"
+
+#: src/Admin/SiteHealth.php:930
+msgid "Transient caching of parsed stylesheets is disabled"
+msgstr ""
+"Transitori di memorizzazione nella cache di analizzato i fogli di stile è "
+"disabilitato"
+
+#: src/Admin/SiteHealth.php:934
+msgid "Transient caching of parsed stylesheets is enabled"
+msgstr ""
+"Transitori di memorizzazione nella cache di analizzato i fogli di stile è "
+"abilitato"
+
+#: src/Admin/SiteHealth.php:926
+msgid ""
+"Transient caching of parsed stylesheets is not used due to external object "
+"cache"
+msgstr ""
+"Transitori di memorizzazione nella cache di analizzato i fogli di stile non "
+"è utilizzato a causa di oggetto esterno cache"
+
+#: src/Admin/SiteHealth.php:207
+msgid "Transient caching of stylesheets"
+msgstr "Transitori di memorizzazione nella cache di fogli di stile"
+
+#: src/Cli/OptionCommand.php:346
+msgid ""
+"Try using --user=<id|login|email> to set the user context or set it in wp-"
+"cli.yml."
+msgstr ""
+"Prova a utilizzare --user=<id|login|email> per impostare il contesto utente "
+"o impostarlo in wp-cli.yml."
+
+#: src/Validation/ScannableURLsRestController.php:241
+msgid "Type"
+msgstr "Tipo"
+
+#. 1 is error message, 2 is error code
+#: src/Admin/SiteHealth.php:399
+#, php-format
+msgid ""
+"Unable to detect page caching due to possible loopback request problem. "
+"Please verify that the loopback request test is passing. Error: %1$s (Code: "
+"%2$s)"
+msgstr ""
+"In grado di rilevare il caching delle pagine a causa di una possibile "
+"richiesta di loopback problema. Si prega di verificare che la richiesta di "
+"loopback test è di passaggio. Errore: %1$s (Codice: %2$s)"
+
+#: src/Admin/SiteHealth.php:395
+msgid "Unable to detect the presence of page caching"
+msgstr ""
+"In grado di rilevare la presenza di memorizzazione nella cache di pagina"
+
+#. %s is the URL being redirected to.
+#: includes/validation/class-amp-validation-manager.php:2230
+#, php-format
+msgid "Unable to validate a URL on another site. Attempted to validate: %s"
+msgstr ""
+"In grado di convalidare un URL su un altro sito. Ha tentato di convalidare: "
+"%s"
+
+#: includes/validation/class-amp-validation-manager.php:2527
+msgid ""
+"Unable to validate URL. A white screen of death was encountered which is "
+"likely due to a PHP fatal error."
+msgstr ""
+"In grado di convalidare URL. Un schermo bianco della morte, è stato rilevato "
+"che è probabilmente a causa di un PHP fatal error."
+
+#: includes/admin/class-amp-post-meta-box.php:443
+msgid "Unavailable for an unknown reason."
+msgstr "Non è disponibile per un motivo sconosciuto."
+
+#. text is describing validation issue(s)
+#: src/PluginSuppression.php:290
+#: includes/validation/class-amp-validation-manager.php:2103
+msgid "unreviewed"
+msgstr "unreviewed"
+
+#: src/Admin/SiteHealth.php:1338
+msgid "Update site icon"
+msgstr "Aggiornamento sull'icona del sito"
+
+#. %s: option name
+#: src/Cli/OptionCommand.php:199
+#, php-format
+msgid "Updated \"%s\" option."
+msgstr "Aggiornamento \"%s\" opzione."
+
+#: src/Validation/ScannableURLsRestController.php:227
+msgid "URL"
+msgstr "URL"
+
+#: includes/validation/class-amp-validation-manager.php:2564
+msgid ""
+"URL validation failed due to the AMP validation request not returning JSON "
+"data. This may be due to a PHP fatal error occurring."
+msgstr ""
+"URL convalida non riuscita a causa dell'AMP richiesta di convalida di non "
+"restituzione di dati in formato JSON. Questo può essere dovuto a un errore "
+"mortale del PHP che si verificano."
+
+#: includes/validation/class-amp-validation-manager.php:2573
+msgid ""
+"URL validation failed due to unexpected JSON in AMP validation response."
+msgstr ""
+"URL convalida non riuscita a causa di imprevisti JSON in AMP risposta di "
+"convalida."
+
+#. %s is error code
+#: includes/validation/class-amp-validation-manager.php:2582
+#, php-format
+msgid "URL validation failed. Error code: %s."
+msgstr "URL convalida non riuscita. Codice di errore: %s."
+
+#. 1: amp_add_amphtml_link(). 2: amp-helper-functions.php
+#: includes/amp-frontend-actions.php:16
+#, php-format
+msgid "Use %1$s function which is already included from %2$s"
+msgstr "Uso %1$s, funzione che è già incluso da %2$s"
+
+#: templates/meta-taxonomy.php:21 templates/meta-taxonomy.php:35
+#: back-compat/templates-v0-3/meta-taxonomy.php:8
+#: back-compat/templates-v0-3/meta-taxonomy.php:17
+msgctxt "Used between list items, there is a space after the comma."
+msgid ", "
+msgstr ", "
+
+#: includes/validation/class-amp-validation-manager.php:431
+msgid "Validate URL"
+msgstr "Convalida URL"
+
+#: src/Validation/ScannableURLsRestController.php:253
+msgid "Validated URL post if previously scanned."
+msgstr "Convalidato URL del post, se acquisita in precedenza."
+
+#: src/Validation/URLValidationRESTController.php:276
+msgid "Validation errors for the post."
+msgstr "Errori di convalida per il post."
+
+#: src/Validation/ScannableURLsRestController.php:268
+msgid "Validation errors for validated URL if previously scanned."
+msgstr "Errori di convalida per validare URL se acquisita in precedenza."
+
+#: includes/amp-helper-functions.php:1997
+#: includes/validation/class-amp-validation-manager.php:442
+#: includes/validation/class-amp-validation-manager.php:464
+msgid "View AMP version"
+msgstr "Vista AMP versione"
+
+#: includes/templates/class-amp-post-template.php:343
+msgid "View Comments"
+msgstr "Visualizzare I Commenti"
+
+#: includes/amp-helper-functions.php:1996
+#: includes/validation/class-amp-validation-manager.php:464
+msgid "View non-AMP version"
+msgstr "Vista la non-AMP versione"
+
+#: includes/embeds/class-amp-instagram-embed-handler.php:203
+msgid "View on Instagram"
+msgstr "Vista su Instagram"
+
+#: includes/embeds/class-amp-crowdsignal-embed-handler.php:61
+msgid "View Poll"
+msgstr "View Poll"
+
+#: includes/embeds/class-amp-crowdsignal-embed-handler.php:59
+msgid "View Survey"
+msgstr "Vista Indagine"
+
+#: includes/validation/class-amp-validation-manager.php:462
+msgid "View with AMP disabled"
+msgstr "Vista con AMP disabili"
+
+#: src/PluginSuppression.php:517
+msgid "Visit AMP Settings"
+msgstr "Visita le Impostazioni AMP"
+
+#: src/Admin/AmpPlugins.php:325
+msgid "Visit site"
+msgstr "Visita il sito"
+
+#: src/Admin/PluginActivationNotice.php:78
+msgid "Welcome to AMP for WordPress"
+msgstr "Benvenuti AMP per WordPress"
+
+#: src/DevTools/UserAccess.php:142
+msgid "Whether the user has enabled dev tools."
+msgstr "Se l'utente ha abilitato dev tools."
+
+#: src/Validation/ScannableURLsRestController.php:274
+msgid "Whether the Validated URL post is stale."
+msgstr "Se Convalidato URL del post non è aggiornato."
+
+#. 1: URL to AMP project, 2: URL to admin settings screen
+#: includes/admin/class-amp-template-customizer.php:296
+#, php-format
+msgid ""
+"While <a href=\"%1$s\" target=\"_blank\">AMP</a> works well on both desktop "
+"and mobile pages, your site is <a href=\"%2$s\" target=\"_blank\">currently "
+"configured</a> in Reader mode to serve AMP pages to mobile visitors. These "
+"settings customize the experience for these users."
+msgstr ""
+"Sebbene <a href=\"%1$s\" target=\"_blank\">AMP</a> funzioni bene sia sulle "
+"pagine desktop che su quelle mobili, il tuo sito è <a href=\"%2$s\" "
+"target=\"_blank\"> attualmente configurato</a> in modalità Lettore per "
+"offrire pagine AMP ai visitatori mobili. Queste impostazioni personalizzano "
+"l'esperienza per questi utenti."
+
+#: src/DevTools/BlockSources.php:127
+msgid "WordPress core"
+msgstr "WordPress"
+
+#. placeholder is the current hook
+#: includes/amp-helper-functions.php:422
+msgid "WordPress is not currently doing any hook."
+msgstr "WordPress è attualmente non facendo alcun aggancio."
+
+#: src/Admin/SiteHealth.php:212
+msgid "Xdebug extension"
+msgstr "Estensione Xdebug"
+
+#. %1$s is the current directory name, and %2$s is the required directory name
+#: amp.php:226
+#, php-format
+msgid ""
+"You appear to have installed the AMP plugin incorrectly. It is currently "
+"installed in the <code>%1$s</code> directory, but it needs to be placed in a "
+"directory named <code>%2$s</code>. Please rename the directory. This is "
+"important for WordPress plugin auto-updates."
+msgstr ""
+"Sembra che tu abbia installato il plug-in AMP in modo errato. Attualmente è "
+"installato nella directory <code>%1$s</code>, ma deve essere posizionato in "
+"una directory denominata <code>%2$s</code>. Rinominare la directory. Questo "
+"è importante per gli aggiornamenti automatici dei plugin WordPress."
+
+#. placeholder is URL to non-AMP Customizer.
+#: includes/admin/class-amp-template-customizer.php:374
+#, php-format
+msgid ""
+"You are customizing the AMP version of your site. <a href=\"%s\">Customize "
+"non-AMP version</a>."
+msgstr ""
+"Stai personalizzando la versione AMP del tuo sito. <a href=\"%s\">"
+"Personalizza la versione non AMP</a>."
+
+#: includes/admin/class-amp-template-customizer.php:561
+msgid ""
+"You can import some settings from the primary Active theme into the "
+"corresponding Reader theme settings."
+msgstr ""
+"È possibile importare alcune impostazioni dal primario tema Attivo "
+"nell'apposito Lettore impostazioni del tema."
+
+#: includes/admin/class-amp-admin-pointers.php:68
+msgid ""
+"You can now reuse your theme's templates and styles in AMP responses, in "
+"both &#8220;Transitional&#8221; and &#8220;Standard&#8221; modes."
+msgstr ""
+"Ora puoi riutilizzare i modelli e gli stili del tuo tema nelle risposte AMP, "
+"sia in modalità &#8220;Transitoria&#8221; e &#8220;Standard&#8221; modalità."
+
+#: src/LoadingError.php:61
+msgid "You must have JavaScript enabled to use this page."
+msgstr "È necessario abilitare JavaScript per utilizzare questa pagina."
+
+#. %1$s is the value of the slug, %2$s is the constant name, %3$s is the filter name
+#: src/Admin/SiteHealth.php:758
+#, php-format
+msgid ""
+"Your AMP slug (%1$s) is defined late, most likely in the theme via the %2$s "
+"filter or %3$s constant. Make sure this is being defined in a plugin at the "
+"top level so it happens before %4$s. While a late-defined AMP slug will "
+"still work, it requires extra work to make the slug available earlier in "
+"WordPress execution by storing it in an option."
+msgstr ""
+"Il tuo AMPLIFICATORE slug (%1$s) è definito in ritardo, molto probabilmente "
+"il tema attraverso l' %2$s filtro o di %3$s, di costante. Assicurarsi che "
+"questo è in fase di definizione in un plugin ad alto livello, in modo che "
+"accade prima dell' %4$s. Mentre un ritardo definito AMP slug continuerà a "
+"funzionare, richiede lavoro extra per rendere la lumaca disponibili in "
+"precedenza in WordPress esecuzione, mediante archiviazione in un'opzione."
+
+#. %1$s is the value of the slug
+#: src/Admin/SiteHealth.php:767
+#, php-format
+msgid "Your AMP slug (%s) is defined early so you're good to go!"
+msgstr ""
+"Il tuo AMPLIFICATORE slug (%s) è definito in anticipo così sei a posto!"
+
+#: includes/class-amp-http.php:492
+msgid "Your comment has been posted."
+msgstr "Il tuo commento è stato inviato."
+
+#: includes/class-amp-http.php:494
+msgid "Your comment is awaiting moderation."
+msgstr "Il tuo commento è in attesa di moderazione."
+
+#: src/Admin/SiteHealth.php:997
+msgid "Your server currently does not have the Xdebug PHP extension loaded"
+msgstr "Il server attualmente non hanno l'estensione PHP Xdebug caricato"
+
+#: src/Admin/SiteHealth.php:986
+msgid "Your server currently has the Xdebug PHP extension loaded"
+msgstr "Il server attualmente è l'estensione PHP Xdebug caricato"
+
+#: includes/deprecated.php:279
+msgid ""
+"Your server currently has the Xdebug PHP extension loaded. This can cause "
+"some of the AMP plugin's processes to timeout depending on your system "
+"resources and configuration. Please deactivate Xdebug for the best "
+"experience."
+msgstr ""
+"Il server attualmente è l'estensione PHP Xdebug caricato. Questo può causare "
+"alcuni dei AMP plugin processi di timeout a seconda delle risorse di sistema "
+"e di configurazione. Si prega di disattivare Xdebug per la migliore "
+"esperienza."
+
+#. %s: "Why should I use HTTPS" support URL
+#: includes/options/class-amp-options-manager.php:473
+#, php-format
+msgid ""
+"Your site is not being fully served over a secure connection (using HTTPS)."
+"<br>As some AMP functionality requires a secure connection, you might "
+"experience degraded performance or broken components.<br><a href=\"%s\">More "
+"details</a>"
+msgstr ""
+"Il tuo sito non viene servito completamente tramite una connessione sicura "
+"(utilizzando HTTPS).<br>Poiché alcune funzionalità AMP richiedono una "
+"connessione sicura, potresti riscontrare prestazioni ridotte o componenti "
+"danneggiati.<br><a href=\"%s\">Altro dettagli</a>"
+
+#: includes/sanitizers/class-amp-form-sanitizer.php:349
+msgid "Your submission failed."
+msgstr "La tua presentazione non è riuscito."
+
+#: includes/templates/amp-enabled-classic-editor-toggle.php:32
+msgid ""
+"Your version of WordPress is too old to manage whether AMP is enabled. "
+"Please upgrade."
+msgstr ""
+"La versione di WordPress è troppo vecchio per gestire se l'AMPLI è abilitato."
+" Si prega di aggiornare."

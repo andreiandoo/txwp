@@ -1,0 +1,370 @@
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Project-Id-Version: Analytify for Easy Digital Downloads\n"
+"POT-Creation-Date: 2017-02-13 11:37+0500\n"
+"PO-Revision-Date: 2023-11-29 12:16+0000\n"
+"Last-Translator: \n"
+"Language-Team: Italiano\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-WPHeader: wp-analytify-edd.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: it_IT\n"
+"X-Loco-Version: 2.6.6; wp-6.1.1"
+
+#: includes/edd-dashboard.php:35
+msgid "EDD Dashboard"
+msgstr "EDD Dashboard"
+
+#: includes/edd-dashboard.php:62
+msgid "Complete Statistics of the Site"
+msgstr "Statistiche Complete del Sito"
+
+#: includes/edd-dashboard.php:160
+msgid "You must be logged in to see the Analytics Dashboard."
+msgstr "Devi essere registrato per visualizzare il Dashboard."
+
+#: includes/edd-dashboard.php:165
+msgid "You don't have access to EDD Dashboard."
+msgstr "Non hai accesso a EDD Cruscotto."
+
+#: lib/EDD_SL_Plugin_Updater.php:183
+#, php-format
+msgid ""
+"There is a new version of %1$s available. <a target=\"_blank\" "
+"class=\"thickbox\" href=\"%2$s\">View version %3$s details</a>."
+msgstr ""
+"È disponibile una nuova versione di %1$s. <a target=\"_blank\" "
+"class=\"thickbox\" href=\"%2$s\">Visualizza i dettagli della versione "
+"%3$s</a>."
+
+#: lib/EDD_SL_Plugin_Updater.php:190
+#, php-format
+msgid ""
+"There is a new version of %1$s available. <a target=\"_blank\" "
+"class=\"thickbox\" href=\"%2$s\">View version %3$s details</a> or <a "
+"href=\"%4$s\">update now</a>."
+msgstr ""
+"È disponibile una nuova versione di %1$s. <a target=\"_blank\" "
+"class=\"thickbox\" href=\"%2$s\">Visualizza i dettagli della versione "
+"%3$s</a> o <a href=\"%4$s\">aggiorna ora</a> ."
+
+#: lib/EDD_SL_Plugin_Updater.php:328
+msgid "You do not have permission to install plugin updates"
+msgstr ""
+"Non si dispone dell'autorizzazione per installare il plugin aggiornamenti"
+
+#: lib/EDD_SL_Plugin_Updater.php:328
+msgid "Error"
+msgstr "Errore"
+
+#: views/default/categories-performance.php:12
+msgid "Product Categories Analysis"
+msgstr "Categorie Di Prodotto Di Analisi"
+
+#: views/default/categories-performance.php:23
+#: views/default/products-performance.php:30
+msgid "Name"
+msgstr "Nome"
+
+#: views/default/categories-performance.php:26
+#: views/default/lists-performance.php:51
+#: views/default/products-performance.php:33
+msgid "Product Revenue"
+msgstr "I Ricavi Di Prodotto"
+
+#: views/default/categories-performance.php:29
+#: views/default/lists-performance.php:48
+#: views/default/products-performance.php:36
+msgid "Unique Purchases"
+msgstr "Unico Acquisti"
+
+#: views/default/categories-performance.php:32
+#: views/default/products-performance.php:39
+msgid "Quantity"
+msgstr "Quantità"
+
+#: views/default/categories-performance.php:35
+#: views/default/products-performance.php:42
+msgid "Cart-to-Detail Rate"
+msgstr "Carrello-al-Dettaglio Tasso di"
+
+#: views/default/categories-performance.php:38
+#: views/default/products-performance.php:45
+msgid "Buy-to-Detail Rate"
+msgstr "Buy-al-Dettaglio Tasso di"
+
+#: views/default/categories-performance.php:96
+#, php-format
+msgid ""
+"Did you know the famous Product Category in your store is %1$s %2$s %3$s"
+msgstr ""
+"Lo sapevate che la famosa Categoria di Prodotto nel tuo negozio di %1$s %2$s,"
+" %3$s, di"
+
+#: views/default/country-performance.php:7
+msgid "Top Countries by Sales"
+msgstr "Classifica dei Paesi con Vendite"
+
+#: views/default/country-performance.php:121
+msgid "Top Countries"
+msgstr "I Paesi Top"
+
+#: views/default/country-performance.php:122
+msgid "No. of Sales"
+msgstr "No. di Vendita"
+
+#: views/default/country-performance.php:123 views/default/coupons.php:33
+msgid "Revenue"
+msgstr "Entrate"
+
+#: views/default/coupons.php:19
+msgid "Coupons Analysis"
+msgstr "Coupon Analisi"
+
+#: views/default/coupons.php:30
+msgid "Coupon Code"
+msgstr "Codice Coupon"
+
+#: views/default/coupons.php:36 views/default/shopping-analysis.php:21
+msgid "Transactions"
+msgstr "Transazioni"
+
+#: views/default/coupons.php:39 views/default/shopping-analysis.php:31
+msgid "Average Order Value"
+msgstr "Il Valore Medio Dell'Ordine"
+
+#: views/default/coupons.php:86
+#, php-format
+msgid "Did you know the famous Coupon in your store is %1$s %2$s %3$s"
+msgstr ""
+"Lo sapevate che il famoso Coupon nel tuo negozio di %1$s %2$s, %3$s, di"
+
+#: views/default/coupons.php:90
+msgid "List of all the coupons used at store."
+msgstr "Elenco di tutti i tagliandi usato in negozio."
+
+#: views/default/lists-performance.php:19
+msgid "Product lists Analysis"
+msgstr "Elenco prodotti Analisi"
+
+#: views/default/lists-performance.php:30
+msgid "List Name"
+msgstr "Nome Della Lista"
+
+#: views/default/lists-performance.php:33
+msgid "Product List Views"
+msgstr "Elenco Prodotti La Vista"
+
+#: views/default/lists-performance.php:36
+msgid "Product List Clicks"
+msgstr "Elenco Prodotti Click"
+
+#: views/default/lists-performance.php:39
+msgid "Product List CTR"
+msgstr "Elenco prodotti CTR"
+
+#: views/default/lists-performance.php:42
+msgid "Product Adds to Cart"
+msgstr "Prodotto Aggiunge al Carrello"
+
+#: views/default/lists-performance.php:45
+#: views/default/shopping-analysis.php:46
+msgid "Product Checkouts"
+msgstr "Prodotto Estrazioni"
+
+#: views/default/lists-performance.php:113
+#, php-format
+msgid ""
+"Did you know the big Revenue generated from Product List in your store is "
+"%1$s %2$s %3$s"
+msgstr ""
+"Lo sapevate che il grosso del Fatturato generato dall'Elenco Prodotti nel "
+"tuo negozio di %1$s %2$s, %3$s, di"
+
+#: views/default/products-performance.php:19
+msgid "Products Performance"
+msgstr "Prestazioni Dei Prodotti"
+
+#: views/default/products-performance.php:104
+#, php-format
+msgid ""
+"Did you know the most selling product (quantity wise) in your store is %1$s "
+"%2$s %3$s"
+msgstr ""
+"Lo sapevate che la maggior parte di vendita del prodotto (quantità saggio) "
+"nel tuo negozio di %1$s %2$s, %3$s, di"
+
+#: views/default/shopping-analysis.php:16
+msgid "General Analytics of your Digital Downloads"
+msgstr "Generale Analytics di Digital Download"
+
+#: views/default/shopping-analysis.php:23
+msgid "Transactions is the total number of completed purchases on your site"
+msgstr ""
+"Le transazioni è il numero totale di completato gli acquisti sul tuo sito"
+
+#: views/default/shopping-analysis.php:26
+msgid "Transaction Revenues"
+msgstr "Ricavi Di Transazione"
+
+#: views/default/shopping-analysis.php:28
+msgid ""
+"The total sale revenue provided in the transaction including or excluding "
+"shipping and tax."
+msgstr ""
+"La vendita totale delle entrate delle operazioni incluse o escluse spese di "
+"spedizione e tasse."
+
+#: views/default/shopping-analysis.php:33
+msgid "Average Value of transactions."
+msgstr "Valore medio delle transazioni."
+
+#: views/default/shopping-analysis.php:36
+msgid "Product Adds To Cart"
+msgstr "Prodotto Aggiunge Al Carrello"
+
+#: views/default/shopping-analysis.php:38
+msgid "The total number of items Added in cart whether it is purchased or not."
+msgstr ""
+"Il numero totale di elementi Aggiunti nel carrello se è stata acquistata o "
+"non."
+
+#: views/default/shopping-analysis.php:41
+msgid "Product Removes From Cart"
+msgstr "Prodotto Rimuove Dal Carrello"
+
+#: views/default/shopping-analysis.php:43
+msgid ""
+"The total number of items Removed from cart whether it is purchased or not."
+msgstr ""
+"Il numero totale di elementi Rimossi dal carrello se è stata acquistata o "
+"non."
+
+#: views/default/shopping-analysis.php:48
+msgid "The total number of checkouts."
+msgstr "Il numero totale di estrazioni."
+
+#: views/default/shopping-analysis.php:51
+msgid "Refund Amount"
+msgstr "Importo Del Rimborso"
+
+#: views/default/shopping-analysis.php:53
+msgid ""
+"This is the total Refund amount. Minus it from Total Revenue to get the Net "
+"Revenue."
+msgstr ""
+"Questa è la Restituzione totale dell'importo. Meno che dal Totale delle "
+"Entrate per ottenere il Netto Ricavo."
+
+#: views/default/shopping-analysis.php:56
+msgid "Total Refunds"
+msgstr "Totale Rimborsi"
+
+#: views/default/shopping-analysis.php:58
+msgid "The total number of refunds."
+msgstr "Il numero totale dei rimborsi."
+
+#: views/default/shopping-analysis.php:61
+msgid "Product Detail Views"
+msgstr "Dettagli Del Prodotto Vista"
+
+#: views/default/shopping-analysis.php:63
+msgid "Number of times users viewed the product detail page."
+msgstr ""
+"Numero di volte che gli utenti hanno visualizzato la pagina di dettaglio del "
+"prodotto."
+
+#: views/default/shopping-analysis.php:69
+#, php-format
+msgid "Did you know that Ecommerce Conversion Rate on your site is %1$s"
+msgstr "Lo sapevate che-Commerce Tasso di Conversione del tuo sito è %1$s"
+
+#: wp-analytify-edd-class.php:335
+msgid "Analytify for Easy Digital Downloads (License Key):"
+msgstr "Analytify per Easy Digital Downloads (Chiave di Licenza):"
+
+#: wp-analytify-edd-class.php:351
+msgid "Activate License"
+msgstr "Attivare La Licenza"
+
+#: wp-analytify-edd-class.php:395
+msgid "Remove From Cart"
+msgstr "Rimuovi Dal Carrello"
+
+#: wp-analytify-edd-class.php:513
+msgid "Add To Cart"
+msgstr "Aggiungi Al Carrello"
+
+#: wp-analytify-edd-class.php:828
+msgid "Search results"
+msgstr "Risultati della ricerca"
+
+#: wp-analytify-edd-class.php:841
+msgid "Track everything in EDD with Analytify."
+msgstr "Tenere traccia di tutto, in EDD, con Analytify."
+
+#: wp-analytify-edd-class.php:841
+msgid "EDD"
+msgstr "EDD"
+
+#: wp-analytify-edd.php:59
+msgid "oops! Please Install Analytify Pro."
+msgstr "oops! Si Prega Di Installare Analytify Pro."
+
+#: wp-analytify-edd.php:66
+msgid "oops! Please active Analytify Pro."
+msgstr "oops! Si prega di active Analytify Pro."
+
+#: wp-analytify-edd.php:73
+msgid ""
+"oops! Please Install Easy Digital Downloads to enable tracking by Analytify."
+msgstr ""
+"oops! Si prega di Installare Easy Digital Downloads per consentire il "
+"monitoraggio da Analytify."
+
+#: wp-analytify-edd.php:80
+msgid ""
+"Analytify for Easy Digital Downloads works with Easy Digital Downloads "
+"plugin, Please activate Easy Digital Downloads"
+msgstr ""
+"Analytify per Easy Digital Downloads funziona con Easy Digital Download "
+"plugin, si Prega di attivare Easy Digital Downloads"
+
+#. Plugin Name of the plugin/theme
+msgid "Analytify for Easy Digital Downloads"
+msgstr "Analytify per Easy Digital Downloads"
+
+#. Plugin URI of the plugin/theme
+msgid "https://analytify.io/enhanced-ecommerce-google-analytics-for-edd/"
+msgstr "https://analytify.io/enhanced-ecommerce-google-analytics-for-edd/"
+
+#. Description of the plugin/theme
+msgid ""
+"This Add-on will track the e-commerce behaviour of users, digital Sales, "
+"Transactions and Revenues in Google Analytics and Displays Stats in a unique "
+"and intiutive way which is very understandable even for non-technical "
+"WordPress users."
+msgstr ""
+"Questo Add-on track e-commerce comportamento degli utenti, le Vendite "
+"digitali, le Transazioni e i Ricavi di Google Analytics e di visualizzare le "
+"Statistiche in un unico e intiutive modo molto comprensibile anche per i non "
+"tecnici, gli utenti di WordPress."
+
+#. Author of the plugin/theme
+msgid "Adnan"
+msgstr "Adnan"
+
+#. Author URI of the plugin/theme
+msgid "http://adnan.pk/"
+msgstr "http://adnan.pk/"

@@ -1,0 +1,122 @@
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Project-Id-Version: Analytify for Campaigns\n"
+"POT-Creation-Date: 2019-01-01 11:01+0500\n"
+"PO-Revision-Date: 2023-11-29 12:19+0000\n"
+"Last-Translator: \n"
+"Language-Team: Italiano\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-WPHeader: wp-analytify-campaigns.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: it_IT\n"
+"X-Loco-Version: 2.6.6; wp-6.1.1"
+
+#: class-campaings.php:42 class-campaings.php:62 class-campaings.php:293
+msgid "Campaigns"
+msgstr "Campagne"
+
+#: class-campaings.php:142
+msgid "Campaigns (License Key):"
+msgstr "Campagne (La Chiave Di Licenza):"
+
+#: class-campaings.php:158
+msgid "Activate License"
+msgstr "Attivare La Licenza"
+
+#: inc/content-campaigns.php:41
+msgid "You don't have access to Analytify Campaing Dashboard."
+msgstr "Non hai accesso a Analytify Campagna Cruscotto."
+
+#: inc/content-campaigns.php:80
+msgid "Campaigns Statistics"
+msgstr "Campagne Di Statistiche"
+
+#: inc/content-campaigns.php:89
+#, php-format
+msgid "You are running %1$s Campaigns in total."
+msgstr "Si eseguono %1$s, di Campagne in totale."
+
+#: inc/content-campaigns.php:177
+msgid "You must be authenticate to see the Analytics Campaigns Dashboard."
+msgstr ""
+"È necessario autenticarsi per vedere le Campagne Analitiche di Dashboard."
+
+#: inc/page-campaigns.php:15
+msgid "Campaigns Dashboard"
+msgstr "Campagne Di Dashboard"
+
+#: inc/page-campaigns.php:36
+msgid "Get PRO Version!"
+msgstr "Ottenere la Versione PRO!"
+
+#: inc/page-campaigns.php:37
+msgid "Impressed ?"
+msgstr "Impressionato ?"
+
+#: inc/page-campaigns.php:37
+msgid "This feature is limited to PRO users only."
+msgstr "Questa funzione è limitata ai soli utenti PRO."
+
+#: inc/page-campaigns.php:37
+msgid "Click here to see the details"
+msgstr "Clicca qui per vedere i dettagli"
+
+#: views/campaign-stats.php:43
+msgid "New Users"
+msgstr "I Nuovi Utenti"
+
+#: views/campaign-stats.php:71
+msgid "Pages / Session"
+msgstr "Pagine / Sessione"
+
+#: views/campaign-stats.php:73
+msgid "Avg. Session duration"
+msgstr "Avg. La durata di una sessione"
+
+#: views/campaign-stats.php:84
+msgid "No Campaigns."
+msgstr "No Campagne."
+
+#: wp-analytify-campaigns.php:43
+msgid "oops! Please Install Analytify Pro."
+msgstr "oops! Si Prega Di Installare Analytify Pro."
+
+#: wp-analytify-campaigns.php:50
+msgid "oops! Please active Analytify Pro."
+msgstr "oops! Si prega di active Analytify Pro."
+
+#. Plugin Name of the plugin/theme
+msgid "Analytify for Campaigns"
+msgstr "Analytify per le Campagne"
+
+#. Plugin URI of the plugin/theme
+msgid "http://analytify.io/"
+msgstr "http://analytify.io/"
+
+#. Description of the plugin/theme
+msgid ""
+"Everyone runs campaigns through social media or create backlinks. This add-"
+"on helps you to show your campaigns stats in a beautiful dashboard."
+msgstr ""
+"Tutti corrono attraverso campagne di social media o creare a ritroso. Questo "
+"add-on permette di mostrare le tue campagne statistiche in un bellissimo "
+"cruscotto."
+
+#. Author of the plugin/theme
+msgid "Adnan"
+msgstr "Adnan"
+
+#. Author URI of the plugin/theme
+msgid "http://adnan.pk/"
+msgstr "http://adnan.pk/"

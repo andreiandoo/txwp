@@ -1,0 +1,391 @@
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Project-Id-Version: Analytify - WooCommerce add-on\n"
+"POT-Creation-Date: 2019-04-15 12:46+0500\n"
+"PO-Revision-Date: 2023-11-29 12:19+0000\n"
+"Last-Translator: \n"
+"Language-Team: Italiano\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: wp-analytify-woocommerce.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: it_IT\n"
+"X-Loco-Version: 2.6.6; wp-6.1.1"
+
+#: class-wp-analytify-woo.php:183 class-wp-analytify-woo.php:220
+#: views/default/measuring-roi.php:36
+msgid "Source/Medium"
+msgstr "Sorgente/Mezzo"
+
+#: class-wp-analytify-woo.php:203 class-wp-analytify-woo.php:236
+msgid "None"
+msgstr "Nessuno"
+
+#: class-wp-analytify-woo.php:690
+msgid "Track everything in WooCommerce with Analytify."
+msgstr "Tenere traccia di tutto, in WooCommerce con Analytify."
+
+#: class-wp-analytify-woo.php:690 class-wp-analytify-woo.php:2042
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: class-wp-analytify-woo.php:732
+msgid "Analytify for WooCommerce (License Key):"
+msgstr "Analytify per WooCommerce (Chiave di Licenza):"
+
+#: class-wp-analytify-woo.php:748
+msgid "Activate License"
+msgstr "Attivare La Licenza"
+
+#: class-wp-analytify-woo.php:1955
+msgid ""
+"Insert Google Analytics (GA) JavaScript code between the HEADER tags in your "
+"website. Check this option if you have installed Analytify E-Commerce add-"
+"ons for E-commerce Tracking."
+msgstr ""
+"Inserire Google Analytics (GA) codice JavaScript tra i tag di INTESTAZIONE "
+"nel tuo sito web. Selezionare questa opzione se si è installato Analytify E-"
+"Commerce add-ons per il Monitoraggio dell'E-commerce."
+
+#: class-wp-analytify-woo.php:2030
+msgid "Ecommerce Stats"
+msgstr "E-Commerce Statistiche"
+
+#: classes/email-tracking.php:148
+msgid "WooCommerce Email Tracking"
+msgstr "WooCommerce Monitoraggio Email"
+
+#: classes/email-tracking.php:149
+msgid "Track WooCommerce Email Events."
+msgstr "Traccia WooCommerce E-Mail Di Eventi."
+
+#: includes/woocommerce-dashboard.php:52
+msgid "Woocommerce Dashboard"
+msgstr "Woocommerce Dashboard"
+
+#: includes/woocommerce-dashboard.php:79
+msgid "Complete Statistics of the Site"
+msgstr "Statistiche Complete del Sito"
+
+#: includes/woocommerce-dashboard.php:189
+msgid "You must be logged in to see the Analytics Dashboard."
+msgstr "Devi essere registrato per visualizzare il Dashboard."
+
+#: includes/woocommerce-dashboard.php:194
+msgid "You don't have access to WooCommerce Dashboard."
+msgstr "Non hai accesso a WooCommerce Cruscotto."
+
+#: views/default/categories-performance.php:11
+msgid "Product Categories Analysis"
+msgstr "Categorie Di Prodotto Di Analisi"
+
+#: views/default/categories-performance.php:22
+#: views/default/products-performance.php:26
+msgid "Name"
+msgstr "Nome"
+
+#: views/default/categories-performance.php:25
+#: views/default/lists-performance.php:42
+#: views/default/products-performance.php:29
+msgid "Product Revenue"
+msgstr "I Ricavi Di Prodotto"
+
+#: views/default/categories-performance.php:28
+#: views/default/lists-performance.php:39
+#: views/default/products-performance.php:32
+#: views/default/shopping-analysis.php:44 views/email/woo-general-stats.php:109
+msgid "Unique Purchases"
+msgstr "Unico Acquisti"
+
+#: views/default/categories-performance.php:31
+#: views/default/products-performance.php:35
+msgid "Quantity"
+msgstr "Quantità"
+
+#: views/default/categories-performance.php:34
+#: views/default/products-performance.php:38
+msgid "Cart-to-Detail Rate"
+msgstr "Carrello-al-Dettaglio Tasso di"
+
+#: views/default/categories-performance.php:37
+#: views/default/products-performance.php:41
+msgid "Buy-to-Detail Rate"
+msgstr "Buy-al-Dettaglio Tasso di"
+
+#: views/default/categories-performance.php:95
+#, php-format
+msgid ""
+"Did you know the famous Product Category in your store is %1$s %2$s %3$s?"
+msgstr ""
+"Lo sapevate che la famosa Categoria di Prodotto nel tuo negozio di %1$s %2$s "
+"di %3$s?"
+
+#: views/default/country-performance.php:9
+msgid "Top Countries by Sales"
+msgstr "Classifica dei Paesi con Vendite"
+
+#: views/default/country-performance.php:11
+msgid "View All Top Countries"
+msgstr "Visualizza Tutti I Principali Paesi"
+
+#: views/default/country-performance.php:141
+msgid "Country Name"
+msgstr "Il Nome Del Paese"
+
+#: views/default/country-performance.php:142
+msgid "No. of Sales"
+msgstr "No. di Vendita"
+
+#: views/default/country-performance.php:143 views/default/coupons.php:25
+msgid "Revenue"
+msgstr "Entrate"
+
+#: views/default/coupons.php:11
+msgid "Coupons Analysis"
+msgstr "Coupon Analisi"
+
+#: views/default/coupons.php:22
+msgid "Coupon Code"
+msgstr "Codice Coupon"
+
+#: views/default/coupons.php:28 views/default/measuring-roi.php:45
+#: views/default/shopping-analysis.php:14 views/email/woo-general-stats.php:27
+msgid "Transactions"
+msgstr "Transazioni"
+
+#: views/default/coupons.php:31 views/default/shopping-analysis.php:24
+#: views/email/woo-general-stats.php:53
+msgid "Average Order Value"
+msgstr "Il Valore Medio Dell'Ordine"
+
+#: views/default/coupons.php:78
+#, php-format
+msgid "Did you know the famous Coupon in your store is %1$s %2$s %3$s?"
+msgstr "Lo sapevate che il famoso Coupon nel tuo negozio di %1$s %2$s di %3$s?"
+
+#: views/default/coupons.php:82
+msgid "List of all the coupons used at store."
+msgstr "Elenco di tutti i tagliandi usato in negozio."
+
+#: views/default/lists-performance.php:10
+msgid "Product lists Analysis"
+msgstr "Elenco prodotti Analisi"
+
+#: views/default/lists-performance.php:21
+msgid "List Name"
+msgstr "Nome Della Lista"
+
+#: views/default/lists-performance.php:24
+msgid "Product List Views"
+msgstr "Elenco Prodotti La Vista"
+
+#: views/default/lists-performance.php:27
+msgid "Product List Clicks"
+msgstr "Elenco Prodotti Click"
+
+#: views/default/lists-performance.php:30
+msgid "Product List CTR"
+msgstr "Elenco prodotti CTR"
+
+#: views/default/lists-performance.php:33
+msgid "Product Adds to Cart"
+msgstr "Prodotto Aggiunge al Carrello"
+
+#: views/default/lists-performance.php:36
+#: views/default/shopping-analysis.php:39 views/email/woo-general-stats.php:94
+msgid "Product Checkouts"
+msgstr "Prodotto Estrazioni"
+
+#: views/default/lists-performance.php:104
+#, php-format
+msgid ""
+"Did you know the big Revenue generated from Product List in your store is "
+"%1$s %2$s %3$s?"
+msgstr ""
+"Lo sapevate che il grosso del Fatturato generato dall'Elenco Prodotti nel "
+"tuo negozio di %1$s %2$s di %3$s?"
+
+#: views/default/measuring-roi.php:22
+msgid "Measuring ROI"
+msgstr "Misurare il ROI"
+
+#: views/default/measuring-roi.php:24
+msgid "View All Top ROI"
+msgstr "Visualizza Tutti i Top ROI"
+
+#: views/default/measuring-roi.php:39
+msgid "Session"
+msgstr "Sessione"
+
+#: views/default/measuring-roi.php:42
+msgid "Bounce Rate"
+msgstr "La Frequenza Di Rimbalzo"
+
+#: views/default/measuring-roi.php:48
+msgid "Transactions Revenue"
+msgstr "Le Operazioni Di Entrate"
+
+#: views/default/measuring-roi.php:103
+#, php-format
+msgid "Did you know the famous Source of Sale is %1$s %2$s %3$s?"
+msgstr "Lo sapevate che la famosa Sorgente di Vendita è di %1$s %2$s di %3$s?"
+
+#: views/default/measuring-roi.php:107
+msgid "List of all the sources of sale."
+msgstr "Elenco di tutte le fonti di vendita."
+
+#: views/default/products-performance.php:12
+msgid "Products Performance"
+msgstr "Prestazioni Dei Prodotti"
+
+#: views/default/products-performance.php:14
+msgid "View All Top Product Performance"
+msgstr "Visualizza Tutti I Top Le Prestazioni Del Prodotto"
+
+#: views/default/products-performance.php:103
+#, php-format
+msgid ""
+"Did you know the most selling product (quantity wise) in your store is %1$s "
+"%2$s %3$s?"
+msgstr ""
+"Lo sapevate che la maggior parte di vendita del prodotto (quantità saggio) "
+"nel tuo negozio di %1$s %2$s di %3$s?"
+
+#: views/default/shopping-analysis.php:9
+msgid "General Shopping Analysis of your Ecommerce Store"
+msgstr "Generale dello Shopping Analisi del tuo Negozio di Ecommerce"
+
+#: views/default/shopping-analysis.php:16
+msgid "Transactions is the total number of completed purchases on your site"
+msgstr ""
+"Le transazioni è il numero totale di completato gli acquisti sul tuo sito"
+
+#: views/default/shopping-analysis.php:19 views/email/woo-general-stats.php:40
+msgid "Transaction Revenues"
+msgstr "Ricavi Di Transazione"
+
+#: views/default/shopping-analysis.php:21
+msgid ""
+"The total sale revenue provided in the transaction including or excluding "
+"shipping and tax."
+msgstr ""
+"La vendita totale delle entrate delle operazioni incluse o escluse spese di "
+"spedizione e tasse."
+
+#: views/default/shopping-analysis.php:26
+msgid "Average Value of transactions."
+msgstr "Valore medio delle transazioni."
+
+#: views/default/shopping-analysis.php:29 views/email/woo-general-stats.php:68
+msgid "Product Adds To Cart"
+msgstr "Prodotto Aggiunge Al Carrello"
+
+#: views/default/shopping-analysis.php:31
+msgid "The total number of items Added in cart whether it is purchased or not."
+msgstr ""
+"Il numero totale di elementi Aggiunti nel carrello se è stata acquistata o "
+"non."
+
+#: views/default/shopping-analysis.php:34 views/email/woo-general-stats.php:81
+msgid "Product Removes From Cart"
+msgstr "Prodotto Rimuove Dal Carrello"
+
+#: views/default/shopping-analysis.php:36
+msgid ""
+"The total number of items Removed from cart whether it is purchased or not."
+msgstr ""
+"Il numero totale di elementi Rimossi dal carrello se è stata acquistata o "
+"non."
+
+#: views/default/shopping-analysis.php:41
+msgid "The total number of checkouts."
+msgstr "Il numero totale di estrazioni."
+
+#: views/default/shopping-analysis.php:46
+msgid ""
+"The total number of items purchased. For example, if users purchase 2 "
+"frisbees and 5 tennis balls, 2 unique products have been purchased."
+msgstr ""
+"Il numero totale degli articoli acquistati. Per esempio, se gli utenti "
+"l'acquisto di 2 frisbee e 5 palle da tennis, 2 unici prodotti sono stati "
+"acquistati."
+
+#: views/default/shopping-analysis.php:49 views/email/woo-general-stats.php:122
+msgid "Product Clicks"
+msgstr "Prodotto Click"
+
+#: views/default/shopping-analysis.php:51
+msgid "The total number of user Clicks on your item."
+msgstr "Il numero totale di utente fa Clic sul tuo elemento."
+
+#: views/default/shopping-analysis.php:54 views/email/woo-general-stats.php:135
+msgid "Product Detail Views"
+msgstr "Dettagli Del Prodotto Vista"
+
+#: views/default/shopping-analysis.php:56
+msgid "Number of times users viewed the product detail page."
+msgstr ""
+"Numero di volte che gli utenti hanno visualizzato la pagina di dettaglio del "
+"prodotto."
+
+#: views/default/shopping-analysis.php:62 views/email/woo-general-stats.php:156
+#, php-format
+msgid "Did you know that Ecommerce Conversion Rate on your site is %1$s"
+msgstr "Lo sapevate che-Commerce Tasso di Conversione del tuo sito è %1$s"
+
+#: wp-analytify-woocommerce.php:29
+msgid ""
+"Analytify for WooCommerce works with WooCommerce plugin, Please activate "
+"WooCommerce."
+msgstr ""
+"Analytify per WooCommerce funziona con WooCommerce plugin, si Prega di "
+"attivare WooCommerce."
+
+#: wp-analytify-woocommerce.php:35
+msgid ""
+"Analytify for WooCommerce works with the Analytify PRO plugin. Please "
+"activate Analytify PRO."
+msgstr ""
+"Analytify per WooCommerce funziona con il Analytify PRO plugin. Si prega di "
+"attivare Analytify PRO."
+
+#. Plugin Name of the plugin/theme
+msgid "Analytify - WooCommerce add-on"
+msgstr "Analytify - WooCommerce add-on"
+
+#. Plugin URI of the plugin/theme
+msgid ""
+"https://analytify.io/enhanced-ecommerce-google-analytics-for-woocommerce/"
+msgstr ""
+"https://analytify.io/enhanced-ecommerce-google-analytics-for-woocommerce/"
+
+#. Description of the plugin/theme
+msgid ""
+"This Add-on will track the e-commerce behaviour of users, digital Sales, "
+"Transactions and Revenues in Google Analytics and Displays Stats in a unique "
+"and intiutive way which is very understandable even for non-technical "
+"WordPress users."
+msgstr ""
+"Questo Add-on track e-commerce comportamento degli utenti, le Vendite "
+"digitali, le Transazioni e i Ricavi di Google Analytics e di visualizzare le "
+"Statistiche in un unico e intiutive modo molto comprensibile anche per i non "
+"tecnici, gli utenti di WordPress."
+
+#. Author of the plugin/theme
+msgid "Team Analytify"
+msgstr "Team Analytify"
+
+#. Author URI of the plugin/theme
+msgid "https://analytify.io/"
+msgstr "https://analytify.io/"

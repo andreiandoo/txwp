@@ -1,0 +1,445 @@
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Project-Id-Version: Analytify Email Notifications\n"
+"POT-Creation-Date: 2019-01-25 12:19+0500\n"
+"PO-Revision-Date: 2023-11-29 12:17+0000\n"
+"Last-Translator: \n"
+"Language-Team: Italiano\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-WPHeader: wp-analytify-email.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: it_IT\n"
+"X-Loco-Version: 2.6.6; wp-6.1.1"
+
+#: views/edd-general-stats.php:27 views/woo-general-stats.php:27
+msgid "Transactions"
+msgstr "Transazioni"
+
+#: views/edd-general-stats.php:40 views/woo-general-stats.php:40
+msgid "Transaction Revenues"
+msgstr "Ricavi Di Transazione"
+
+#: views/edd-general-stats.php:53 views/woo-general-stats.php:53
+msgid "Average Order Value"
+msgstr "Il Valore Medio Dell'Ordine"
+
+#: views/edd-general-stats.php:68 views/woo-general-stats.php:68
+msgid "Product Adds To Cart"
+msgstr "Prodotto Aggiunge Al Carrello"
+
+#: views/edd-general-stats.php:81 views/woo-general-stats.php:81
+msgid "Product Removes From Cart"
+msgstr "Prodotto Rimuove Dal Carrello"
+
+#: views/edd-general-stats.php:94 views/woo-general-stats.php:94
+msgid "Product Checkouts"
+msgstr "Prodotto Estrazioni"
+
+#: views/edd-general-stats.php:109
+msgid "Refund Amount"
+msgstr "Importo Del Rimborso"
+
+#: views/edd-general-stats.php:122
+msgid "Total Refunds"
+msgstr "Totale Rimborsi"
+
+#: views/edd-general-stats.php:135 views/woo-general-stats.php:135
+msgid "Product Detail Views"
+msgstr "Dettagli Del Prodotto Vista"
+
+#: views/edd-general-stats.php:156 views/woo-general-stats.php:156
+#, php-format
+msgid "Did you know that Ecommerce Conversion Rate on your site is %1$s"
+msgstr "Lo sapevate che-Commerce Tasso di Conversione del tuo sito è %1$s"
+
+#: views/general-stats-single.php:69
+msgid "Avg. time on page"
+msgstr "Avg. il tempo trascorso sulla pagina"
+
+#: views/general-stats-single.php:84
+msgid "Bounce Rate"
+msgstr "La Frequenza Di Rimbalzo"
+
+#: views/general-stats.php:105
+msgid "Avg time on site"
+msgstr "Avg tempo sul sito"
+
+#: views/general-stats.php:125
+msgid "Average pages"
+msgstr "Media pagine"
+
+#: views/general-stats.php:182
+msgid "New visitors"
+msgstr "Nuovi visitatori"
+
+#: views/general-stats.php:200
+msgid "Returning visitors"
+msgstr "I visitatori di ritorno"
+
+#: views/geographic.php:42
+msgid "Top Cities"
+msgstr "Top Città"
+
+#: views/keyword-referral.php:19
+msgid "Keywords"
+msgstr "Parole chiave"
+
+#: views/keyword-referral.php:21
+msgid "Top Referrers"
+msgstr "Top Referrers"
+
+#: views/keyword-referral.php:33
+msgid "(not provided)"
+msgstr "(non fornito)"
+
+#: views/keyword-referral.php:35
+msgid "(not set)"
+msgstr "(non impostato)"
+
+#: views/keyword-referral.php:98
+msgid "See which keywords are matching what users search"
+msgstr ""
+"Vedere quali sono le parole chiave corrispondenti a ciò che gli utenti di "
+"ricerca"
+
+#: views/keyword-referral.php:106
+msgid "Who are the top Referrers to your site? See above"
+msgstr "Chi sono i top di Rimandi al tuo sito? Vedi sopra"
+
+#: views/tech-stats.php:51
+msgid "Operating system"
+msgstr "Sistema operativo"
+
+#: views/tech-stats.php:76
+msgid "Mobile device"
+msgstr "Dispositivo Mobile"
+
+#: views/whats-happen.php:88
+msgid "Did you know that"
+msgstr "Lo sapevate che"
+
+#: views/whats-happen.php:88
+msgid " people landed directly to your site at"
+msgstr " le persone sono arrivate direttamente al tuo sito su"
+
+#: views/woo-general-stats.php:109
+msgid "Unique Purchases"
+msgstr "Unico Acquisti"
+
+#: views/woo-general-stats.php:122
+msgid "Product Clicks"
+msgstr "Prodotto Click"
+
+#: wp-analytify-email-class.php:85
+msgid "Email Notifications"
+msgstr "Notifiche E-Mail"
+
+#: wp-analytify-email-class.php:134
+msgid "Once Weekly"
+msgstr "Una Volta A Settimana"
+
+#: wp-analytify-email-class.php:141
+msgid "Once Every 2 Weeks"
+msgstr "Una Volta Ogni 2 Settimane"
+
+#: wp-analytify-email-class.php:148
+msgid "Once Every 4 Weeks"
+msgstr "Una Volta Ogni 4 Settimane"
+
+#: wp-analytify-email-class.php:169
+msgid "Email"
+msgstr "Email"
+
+#: wp-analytify-email-class.php:179
+msgid "Analytify detailed report sent!"
+msgstr "Analytify dettagliata relazione inviata!"
+
+#: wp-analytify-email-class.php:199
+msgid "Top Pages Stats"
+msgstr "Top Pagine Di Statistiche"
+
+#: wp-analytify-email-class.php:204
+msgid "Whats Happening Stats"
+msgstr "Quello Che Accade Statistiche"
+
+#: wp-analytify-email-class.php:209
+msgid "E-Commerce Report"
+msgstr "Rapporto E-Commerce"
+
+#: wp-analytify-email-class.php:216
+msgid "From Name"
+msgstr "Dal Nome"
+
+#: wp-analytify-email-class.php:217
+msgid "Sender Name."
+msgstr "Il Nome Del Mittente."
+
+#: wp-analytify-email-class.php:224
+msgid "From Email"
+msgstr "Da E-Mail"
+
+#: wp-analytify-email-class.php:225
+msgid "Sender Email."
+msgstr "Di Posta Elettronica Del Mittente."
+
+#: wp-analytify-email-class.php:232
+msgid "To Email Address"
+msgstr "All'Indirizzo E-Mail"
+
+#: wp-analytify-email-class.php:233
+msgid "Use commas to add more than One Email."
+msgstr "Utilizzare le virgole per aggiungere più di Una e-Mail."
+
+#: wp-analytify-email-class.php:240
+msgid "Subject"
+msgstr "Soggetto"
+
+#: wp-analytify-email-class.php:241
+msgid "Add Email Subject"
+msgstr "Aggiungere L'Oggetto Del Messaggio"
+
+#: wp-analytify-email-class.php:248
+msgid "Select Email Stats"
+msgstr "Selezionare E-Mail Stats"
+
+#: wp-analytify-email-class.php:249
+msgid "Select which Stats panels you want to display in Email. "
+msgstr "Seleziona quali Statistiche desideri visualizzare nell'e-mail."
+
+#: wp-analytify-email-class.php:256
+msgid "Set Schedule"
+msgstr "Impostare La Pianificazione"
+
+#: wp-analytify-email-class.php:257
+msgid "Email sent automatically to the user scheduled time"
+msgstr "E-mail inviata automaticamente all'utente tempo previsto"
+
+#: wp-analytify-email-class.php:267
+msgid "Select Day"
+msgstr "Selezionare Il Giorno"
+
+#: wp-analytify-email-class.php:277
+msgid "Select Date"
+msgstr "Seleziona La Data"
+
+#: wp-analytify-email-class.php:278
+msgid "1"
+msgstr "1"
+
+#: wp-analytify-email-class.php:279
+msgid "2"
+msgstr "2"
+
+#: wp-analytify-email-class.php:280
+msgid "3"
+msgstr "3"
+
+#: wp-analytify-email-class.php:281
+msgid "4"
+msgstr "4"
+
+#: wp-analytify-email-class.php:282
+msgid "5"
+msgstr "5"
+
+#: wp-analytify-email-class.php:283
+msgid "6"
+msgstr "6"
+
+#: wp-analytify-email-class.php:284
+msgid "7"
+msgstr "7"
+
+#: wp-analytify-email-class.php:285
+msgid "8"
+msgstr "8"
+
+#: wp-analytify-email-class.php:286
+msgid "9"
+msgstr "9"
+
+#: wp-analytify-email-class.php:287
+msgid "10"
+msgstr "10"
+
+#: wp-analytify-email-class.php:288
+msgid "11"
+msgstr "11"
+
+#: wp-analytify-email-class.php:289
+msgid "12"
+msgstr "12"
+
+#: wp-analytify-email-class.php:290
+msgid "13"
+msgstr "13"
+
+#: wp-analytify-email-class.php:291
+msgid "14"
+msgstr "14"
+
+#: wp-analytify-email-class.php:292
+msgid "15"
+msgstr "15"
+
+#: wp-analytify-email-class.php:293
+msgid "16"
+msgstr "16"
+
+#: wp-analytify-email-class.php:294
+msgid "17"
+msgstr "17"
+
+#: wp-analytify-email-class.php:295
+msgid "18"
+msgstr "18"
+
+#: wp-analytify-email-class.php:296
+msgid "19"
+msgstr "19"
+
+#: wp-analytify-email-class.php:297
+msgid "20"
+msgstr "20"
+
+#: wp-analytify-email-class.php:298
+msgid "21"
+msgstr "21"
+
+#: wp-analytify-email-class.php:299
+msgid "22"
+msgstr "22"
+
+#: wp-analytify-email-class.php:300
+msgid "23"
+msgstr "23"
+
+#: wp-analytify-email-class.php:301
+msgid "24"
+msgstr "24"
+
+#: wp-analytify-email-class.php:302
+msgid "25"
+msgstr "25"
+
+#: wp-analytify-email-class.php:303
+msgid "26"
+msgstr "26"
+
+#: wp-analytify-email-class.php:304
+msgid "27"
+msgstr "27"
+
+#: wp-analytify-email-class.php:305
+msgid "28"
+msgstr "28"
+
+#: wp-analytify-email-class.php:306
+msgid "Last Day"
+msgstr "Ultimo Giorno"
+
+#: wp-analytify-email-class.php:313
+msgid "Your Agency Logo"
+msgstr "Il Logo Dell'Agenzia"
+
+#: wp-analytify-email-class.php:314
+msgid ""
+"Add your Agency logo in Email Template.<br />Preferred size 150*150 pixel"
+msgstr ""
+"Aggiungi il logo della tua agenzia nel modello di email.<br />Dimensione "
+"preferita 150*150 pixel"
+
+#: wp-analytify-email-class.php:321
+msgid "Personal Note"
+msgstr "Nota Personale"
+
+#: wp-analytify-email-class.php:322
+msgid ""
+"The personal message will be added in Email Report. Leave it empty to "
+"disable it."
+msgstr ""
+"Il messaggio personale sarà aggiunto in Rapporto via e-Mail. Lasciare vuoto "
+"per disabilitare."
+
+#: wp-analytify-email-class.php:329
+msgid "Hide 'Go To Dashboard' Button:"
+msgstr "Nascondere 'Go To Dashboard' Pulsante:"
+
+#: wp-analytify-email-class.php:330
+msgid "Check this if you want to hide the Go To Dashboard button"
+msgstr ""
+"Seleziona questa casella se si desidera nascondere l'Andare Al pulsante "
+"pannello di controllo"
+
+#: wp-analytify-email-class.php:355
+msgid "Email Notifications (License Key):"
+msgstr "Notifiche E-Mail (La Chiave Di Licenza):"
+
+#: wp-analytify-email-class.php:371
+msgid "Activate License"
+msgstr "Attivare La Licenza"
+
+#: wp-analytify-email-class.php:549 wp-analytify-email-class.php:890
+msgid "Your Analytics Report"
+msgstr "Analytics Report"
+
+#: wp-analytify-email-class.php:699
+msgid "1 Week Detailed Report"
+msgstr "1 Settimana Report Dettagliato"
+
+#: wp-analytify-email-class.php:701
+msgid "1 Month Detailed  Report"
+msgstr "1 Mese Report Dettagliato"
+
+#: wp-analytify-email-class.php:762
+msgid "Send Email"
+msgstr "Inviare E-Mail"
+
+#: wp-analytify-email.php:49
+msgid ""
+"oops! Please Install Analytify Pro to use \"Analytify Email Notifications\" "
+"add-on."
+msgstr ""
+"oops! Si prega di Installare Analytify Pro per l'uso \"Analytify e-Mail le "
+"Notifiche di\" add-on."
+
+#: wp-analytify-email.php:56
+msgid ""
+"oops! Please activate Analytify Pro to use \"Analytify Email Notifications\" "
+"add-on."
+msgstr ""
+"oops! Si prega di attivare Analytify Pro per l'uso \"Analytify e-Mail le "
+"Notifiche di\" add-on."
+
+#. Plugin Name of the plugin/theme
+msgid "Analytify Email Notifications"
+msgstr "Analytify Notifiche E-Mail"
+
+#. Plugin URI of the plugin/theme
+msgid "https://analytify.io/"
+msgstr "https://analytify.io/"
+
+#. Description of the plugin/theme
+msgid "Send your site Stats to your Client with Analytify Email add-on."
+msgstr ""
+"Inviare le Statistiche del sito per il vostro Cliente con Analytify Email "
+"add-on."
+
+#. Author of the plugin/theme
+msgid "Adnan"
+msgstr "Adnan"
+
+#. Author URI of the plugin/theme
+msgid "http://adnan.pk/"
+msgstr "http://adnan.pk/"
